@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Texture2D (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="texture2d-raylib" class="level1">
+<h1>Texture2D (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#texture2dinitialize_params"><code>initialize_params</code></a>,
+<a href="#texture2dload"><code>load</code></a>, <a
+href="#texture2dload_from_image"><code>load_from_image</code></a>, <a
+href="#texture2dnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#format"><code>format</code></a>, <a
+href="#format_equals"><code>format=</code></a>, <a
+href="#format_name"><code>format_name</code></a>, <a
+href="#gen_mipmaps_bang"><code>gen_mipmaps!</code></a>, <a
+href="#height"><code>height</code></a>, <a
+href="#height_equals"><code>height=</code></a>, <a
+href="#id"><code>id</code></a>, <a
+href="#id_equals"><code>id=</code></a>, <a
+href="#mipmaps"><code>mipmaps</code></a>, <a
+href="#mipmaps_equals"><code>mipmaps=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#set_filter_bang"><code>set_filter!</code></a>, <a
+href="#set_wrap_bang"><code>set_wrap!</code></a>, <a
+href="#to_rectangle"><code>to_rectangle</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a>, <a
+href="#width"><code>width</code></a>, <a
+href="#width_equals"><code>width=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="texture2dinitialize_params" class="level3">
+<h3><code>Texture2D.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:id, :width, :height, :mipmaps, :format]</code></p>
+</section>
+<section id="texture2dload" class="level3">
+<h3><code>Texture2D.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadtexture"><code>LoadTexture(fileName)</code></a></p>
+<p>Load texture from file into GPU memory (VRAM)</p>
+</section>
+<section id="texture2dload_from_image" class="level3">
+<h3><code>Texture2D.load_from_image</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.load_from_image</span>(image)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadtexturefromimage"><code>LoadTextureFromImage(image)</code></a></p>
+<p>Load texture from image data</p>
+</section>
+<section id="texture2dnew" class="level3">
+<h3><code>Texture2D.new</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.new</span>()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.new</span>(id, width, height, mipmaps, <span class="fu">format</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.new</span>(<span class="kw">[</span>id, width, height, mipmaps, <span class="fu">format</span><span class="kw">]</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Texture2D</span><span class="at">.new</span>(<span class="wa">id:</span> <span class="op">...</span>, <span class="wa">width:</span> <span class="op">...</span>, <span class="wa">height:</span> <span class="op">...</span>, <span class="wa">mipmaps:</span> <span class="op">...</span>, <span class="wa">format:</span> <span class="op">...</span>)</span></code></pre></div>
+<p>Create a new <code>Texture2D</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.copy</span>( other_object_with_Texture2D_getters )</span></code></pre></div>
+<p>Calls <code>#id</code>, <code>#width</code>, <code>#height</code>,
+<code>#mipmaps</code>, <code>#format</code> on the given object and
+writes the returned values to the corresponding attribute on self.</p>
+</section>
+<section id="format" class="level3">
+<h3><code>#format</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.format</span></span></code></pre></div>
+<p>Get field <code>format</code> of <code>struct Texture2D</code></p>
+<p>Data format (PixelFormat type)</p>
+</section>
+<section id="format_equals" class="level3">
+<h3><code>#format=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.format</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>format</code> of <code>struct Texture2D</code> to
+<code>new_value</code></p>
+<p>Data format (PixelFormat type)</p>
+</section>
+<section id="format_name" class="level3">
+<h3><code>#format_name</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.format_name</span></span></code></pre></div>
+<p>Returns the <code>String</code> name of the <a
+href="#format"><code>#format</code></a>.</p>
+</section>
+<section id="gen_mipmaps_bang" class="level3">
+<h3><code>#gen_mipmaps!</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.gen_mipmaps!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#gentexturemipmaps"><code>GenTextureMipmaps(texture)</code></a></p>
+<p>Generate GPU mipmaps for a texture</p>
+</section>
+<section id="height" class="level3">
+<h3><code>#height</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.height</span></span></code></pre></div>
+<p>Get field <code>height</code> of <code>struct Texture2D</code></p>
+<p>Texture base height</p>
+</section>
+<section id="height_equals" class="level3">
+<h3><code>#height=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.height</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>height</code> of <code>struct Texture2D</code> to
+<code>new_value</code></p>
+<p>Texture base height</p>
+</section>
+<section id="id" class="level3">
+<h3><code>#id</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.id</span></span></code></pre></div>
+<p>Get field <code>id</code> of <code>struct Texture2D</code></p>
+<p>OpenGL texture id</p>
+</section>
+<section id="id_equals" class="level3">
+<h3><code>#id=</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.id</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>id</code> of <code>struct Texture2D</code> to
+<code>new_value</code></p>
+<p>OpenGL texture id</p>
+</section>
+<section id="mipmaps" class="level3">
+<h3><code>#mipmaps</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.mipmaps</span></span></code></pre></div>
+<p>Get field <code>mipmaps</code> of <code>struct Texture2D</code></p>
+<p>Mipmap levels, 1 by default</p>
+</section>
+<section id="mipmaps_equals" class="level3">
+<h3><code>#mipmaps=</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.mipmaps</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>mipmaps</code> of <code>struct Texture2D</code> to
+<code>new_value</code></p>
+<p>Mipmap levels, 1 by default</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="set_filter_bang" class="level3">
+<h3><code>#set_filter!</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.set_filter!</span>(filter)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#settexturefilter"><code>SetTextureFilter(texture, filter)</code></a></p>
+<p>Set texture scaling filter mode</p>
+</section>
+<section id="set_wrap_bang" class="level3">
+<h3><code>#set_wrap!</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.set_wrap!</span>(wrap)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#settexturewrap"><code>SetTextureWrap(texture, wrap)</code></a></p>
+<p>Set texture wrapping mode</p>
+</section>
+<section id="to_rectangle" class="level3">
+<h3><code>#to_rectangle</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.to_rectangle</span></span></code></pre></div>
+<p>Returns <code>Rectangle.new(0, 0, width, height)</code></p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#unloadtexture"><code>UnloadTexture(texture)</code></a></p>
+<p>Unload texture from GPU memory (VRAM)</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#istexturevalid"><code>IsTextureValid(texture)</code></a></p>
+<p>Check if texture is valid (loaded in GPU)</p>
+</section>
+<section id="width" class="level3">
+<h3><code>#width</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.width</span></span></code></pre></div>
+<p>Get field <code>width</code> of <code>struct Texture2D</code></p>
+<p>Texture base width</p>
+</section>
+<section id="width_equals" class="level3">
+<h3><code>#width=</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>texture2d<span class="at">.width</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>width</code> of <code>struct Texture2D</code> to
+<code>new_value</code></p>
+<p>Texture base width</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PhysicsVertexData (physac)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="physicsvertexdata-physac" class="level1">
+<h1>PhysicsVertexData (physac)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#physicsvertexdatainitialize_params"><code>initialize_params</code></a>,
+<a href="#physicsvertexdatanew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#normals"><code>normals</code></a>, <a
+href="#normals_equals"><code>normals=</code></a>, <a
+href="#positions"><code>positions</code></a>, <a
+href="#positions_equals"><code>positions=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#vertexcount"><code>vertexCount</code></a>, <a
+href="#vertexcount_equals"><code>vertexCount=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="physicsvertexdatainitialize_params" class="level3">
+<h3><code>PhysicsVertexData.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsVertexData</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:vertexCount, :positions, :normals]</code></p>
+</section>
+<section id="physicsvertexdatanew" class="level3">
+<h3><code>PhysicsVertexData.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsVertexData</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsVertexData</span><span class="at">.new</span>(vertexCount, positions, normals)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsVertexData</span><span class="at">.new</span>(<span class="kw">[</span>vertexCount, positions, normals<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsVertexData</span><span class="at">.new</span>(<span class="wa">vertexCount:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">positions:</span> <span class="dt">Vector2</span><span class="kw">[</span><span class="cn">PHYSAC_MAX_VERTICES</span><span class="kw">]</span>, <span class="wa">normals:</span> <span class="dt">Vector2</span><span class="kw">[</span><span class="cn">PHYSAC_MAX_VERTICES</span><span class="kw">]</span>)</span></code></pre></div>
+<p>Create a new <code>PhysicsVertexData</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.copy</span>( other_object_with_PhysicsVertexData_getters )</span></code></pre></div>
+<p>Calls <code>#vertexCount</code>, <code>#positions</code>,
+<code>#normals</code> on the given object and writes the returned values
+to the corresponding attribute on self.</p>
+</section>
+<section id="normals" class="level3">
+<h3><code>#normals</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.normals</span></span></code></pre></div>
+<p>Get field <code>normals</code> of
+<code>struct PhysicsVertexData</code></p>
+<p>Vertex normals vectors</p>
+</section>
+<section id="normals_equals" class="level3">
+<h3><code>#normals=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.normals</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>normals</code> of
+<code>struct PhysicsVertexData</code> to <code>new_value</code></p>
+<p>Vertex normals vectors</p>
+</section>
+<section id="positions" class="level3">
+<h3><code>#positions</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.positions</span></span></code></pre></div>
+<p>Get field <code>positions</code> of
+<code>struct PhysicsVertexData</code></p>
+<p>Vertex positions vectors</p>
+</section>
+<section id="positions_equals" class="level3">
+<h3><code>#positions=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.positions</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>positions</code> of
+<code>struct PhysicsVertexData</code> to <code>new_value</code></p>
+<p>Vertex positions vectors</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="vertexcount" class="level3">
+<h3><code>#vertexCount</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.vertexCount</span></span></code></pre></div>
+<p>Get field <code>vertexCount</code> of
+<code>struct PhysicsVertexData</code></p>
+<p>Vertex count (positions and normals)</p>
+</section>
+<section id="vertexcount_equals" class="level3">
+<h3><code>#vertexCount=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>physicsvertexdata<span class="at">.vertexCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexCount</code> of
+<code>struct PhysicsVertexData</code> to <code>new_value</code></p>
+<p>Vertex count (positions and normals)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

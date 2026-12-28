@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>CArray (easy_raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="carray-easy_raylib" class="level1">
+<h1>CArray (easy_raylib)</h1>
+<p>Common <code>CArray</code> methods. <br><br>For more information
+about <code>CArray</code>, see the <a href="../../c_arrays.html">CArray
+notes</a>.</p>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#carrayfind_carray_class"><code>find_carray_class</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#op_plus"><code>+</code></a>, <a
+href="#binary_string"><code>binary_string</code></a>, <a
+href="#copy_elements"><code>copy_elements</code></a>, <a
+href="#element_size"><code>element_size</code></a>, <a
+href="#length"><code>length</code></a>, <a
+href="#memory_owner"><code>memory_owner</code></a>, <a
+href="#size"><code>size</code></a>, <a
+href="#slice"><code>slice</code></a>, <a
+href="#to_a"><code>to_a</code></a>, <a
+href="#to_a_subseq"><code>to_a_subseq</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="carrayfind_carray_class" class="level3">
+<h3><code>CArray.find_carray_class</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">CArray</span><span class="at">.find_carray_class</span>(klass)</span></code></pre></div>
+<p>Returns the typed <code>CArray</code> subclass for the given
+<code>klass</code>. <code>Raylib::CArray::CLASS_MAP</code> has all
+available mappings.</p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="op_plus" class="level3">
+<h3><code>#+</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> carray <span class="op">+</span> other</span></code></pre></div>
+<p>Parameter <code>other</code> must be an <code>Integer</code>.
+Simulates C pointer math by returning a <a
+href="#slice"><code>slice</code></a> offset by <code>other</code>
+elememts. <code>carray + 4</code> is equivalent to
+<code>carray.slice(4, carray.length - 4)</code>.</p>
+</section>
+<section id="binary_string" class="level3">
+<h3><code>#binary_string</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.binary_string</span></span></code></pre></div>
+<p>Returns a copy of the CArray as <code>String</code> with encoding
+<code>Encoding::BINARY</code></p>
+</section>
+<section id="copy_elements" class="level3">
+<h3><code>#copy_elements</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.copy_elements</span>(src, src_index, num_elements, dst_index)</span></code></pre></div>
+<p>Copy <code>num_elements</code> from <code>src</code> starting at
+element <code>src_index</code> onto <code>self</code> starging at
+element <code>dst_index</code></p>
+</section>
+<section id="element_size" class="level3">
+<h3><code>#element_size</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.element_size</span></span></code></pre></div>
+<p>Returns the size (in bytes) used by a simgle element.</p>
+</section>
+<section id="length" class="level3">
+<h3><code>#length</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.length</span></span></code></pre></div>
+<p>Returns the number of elements in the <code>CArray</code>.</p>
+</section>
+<section id="memory_owner" class="level3">
+<h3><code>#memory_owner</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.memory_owner</span></span></code></pre></div>
+<p>If <code>self</code> is a derived <code>CArray</code> object like a
+<a href="#slice"><code>#slice</code></a>, this method returns the parent
+object that contains the actual allocated memory.<br><br>Returns
+<code>nil</code> if <code>self</code> holds its own memory.</p>
+</section>
+<section id="size" class="level3">
+<h3><code>#size</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.size</span></span></code></pre></div>
+<p>Returns the size (in bytes) used by the array elements. Equivalent to
+<code>carray.length * carray.element_size</code>.</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.bytesize</span></span></code></pre></div>
+<p>Alias for <a href="#size"><code>size</code></a></p>
+</section>
+<section id="slice" class="level3">
+<h3><code>#slice</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.slice</span>(offset, length)</span></code></pre></div>
+<p>Returnes a CArray derived from <code>self</code> starting from the
+element at index <code>offset</code> and continuing for
+<code>length</code> elements. The memory of the array is <em>not</em>
+copied!</p>
+</section>
+<section id="to_a" class="level3">
+<h3><code>#to_a</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.to_a</span></span></code></pre></div>
+<p>Returns the same elements in a regular ruby <code>Array</code>. Note
+that new <code>Array</code> elements <em>are the same</em> elements in
+the original <code>CArray</code>.</p>
+</section>
+<section id="to_ary" class="level3">
+<h3><code>#to_ary</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.to_ary</span></span></code></pre></div>
+<p>Alias for <a href="#to_a"><code>to_a</code></a></p>
+</section>
+<section id="to_a_subseq" class="level3">
+<h3><code>#to_a_subseq</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.to_a_subseq</span>(beg, len)</span></code></pre></div>
+<p>Returns a subsequence of <a href="#to_a"><code>#to_a</code></a> with
+length <code>len</code> starting at index <code>beg</code>.
+(<code>beg</code> + <code>len</code>) should not be larger than <a
+href="#length"><code>#length</code></a>. Note that new
+<code>Array</code> elements <em>are the same</em> elements in the
+original <code>CArray</code>.</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

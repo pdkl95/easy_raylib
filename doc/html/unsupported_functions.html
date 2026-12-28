@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Unsupported Functions</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="unsupported-functions" class="level1">
+<h1>Unsupported Functions</h1>
+<section id="raylib" class="level2">
+<h2>raylib</h2>
+<section id="how" class="level3">
+<h3>How‽</h3>
+<p>How would this be implemented?</p>
+<p>If yoy really need this and can point me toward how this should be
+implemented in ruby, feel free to submit an issue.</p>
+<ul>
+<li><code>GetWindowHandle</code></li>
+</ul>
+</section>
+<section id="memory-management" class="level3">
+<h3>Memory Management</h3>
+<p>These are not relevant when ruby's garbage-collected is managing
+memory. When calling MemFree is required (usually through an Unload
+function call), easy_raylib handles this. The Load function generally
+copies the buffer into a ruby-GC-managed object, and then calls
+Unload/MemFree immediatrly.</p>
+<ul>
+<li><code>MemAlloc</code></li>
+<li><code>MemRealloc</code></li>
+<li><code>MemFree</code></li>
+</ul>
+</section>
+<section id="audio-callbacks" class="level3">
+<h3>Audio Callbacks</h3>
+<p>Unfortunately, asynchronous callbacks are a problem in ruby.</p>
+<ul>
+<li><code>SetAudioStreamCallback</code></li>
+<li><code>AttachAudioStreamProcessor</code></li>
+<li><code>DetachAudioStreamProcessor</code></li>
+<li><code>AttachAudioMixedProcessor</code></li>
+<li><code>DetachAudioMixedProcessor</code></li>
+</ul>
+<p>The VM is mostly single threaded, with almost all code runing in the
+VM running <em>de facto</em> serialized into a single thread that is
+protected by the Global VM Lock (GVL). Implementing an asynchronous
+audio callback that will be handled by ruby code would probably
+require:</p>
+<ol type="1">
+<li><p>Creating a ruby-managed thread that that will run external the
+ruby VM that isn't bound by the GVL (and therefor <em>must not</em> call
+into <em>any</em> ruby code or touch the VM in any way. (using
+<code>rb_thread_call_without_gvl()</code>)</p></li>
+<li><p>Receive the actual audio callback in the independant
+thread.</p></li>
+<li><p>Use <code>rb_thread_call_with_gvl()</code> to re-acquire the GVL.
+This will <em>block</em> for an unknown amount of time, waiting for the
+GVL to be released.</p></li>
+<li><p>Eventually the ruby function is called and returns, the GVL is
+released, and only then can the result be e.g. written to the currently
+playing audio buffer.</p></li>
+</ol>
+<p>Not only is this complex to implement (adding threads to a program
+usually implies debuging race conditions and <a
+href="http://www.catb.org/jargon/html/H/heisenbug.html">heisenbugs</a>),
+an audio callback would be continuously fighting with the main ruby
+thread for GVL.</p>
+</section>
+<section id="music-context-fields" class="level3">
+<h3>Music Context Fields</h3>
+<p>In <code>struct Music</code></p>
+<ul>
+<li><code>ctxType</code></li>
+<li><code>ctxData</code></li>
+</ul>
+<p>These fields are internal to raylib. <code>ctxType</code> is just an
+arbitrary number; <code>enum MusicContextType</code> is local to
+raudio.c, and <code>ctxData</code> is just a bare pointer without a
+length.</p>
+</section>
+<section id="utf-8" class="level3">
+<h3>UTF-8</h3>
+<p>Implementing these in a way that attempts to keep the raylib API
+would be difficult. Instead, just use ruby's execelent suppot for
+manipulating UTF-8 string. For example: <code>String#codepoints</code>.
+<code>String#chars</code>, <em>etc</em>.</p>
+<ul>
+<li><code>GetCodepointNext</code></li>
+<li><code>GetCodepointPrevious</code></li>
+</ul>
+<p>Also, see <a href="../lib/raylib/text.rb">lib/raylib/text.rb</a>,
+where some text-related functions are implemented in ruby.</p>
+</section>
+<section id="arbitrary-pointer-rw" class="level3">
+<h3>Arbitrary Pointer R/W</h3>
+<p>These involve reading/writing an unknown length of memory at an bytes
+at an arbitrary pointer. Where should the pointer (and alignment) come
+from?</p>
+<ul>
+<li><code>GetPixelColor</code></li>
+<li><code>SetPixelColor</code></li>
+</ul>
+</section>
+</section>
+<section id="rlgl" class="level2">
+<h2>rlgl</h2>
+<section id="conflicts-with-project-goal" class="level3">
+<h3>Conflicts With Project Goal</h3>
+<p>The primary goal of the easy_raylib gem is to be... easy. A custom
+extension loader and raw function pointers to OpenGL functions are far
+too complicated for this project (if they could even be realistically
+implemented at all).</p>
+<ul>
+<li><code>rlLoadExtensions</code></li>
+<li><code>rlGetProcAddress</code></li>
+</ul>
+</section>
+<section id="what-is-a-state-pointer" class="level3">
+<h3>What Is A State Pointer?</h3>
+<ul>
+<li><code>rlEnableStatePointer</code></li>
+<li><code>rlDisableStatePointer</code></li>
+</ul>
+</section>
+<section id="required-output-buffer" class="level3">
+<h3>Required Output Buffer</h3>
+<p>The C function requires an outout buffer that is passed by reference.
+For the SSBO output, this buffer could be almost any arbitrary struct
+(e.g. std430). Possibly easier with the experimental IO::Buffer?</p>
+<ul>
+<li><code>rlReadShaderBuffer</code></li>
+</ul>
+</section>
+</section>
+<section id="raygui" class="level2">
+<h2>raygui</h2>
+<p><em>None</em></p>
+</section>
+<section id="physac" class="level2">
+<h2>physac</h2>
+<p><em>None</em></p>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

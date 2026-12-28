@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>VrDeviceInfo (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="vrdeviceinfo-raylib" class="level1">
+<h1>VrDeviceInfo (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#vrdeviceinfoinitialize_params"><code>initialize_params</code></a>,
+<a href="#vrdeviceinfonew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#chromaabcorrection"><code>chromaAbCorrection</code></a>, <a
+href="#chromaabcorrection_equals"><code>chromaAbCorrection=</code></a>,
+<a href="#copy"><code>copy</code></a>, <a
+href="#eyetoscreendistance"><code>eyeToScreenDistance</code></a>, <a
+href="#eyetoscreendistance_equals"><code>eyeToScreenDistance=</code></a>,
+<a href="#hresolution"><code>hResolution</code></a>, <a
+href="#hresolution_equals"><code>hResolution=</code></a>, <a
+href="#hscreensize"><code>hScreenSize</code></a>, <a
+href="#hscreensize_equals"><code>hScreenSize=</code></a>, <a
+href="#interpupillarydistance"><code>interpupillaryDistance</code></a>,
+<a
+href="#interpupillarydistance_equals"><code>interpupillaryDistance=</code></a>,
+<a href="#lensdistortionvalues"><code>lensDistortionValues</code></a>,
+<a
+href="#lensdistortionvalues_equals"><code>lensDistortionValues=</code></a>,
+<a
+href="#lensseparationdistance"><code>lensSeparationDistance</code></a>,
+<a
+href="#lensseparationdistance_equals"><code>lensSeparationDistance=</code></a>,
+<a href="#set"><code>set</code></a>, <a
+href="#vresolution"><code>vResolution</code></a>, <a
+href="#vresolution_equals"><code>vResolution=</code></a>, <a
+href="#vscreensize"><code>vScreenSize</code></a>, <a
+href="#vscreensize_equals"><code>vScreenSize=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="vrdeviceinfoinitialize_params" class="level3">
+<h3><code>VrDeviceInfo.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">VrDeviceInfo</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:hResolution, :vResolution, :hScreenSize, :vScreenSize, :eyeToScreenDistance, :lensSeparationDistance, :interpupillaryDistance, :lensDistortionValues, :chromaAbCorrection]</code></p>
+</section>
+<section id="vrdeviceinfonew" class="level3">
+<h3><code>VrDeviceInfo.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">VrDeviceInfo</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">VrDeviceInfo</span><span class="at">.new</span>(hResolution, vResolution, hScreenSize, vScreenSize, eyeToScreenDistance, lensSeparationDistance, interpupillaryDistance, lensDistortionValues, chromaAbCorrection)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">VrDeviceInfo</span><span class="at">.new</span>(<span class="kw">[</span>hResolution, vResolution, hScreenSize, vScreenSize, eyeToScreenDistance, lensSeparationDistance, interpupillaryDistance, lensDistortionValues, chromaAbCorrection<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">VrDeviceInfo</span><span class="at">.new</span>(<span class="wa">hResolution:</span> <span class="dt">Integer</span>, <span class="wa">vResolution:</span> <span class="dt">Integer</span>, <span class="wa">hScreenSize:</span> <span class="dt">Float</span>, <span class="wa">vScreenSize:</span> <span class="dt">Float</span>, <span class="wa">eyeToScreenDistance:</span> <span class="dt">Float</span>, <span class="wa">lensSeparationDistance:</span> <span class="dt">Float</span>, <span class="wa">interpupillaryDistance:</span> <span class="dt">Float</span>, <span class="wa">lensDistortionValues:</span> <span class="dt">Float</span><span class="kw">[</span><span class="dv">4</span><span class="kw">]</span>, <span class="wa">chromaAbCorrection:</span> <span class="dt">Float</span><span class="kw">[</span><span class="dv">4</span><span class="kw">]</span>)</span></code></pre></div>
+<p>Create a new <code>VrDeviceInfo</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="chromaabcorrection" class="level3">
+<h3><code>#chromaAbCorrection</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.chromaAbCorrection</span></span></code></pre></div>
+<p>Get field <code>chromaAbCorrection</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Chromatic aberration correction parameters</p>
+</section>
+<section id="chromaabcorrection_equals" class="level3">
+<h3><code>#chromaAbCorrection=</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.chromaAbCorrection</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>chromaAbCorrection</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Chromatic aberration correction parameters</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.copy</span>( other_object_with_VrDeviceInfo_getters )</span></code></pre></div>
+<p>Calls <code>#hResolution</code>, <code>#vResolution</code>,
+<code>#hScreenSize</code>, <code>#vScreenSize</code>,
+<code>#eyeToScreenDistance</code>, <code>#lensSeparationDistance</code>,
+<code>#interpupillaryDistance</code>,
+<code>#lensDistortionValues</code>, <code>#chromaAbCorrection</code> on
+the given object and writes the returned values to the corresponding
+attribute on self.</p>
+</section>
+<section id="eyetoscreendistance" class="level3">
+<h3><code>#eyeToScreenDistance</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.eyeToScreenDistance</span></span></code></pre></div>
+<p>Get field <code>eyeToScreenDistance</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Distance between eye and display in meters</p>
+</section>
+<section id="eyetoscreendistance_equals" class="level3">
+<h3><code>#eyeToScreenDistance=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.eyeToScreenDistance</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>eyeToScreenDistance</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Distance between eye and display in meters</p>
+</section>
+<section id="hresolution" class="level3">
+<h3><code>#hResolution</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.hResolution</span></span></code></pre></div>
+<p>Get field <code>hResolution</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Horizontal resolution in pixels</p>
+</section>
+<section id="hresolution_equals" class="level3">
+<h3><code>#hResolution=</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.hResolution</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>hResolution</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Horizontal resolution in pixels</p>
+</section>
+<section id="hscreensize" class="level3">
+<h3><code>#hScreenSize</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.hScreenSize</span></span></code></pre></div>
+<p>Get field <code>hScreenSize</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Horizontal size in meters</p>
+</section>
+<section id="hscreensize_equals" class="level3">
+<h3><code>#hScreenSize=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.hScreenSize</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>hScreenSize</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Horizontal size in meters</p>
+</section>
+<section id="interpupillarydistance" class="level3">
+<h3><code>#interpupillaryDistance</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.interpupillaryDistance</span></span></code></pre></div>
+<p>Get field <code>interpupillaryDistance</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>IPD (distance between pupils) in meters</p>
+</section>
+<section id="interpupillarydistance_equals" class="level3">
+<h3><code>#interpupillaryDistance=</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.interpupillaryDistance</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>interpupillaryDistance</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>IPD (distance between pupils) in meters</p>
+</section>
+<section id="lensdistortionvalues" class="level3">
+<h3><code>#lensDistortionValues</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.lensDistortionValues</span></span></code></pre></div>
+<p>Get field <code>lensDistortionValues</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Lens distortion constant parameters</p>
+</section>
+<section id="lensdistortionvalues_equals" class="level3">
+<h3><code>#lensDistortionValues=</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.lensDistortionValues</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>lensDistortionValues</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Lens distortion constant parameters</p>
+</section>
+<section id="lensseparationdistance" class="level3">
+<h3><code>#lensSeparationDistance</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.lensSeparationDistance</span></span></code></pre></div>
+<p>Get field <code>lensSeparationDistance</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Lens separation distance in meters</p>
+</section>
+<section id="lensseparationdistance_equals" class="level3">
+<h3><code>#lensSeparationDistance=</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.lensSeparationDistance</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>lensSeparationDistance</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Lens separation distance in meters</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="vresolution" class="level3">
+<h3><code>#vResolution</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.vResolution</span></span></code></pre></div>
+<p>Get field <code>vResolution</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Vertical resolution in pixels</p>
+</section>
+<section id="vresolution_equals" class="level3">
+<h3><code>#vResolution=</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.vResolution</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vResolution</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Vertical resolution in pixels</p>
+</section>
+<section id="vscreensize" class="level3">
+<h3><code>#vScreenSize</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.vScreenSize</span></span></code></pre></div>
+<p>Get field <code>vScreenSize</code> of
+<code>struct VrDeviceInfo</code></p>
+<p>Vertical size in meters</p>
+</section>
+<section id="vscreensize_equals" class="level3">
+<h3><code>#vScreenSize=</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>vrdeviceinfo<span class="at">.vScreenSize</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vScreenSize</code> of
+<code>struct VrDeviceInfo</code> to <code>new_value</code></p>
+<p>Vertical size in meters</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

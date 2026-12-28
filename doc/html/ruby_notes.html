@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ruby Notes</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="ruby-notes" class="level1">
+<h1>Ruby Notes</h1>
+<section id="c-structs-as-ruby-classes" class="level2">
+<h2>C Structs As Ruby Classes</h2>
+<section id="classnew" class="level3">
+<h3><code><i>Class</i>.new</code></h3>
+<p>Most classes under <code>Raylib::</code> support several
+initialization methods. The following are equivalent:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># by position:       x   y    w    h</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>rec <span class="op">=</span> <span class="dt">Rectangle</span><span class="at">.new</span>(<span class="dv">30</span>, <span class="dv">20</span>, <span class="dv">770</span>, <span class="dv">580</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Raylib::Rectangle x=30.0 y=20.0 width=770.0 height=580.0&gt;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># same positiond passed as a single Array</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>params <span class="op">=</span> <span class="kw">[</span><span class="dv">30</span>, <span class="dv">20</span>, <span class="dv">770</span>, <span class="dv">580</span><span class="kw">]</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>rec <span class="op">=</span> <span class="dt">Rectangle</span><span class="at">.new</span>(params)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Raylib::Rectangle x=30.0 y=20.0 width=770.0 height=580.0&gt;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co"># as keuword args</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>rec <span class="op">=</span> <span class="dt">Rectangle</span><span class="at">.new</span>(<span class="wa">width:</span> <span class="dv">770</span>, <span class="wa">height:</span> <span class="dv">580</span>, <span class="wa">x:</span> <span class="dv">30</span>, <span class="wa">y:</span> <span class="dv">20</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Raylib::Rectangle x=30.0 y=20.0 width=770.0 height=580.0&gt;</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co"># as any duck-typed object that `resonds_to?`</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># the same names as the keyword args</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">Foo</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>  <span class="ot">attr_reader</span> <span class="wa">:x</span>, <span class="wa">:y</span>, <span class="wa">:width</span>, <span class="wa">:height</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> initialize</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@x</span>      <span class="op">=</span> <span class="dv">30</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@y</span>      <span class="op">=</span> <span class="dv">20</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@width</span>  <span class="op">=</span> <span class="dv">770</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@height</span> <span class="op">=</span> <span class="dv">580</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>obj <span class="op">=</span> <span class="dt">Foo</span><span class="at">.new</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Foo:0x00007fa08f75dde8 @height=580, @width=770, @x=30, @y=20&gt;</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>rec <span class="op">=</span> <span class="dt">Rectangle</span><span class="at">.new</span>(obj)</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="co"># =&gt;  #&lt;Raylib::Rectangle x=30.0 y=20.0 width=770.0 height=580.0&gt;</span></span></code></pre></div>
+<p>The positional parameter order is available for any class by calling
+<code>.initialize_params</code>:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.initialize_params</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  [:x, :y, :width, :height]</span></span></code></pre></div>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<p>In C (specifically, &gt;= C11) you often see compound literals with
+initializers:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">/* C compound literal */</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>camera<span class="op">.</span>position <span class="op">=</span> <span class="op">(</span>Vector3<span class="op">){</span> <span class="fl">1.0</span><span class="bu">f</span><span class="op">,</span> <span class="fl">2.0</span><span class="bu">f</span><span class="op">,</span> <span class="fl">3.0</span><span class="bu">f</span> <span class="op">};</span></span></code></pre></div>
+<p>The creation of the <code>struct Vector3</code> doesn't use any extra
+CPU time or memory. However, the equivalent ruby code creates an
+instance of the <code>Vector3</code> class on the heap (memory for both
+the underlying <code>struct Vector3</code> and a ruby object wrapper)
+and, like all objects, requires non-trivial CPU time to create/destroy,
+and the object must eventuslly be cleaned up by the garhage
+collector.</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Ruby requires a full object creation on the heap</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>camera<span class="at">.position</span> <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span>( foo, bar, baz )</span></code></pre></div>
+<p>Allocating this type of temporary object in at 60Hz game loop is can
+be a lot of object allocating and GC work.</p>
+<p>The solution for this is either using <a
+href="#set"><code>#set</code></a> or pre-allocaing temporary object
+outside the game loop and using <a
+href="#copy"><code>#copy</code></a></p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Assuming this already exists outsiide the game loop:</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>vec <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span>( foo, bar, baz )</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Later, inside the game loop:</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co"># The Vector3 in .position calls #x, #y, and #z on vec</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="co"># and assings the returned values to itself.</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>camera<span class="at">.position.copy</span>(vec)</span></code></pre></div>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<p>Most classes also have <code>#set</code>, which lets you provide
+positional parameters to update multiple fields at the same time. This
+overwrites values in the existing object; no memory is allocated.</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>vec <span class="op">=</span> <span class="dt">Vector2</span><span class="at">.new</span>( <span class="fl">1.0</span>, <span class="fl">2.0</span> )</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Raylib::Vector2 x=1.0 y=2.0&gt;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="co"># ...</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>vec<span class="at">.set</span>( <span class="fl">3.0</span>, <span class="fl">4.0</span> )</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  #&lt;Raylib::Vector2 x=3.0 y=4.0&gt;</span></span></code></pre></div>
+<div class="note">
+<div class="title">
+<p>Note</p>
+</div>
+<p>Instead of keyword args, just use the usual <code>obj.writer=</code>
+methods.</p>
+</div>
+</section>
+<section id="raymath-bang-methods" class="level3">
+<h3>raymath bang! methods</h3>
+<p>raymath methods that return the same type as <code>self</code> have a
+<code>bang!</code> variant that - similar to the <code>bang!</code>
+methods in ruby core &amp; stdlib - modifies <code>self</code> instead
+of returning a copy of the object. Using the self-modifying
+<code>bang!</code> versions (when practical) is recommended, because the
+<code>bang!</code> version avoids creating a new ruby object.</p>
+</section>
+<section id="nested-structs" class="level3">
+<h3>Nested Structs</h3>
+<p>When a C struct contains another X struct, the lifetime of the
+internal struct is tied to the outer struct. The ruby objects that wrap
+both structs are implemented to have the same behavior. The object
+wrapping the internal struct is cresated when the containing object is
+created and the two objectx are permanently bound together. Due to this
+behavior, assigning to the outer object in the style of an
+<code>attr_writer</code> does <em>not</em> result in the outer object
+holding a reference to the given object. Instead, the data in the given
+object is <strong>copied</strong> to the outer object's permanent inner
+object. After asignment, the given object and the inner object that was
+modified will not he equal by <em>identify</em>, but will be equal by
+value.</p>
+<p>For more on this topic, see <a href="nested_structs.html">nested
+structs</a>.</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

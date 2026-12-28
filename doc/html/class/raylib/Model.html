@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Model (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="model-raylib" class="level1">
+<h1>Model (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#modelinitialize_params"><code>initialize_params</code></a>,
+<a href="#modelload"><code>load</code></a>, <a
+href="#modelnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bonematrices"><code>boneMatrices</code></a>, <a
+href="#bonematrices_equals"><code>boneMatrices=</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#currentpose"><code>currentPose</code></a>, <a
+href="#currentpose_equals"><code>currentPose=</code></a>, <a
+href="#get_bounding_box"><code>get_bounding_box</code></a>, <a
+href="#materialcount"><code>materialCount</code></a>, <a
+href="#materialcount_equals"><code>materialCount=</code></a>, <a
+href="#materials"><code>materials</code></a>, <a
+href="#materials_equals"><code>materials=</code></a>, <a
+href="#meshcount"><code>meshCount</code></a>, <a
+href="#meshcount_equals"><code>meshCount=</code></a>, <a
+href="#meshmaterial"><code>meshMaterial</code></a>, <a
+href="#meshmaterial_equals"><code>meshMaterial=</code></a>, <a
+href="#meshes"><code>meshes</code></a>, <a
+href="#meshes_equals"><code>meshes=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#set_mesh_material_bang"><code>set_mesh_material!</code></a>, <a
+href="#skeleton"><code>skeleton</code></a>, <a
+href="#skeleton_equals"><code>skeleton=</code></a>, <a
+href="#transform"><code>transform</code></a>, <a
+href="#transform_equals"><code>transform=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="modelinitialize_params" class="level3">
+<h3><code>Model.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:transform, :meshCount, :materialCount, :meshes, :materials, :meshMaterial, :skeleton, :currentPose, :boneMatrices]</code></p>
+</section>
+<section id="modelload" class="level3">
+<h3><code>Model.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#loadmodel"><code>LoadModel(fileName)</code></a></p>
+<p>Load model from files (meshes and materials)</p>
+</section>
+<section id="modelnew" class="level3">
+<h3><code>Model.new</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.new</span>()</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.new</span>(transform, meshCount, materialCount, meshes, materials, meshMaterial, skeleton, currentPose, boneMatrices)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.new</span>(<span class="kw">[</span>transform, meshCount, materialCount, meshes, materials, meshMaterial, skeleton, currentPose, boneMatrices<span class="kw">]</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Model</span><span class="at">.new</span>(<span class="wa">transform:</span> <span class="dt">Matrix</span>, <span class="wa">meshCount:</span> <span class="dt">Integer</span>, <span class="wa">materialCount:</span> <span class="dt">Integer</span>, <span class="wa">meshes:</span> <span class="dt">Mesh</span><span class="kw">[]</span>, <span class="wa">materials:</span> <span class="dt">Material</span><span class="kw">[]</span>, <span class="wa">meshMaterial:</span> <span class="dt">Integer</span><span class="kw">[]</span>, <span class="wa">skeleton:</span> <span class="dt">ModelSkeleton</span>, <span class="wa">currentPose:</span> <span class="dt">ModelAnimPose</span>, <span class="wa">boneMatrices:</span> <span class="dt">Matrix</span><span class="kw">[]</span>)</span></code></pre></div>
+<p>Create a new <code>Model</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bonematrices" class="level3">
+<h3><code>#boneMatrices</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.boneMatrices</span></span></code></pre></div>
+<p>Get field <code>boneMatrices</code> of <code>struct Model</code></p>
+<p>Bones animated transformation matrices</p>
+</section>
+<section id="bonematrices_equals" class="level3">
+<h3><code>#boneMatrices=</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.boneMatrices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>boneMatrices</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Bones animated transformation matrices</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.copy</span>( other_object_with_Model_getters )</span></code></pre></div>
+<p>Calls <code>#transform</code>, <code>#meshCount</code>,
+<code>#materialCount</code>, <code>#meshes</code>,
+<code>#materials</code>, <code>#meshMaterial</code>,
+<code>#skeleton</code>, <code>#currentPose</code>,
+<code>#boneMatrices</code> on the given object and writes the returned
+values to the corresponding attribute on self.</p>
+</section>
+<section id="currentpose" class="level3">
+<h3><code>#currentPose</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.currentPose</span></span></code></pre></div>
+<p>Get field <code>currentPose</code> of <code>struct Model</code></p>
+<p>Current animation pose (Transform[])</p>
+</section>
+<section id="currentpose_equals" class="level3">
+<h3><code>#currentPose=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.currentPose</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>currentPose</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Current animation pose (Transform[])</p>
+</section>
+<section id="get_bounding_box" class="level3">
+<h3><code>#get_bounding_box</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.get_bounding_box</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getmodelboundingbox"><code>GetModelBoundingBox(model)</code></a></p>
+<p>Compute model bounding box limits (considers all meshes)</p>
+</section>
+<section id="materialcount" class="level3">
+<h3><code>#materialCount</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.materialCount</span></span></code></pre></div>
+<p>Get field <code>materialCount</code> of <code>struct Model</code></p>
+<p>Number of materials</p>
+</section>
+<section id="materialcount_equals" class="level3">
+<h3><code>#materialCount=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.materialCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>materialCount</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Number of materials</p>
+</section>
+<section id="materials" class="level3">
+<h3><code>#materials</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.materials</span></span></code></pre></div>
+<p>Get field <code>materials</code> of <code>struct Model</code></p>
+<p>Materials array</p>
+</section>
+<section id="materials_equals" class="level3">
+<h3><code>#materials=</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.materials</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>materials</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Materials array</p>
+</section>
+<section id="meshcount" class="level3">
+<h3><code>#meshCount</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshCount</span></span></code></pre></div>
+<p>Get field <code>meshCount</code> of <code>struct Model</code></p>
+<p>Number of meshes</p>
+</section>
+<section id="meshcount_equals" class="level3">
+<h3><code>#meshCount=</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>meshCount</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Number of meshes</p>
+</section>
+<section id="meshmaterial" class="level3">
+<h3><code>#meshMaterial</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshMaterial</span></span></code></pre></div>
+<p>Get field <code>meshMaterial</code> of <code>struct Model</code></p>
+<p>Mesh material number</p>
+</section>
+<section id="meshmaterial_equals" class="level3">
+<h3><code>#meshMaterial=</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshMaterial</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>meshMaterial</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Mesh material number</p>
+</section>
+<section id="meshes" class="level3">
+<h3><code>#meshes</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshes</span></span></code></pre></div>
+<p>Get field <code>meshes</code> of <code>struct Model</code></p>
+<p>Meshes array</p>
+</section>
+<section id="meshes_equals" class="level3">
+<h3><code>#meshes=</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.meshes</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>meshes</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Meshes array</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="set_mesh_material_bang" class="level3">
+<h3><code>#set_mesh_material!</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.set_mesh_material!</span>(meshId, materialId)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#setmodelmeshmaterial"><code>SetModelMeshMaterial(model, meshId, materialId)</code></a></p>
+<p>Set material for a mesh</p>
+</section>
+<section id="skeleton" class="level3">
+<h3><code>#skeleton</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.skeleton</span></span></code></pre></div>
+<p>Get field <code>skeleton</code> of <code>struct Model</code></p>
+<p>Skeleton for animation</p>
+</section>
+<section id="skeleton_equals" class="level3">
+<h3><code>#skeleton=</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.skeleton</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>skeleton</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Skeleton for animation</p>
+</section>
+<section id="transform" class="level3">
+<h3><code>#transform</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.transform</span></span></code></pre></div>
+<p>Get field <code>transform</code> of <code>struct Model</code></p>
+<p>Local transform matrix</p>
+</section>
+<section id="transform_equals" class="level3">
+<h3><code>#transform=</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.transform</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>transform</code> of <code>struct Model</code> to
+<code>new_value</code></p>
+<p>Local transform matrix</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#unloadmodel"><code>UnloadModel(model)</code></a></p>
+<p>Unload model (including meshes) from memory (RAM and/or VRAM)</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>model<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#ismodelvalid"><code>IsModelValid(model)</code></a></p>
+<p>Check if model is valid (loaded in GPU, VAO/VBOs)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

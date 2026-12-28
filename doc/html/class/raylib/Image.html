@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Image (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="image-raylib" class="level1">
+<h1>Image (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#imageinitialize_params"><code>initialize_params</code></a>,
+<a href="#imageload"><code>load</code></a>, <a
+href="#imageload_anim"><code>load_anim</code></a>, <a
+href="#imageload_anim_from_memory"><code>load_anim_from_memory</code></a>,
+<a href="#imageload_from_screen"><code>load_from_screen</code></a>, <a
+href="#imageload_from_texture"><code>load_from_texture</code></a>, <a
+href="#imageload_raw"><code>load_raw</code></a>, <a
+href="#imagenew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#alpha_clear_bang"><code>alpha_clear!</code></a>, <a
+href="#alpha_crop_bang"><code>alpha_crop!</code></a>, <a
+href="#alpha_premultiply_bang"><code>alpha_premultiply!</code></a>, <a
+href="#blur_gaussian_bang"><code>blur_gaussian!</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#change_data_format_bang"><code>change_data_format!</code></a>, <a
+href="#clear_background_bang"><code>clear_background!</code></a>, <a
+href="#color_brightness_bang"><code>color_brightness!</code></a>, <a
+href="#color_contrast_bang"><code>color_contrast!</code></a>, <a
+href="#color_grayscale_bang"><code>color_grayscale!</code></a>, <a
+href="#color_invert_bang"><code>color_invert!</code></a>, <a
+href="#color_replace_bang"><code>color_replace!</code></a>, <a
+href="#color_tint_bang"><code>color_tint!</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#crop_bang"><code>crop!</code></a>, <a
+href="#data"><code>data</code></a>, <a
+href="#data_equals"><code>data=</code></a>, <a
+href="#dither_bang"><code>dither!</code></a>, <a
+href="#export"><code>export</code></a>, <a
+href="#flip_horizontal_bang"><code>flip_horizontal!</code></a>, <a
+href="#flip_vertical_bang"><code>flip_vertical!</code></a>, <a
+href="#format"><code>format</code></a>, <a
+href="#format_equals"><code>format=</code></a>, <a
+href="#format_name"><code>format_name</code></a>, <a
+href="#frame_data"><code>frame_data</code></a>, <a
+href="#frames"><code>frames</code></a>, <a
+href="#get_color"><code>get_color</code></a>, <a
+href="#get_image_alpha_border_bang"><code>get_image_alpha_border!</code></a>,
+<a href="#height"><code>height</code></a>, <a
+href="#height_equals"><code>height=</code></a>, <a
+href="#mipmaps"><code>mipmaps</code></a>, <a
+href="#mipmaps_bang"><code>mipmaps!</code></a>, <a
+href="#mipmaps_equals"><code>mipmaps=</code></a>, <a
+href="#resize_bang"><code>resize!</code></a>, <a
+href="#resizenn_bang"><code>resizeNN!</code></a>, <a
+href="#resize_canvas_bang"><code>resize_canvas!</code></a>, <a
+href="#rotate_bang"><code>rotate!</code></a>, <a
+href="#rotateccw_bang"><code>rotateCCW!</code></a>, <a
+href="#rotatecw_bang"><code>rotateCW!</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#to_pot_bang"><code>to_pot!</code></a>, <a
+href="#to_rectangle"><code>to_rectangle</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a>, <a
+href="#width"><code>width</code></a>, <a
+href="#width_equals"><code>width=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="imageinitialize_params" class="level3">
+<h3><code>Image.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:data, :width, :height, :mipmaps, :format]</code></p>
+</section>
+<section id="imageload" class="level3">
+<h3><code>Image.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimage"><code>LoadImage(fileName)</code></a></p>
+<p>Load image from file into CPU memory (RAM)</p>
+</section>
+<section id="imageload_anim" class="level3">
+<h3><code>Image.load_anim</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load_anim</span>(fileName, frames)</span></code></pre></div>
+<ul>
+<li><code>frames</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimageanim"><code>LoadImageAnim(fileName, frames)</code></a></p>
+<p>Load image sequence from file (frames appended to image.data)</p>
+</section>
+<section id="imageload_anim_from_memory" class="level3">
+<h3><code>Image.load_anim_from_memory</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load_anim_from_memory</span>(fileType, fileData, fileSize, frames)</span></code></pre></div>
+<ul>
+<li><code>frames</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimageanimfrommemory"><code>LoadImageAnimFromMemory(fileType, fileData, dataSize, frames)</code></a></p>
+<p>Load image sequence from memory buffer</p>
+</section>
+<section id="imageload_from_screen" class="level3">
+<h3><code>Image.load_from_screen</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load_from_screen</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimagefromscreen"><code>LoadImageFromScreen()</code></a></p>
+<p>Load image from screen buffer (screenshot)</p>
+</section>
+<section id="imageload_from_texture" class="level3">
+<h3><code>Image.load_from_texture</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load_from_texture</span>(texture)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimagefromtexture"><code>LoadImageFromTexture(texture)</code></a></p>
+<p>Load image from GPU texture data</p>
+</section>
+<section id="imageload_raw" class="level3">
+<h3><code>Image.load_raw</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.load_raw</span>(filename, width, height, <span class="fu">format</span>, headerSize)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadimageraw"><code>LoadImageRaw(fileName, width, height, format, headerSize)</code></a></p>
+<p>Load image from RAW file data</p>
+</section>
+<section id="imagenew" class="level3">
+<h3><code>Image.new</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.new</span>()</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.new</span>(data, width, height, mipmaps, <span class="fu">format</span>)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.new</span>(<span class="kw">[</span>data, width, height, mipmaps, <span class="fu">format</span><span class="kw">]</span>)</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Image</span><span class="at">.new</span>(<span class="wa">data:</span> <span class="dt">DataPointer_or_CArray</span>, <span class="wa">width:</span> <span class="dt">Integer</span>, <span class="wa">height:</span> <span class="dt">Integer</span>, <span class="wa">mipmaps:</span> <span class="dt">Integer</span>, <span class="wa">format:</span> <span class="dt">Integer</span>)</span></code></pre></div>
+<p>Create a new <code>Image</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="alpha_clear_bang" class="level3">
+<h3><code>#alpha_clear!</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.alpha_clear!</span>(color, threshold)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagealphaclear"><code>ImageAlphaClear(image, color, threshold)</code></a></p>
+<p>Clear alpha channel to desired color</p>
+</section>
+<section id="alpha_crop_bang" class="level3">
+<h3><code>#alpha_crop!</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.alpha_crop!</span>(threshold)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagealphacrop"><code>ImageAlphaCrop(image, threshold)</code></a></p>
+<p>Crop image depending on alpha value</p>
+</section>
+<section id="alpha_premultiply_bang" class="level3">
+<h3><code>#alpha_premultiply!</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.alpha_premultiply!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagealphapremultiply"><code>ImageAlphaPremultiply(image)</code></a></p>
+<p>Premultiply alpha channel</p>
+</section>
+<section id="blur_gaussian_bang" class="level3">
+<h3><code>#blur_gaussian!</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.blur_gaussian!</span>(blurResize)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageblurgaussian"><code>ImageBlurGaussian(image, blurSize)</code></a></p>
+<p>Apply Gaussian blur using a box blur approximation</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="change_data_format_bang" class="level3">
+<h3><code>#change_data_format!</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.change_data_format!</span>(newFormat)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageformat"><code>ImageFormat(image, newFormat)</code></a></p>
+<p>Convert image data to desired format</p>
+</section>
+<section id="clear_background_bang" class="level3">
+<h3><code>#clear_background!</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.clear_background!</span>(color)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageclearbackground"><code>ImageClearBackground(dst, color)</code></a></p>
+<p>Clear image background with provided color</p>
+</section>
+<section id="color_brightness_bang" class="level3">
+<h3><code>#color_brightness!</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_brightness!</span>(brightness)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolorbrightness"><code>ImageColorBrightness(image, brightness)</code></a></p>
+<p>Modify image color: brightness (-255 to 255)</p>
+</section>
+<section id="color_contrast_bang" class="level3">
+<h3><code>#color_contrast!</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_contrast!</span>(contrast)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolorcontrast"><code>ImageColorContrast(image, contrast)</code></a></p>
+<p>Modify image color: contrast (-100 to 100)</p>
+</section>
+<section id="color_grayscale_bang" class="level3">
+<h3><code>#color_grayscale!</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_grayscale!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolorgrayscale"><code>ImageColorGrayscale(image)</code></a></p>
+<p>Modify image color: grayscale</p>
+</section>
+<section id="color_invert_bang" class="level3">
+<h3><code>#color_invert!</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_invert!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolorinvert"><code>ImageColorInvert(image)</code></a></p>
+<p>Modify image color: invert</p>
+</section>
+<section id="color_replace_bang" class="level3">
+<h3><code>#color_replace!</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_replace!</span>(color, replace)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolorreplace"><code>ImageColorReplace(image, color, replace)</code></a></p>
+<p>Modify image color: replace color</p>
+</section>
+<section id="color_tint_bang" class="level3">
+<h3><code>#color_tint!</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.color_tint!</span>(color)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecolortint"><code>ImageColorTint(image, color)</code></a></p>
+<p>Modify image color: tint</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.copy</span>( other_object_with_Image_getters )</span></code></pre></div>
+<p>Calls <code>#data</code>, <code>#width</code>, <code>#height</code>,
+<code>#mipmaps</code>, <code>#format</code> on the given object and
+writes the returned values to the corresponding attribute on self.</p>
+</section>
+<section id="crop_bang" class="level3">
+<h3><code>#crop!</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.crop!</span>(crop)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagecrop"><code>ImageCrop(image, crop)</code></a></p>
+<p>Crop an image to a defined rectangle</p>
+</section>
+<section id="data" class="level3">
+<h3><code>#data</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.data</span></span></code></pre></div>
+<p>Get field <code>data</code> of <code>struct Image</code></p>
+<p>Image raw data</p>
+</section>
+<section id="data_equals" class="level3">
+<h3><code>#data=</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.data</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>data</code> of <code>struct Image</code> to
+<code>new_value</code></p>
+<p>Image raw data</p>
+</section>
+<section id="dither_bang" class="level3">
+<h3><code>#dither!</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.dither!</span>(rBpp, gBpp, bBpp, aBpp)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagedither"><code>ImageDither(image, rBpp, gBpp, bBpp, aBpp)</code></a></p>
+<p>Dither image data to 16bpp or lower (Floyd-Steinberg dithering)</p>
+</section>
+<section id="export" class="level3">
+<h3><code>#export</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.export</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#exportimage"><code>ExportImage(image, fileName)</code></a></p>
+<p>Export image data to file, returns true on success</p>
+</section>
+<section id="flip_horizontal_bang" class="level3">
+<h3><code>#flip_horizontal!</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.flip_horizontal!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagefliphorizontal"><code>ImageFlipHorizontal(image)</code></a></p>
+<p>Flip image horizontally</p>
+</section>
+<section id="flip_vertical_bang" class="level3">
+<h3><code>#flip_vertical!</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.flip_vertical!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageflipvertical"><code>ImageFlipVertical(image)</code></a></p>
+<p>Flip image vertically</p>
+</section>
+<section id="format" class="level3">
+<h3><code>#format</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.format</span></span></code></pre></div>
+<p>Get field <code>format</code> of <code>struct Image</code></p>
+<p>Data format (PixelFormat type)</p>
+</section>
+<section id="format_equals" class="level3">
+<h3><code>#format=</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.format</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>format</code> of <code>struct Image</code> to
+<code>new_value</code></p>
+<p>Data format (PixelFormat type)</p>
+</section>
+<section id="format_name" class="level3">
+<h3><code>#format_name</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.format_name</span></span></code></pre></div>
+<p>Returns the name of the image pixel <a
+href="#format"><code>format</code></a>.</p>
+</section>
+<section id="frame_data" class="level3">
+<h3><code>#frame_data</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.frame_data</span>(frame)</span></code></pre></div>
+<p>Returns a <code>CArray</code> that wraps the data for the requested
+<code>frame</code>. If the image <a
+href="#format"><code>format</code></a> is uncompressed, the typw of
+CArray returned will match the pixel format. If the image <a
+href="#format"><code>format</code></a> is a compressed pixel format, the
+frame data will be copies into an opaque <code>CArray::Void</code>.</p>
+</section>
+<section id="frames" class="level3">
+<h3><code>#frames</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.frames</span></span></code></pre></div>
+<p>Returns the number of image frames that were loaded by <a
+href="#imageload_anim"><code>load_anim</code></a>. Use <a
+href="#frame_data"><code>frame_data</code></a> to access individual
+frames.</p>
+</section>
+<section id="get_color" class="level3">
+<h3><code>#get_color</code></h3>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.get_color</span>(<span class="op">*</span>_)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#getimagecolor"><code>GetImageColor(image, x, y)</code></a></p>
+<p>Get image pixel color at (x, y) position</p>
+</section>
+<section id="get_image_alpha_border_bang" class="level3">
+<h3><code>#get_image_alpha_border!</code></h3>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.get_image_alpha_border!</span>(threshold)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#getimagealphaborder"><code>GetImageAlphaBorder(image, threshold)</code></a></p>
+<p>Get image alpha border rectangle</p>
+</section>
+<section id="height" class="level3">
+<h3><code>#height</code></h3>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.height</span></span></code></pre></div>
+<p>Get field <code>height</code> of <code>struct Image</code></p>
+<p>Image base height</p>
+</section>
+<section id="height_equals" class="level3">
+<h3><code>#height=</code></h3>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.height</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>height</code> of <code>struct Image</code> to
+<code>new_value</code></p>
+<p>Image base height</p>
+</section>
+<section id="mipmaps" class="level3">
+<h3><code>#mipmaps</code></h3>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.mipmaps</span></span></code></pre></div>
+<p>Get field <code>mipmaps</code> of <code>struct Image</code></p>
+<p>Mipmap levels, 1 by default</p>
+</section>
+<section id="mipmaps_bang" class="level3">
+<h3><code>#mipmaps!</code></h3>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.mipmaps!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagemipmaps"><code>ImageMipmaps(image)</code></a></p>
+<p>Compute all mipmap levels for a provided image</p>
+</section>
+<section id="mipmaps_equals" class="level3">
+<h3><code>#mipmaps=</code></h3>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.mipmaps</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>mipmaps</code> of <code>struct Image</code> to
+<code>new_value</code></p>
+<p>Mipmap levels, 1 by default</p>
+</section>
+<section id="resize_bang" class="level3">
+<h3><code>#resize!</code></h3>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.resize!</span>(newWidth, newHeight)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageresize"><code>ImageResize(image, newWidth, newHeight)</code></a></p>
+<p>Resize image (Bicubic scaling algorithm)</p>
+</section>
+<section id="resizenn_bang" class="level3">
+<h3><code>#resizeNN!</code></h3>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.resizeNN!</span>(newWidth, newHeight)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageresizenn"><code>ImageResizeNN(image, newWidth, newHeight)</code></a></p>
+<p>Resize image (Nearest-Neighbor scaling algorithm)</p>
+</section>
+<section id="resize_canvas_bang" class="level3">
+<h3><code>#resize_canvas!</code></h3>
+<div class="sourceCode" id="cb44"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.resize_canvas!</span>(newWidth, newHeight, offsetX, offsetY, fill)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imageresizecanvas"><code>ImageResizeCanvas(image, newWidth, newHeight, offsetX, offsetY, fill)</code></a></p>
+<p>Resize canvas and fill with color</p>
+</section>
+<section id="rotate_bang" class="level3">
+<h3><code>#rotate!</code></h3>
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.rotate!</span>(degrees)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagerotate"><code>ImageRotate(image, degrees)</code></a></p>
+<p>Rotate image by input angle in degrees (-359 to 359)</p>
+</section>
+<section id="rotateccw_bang" class="level3">
+<h3><code>#rotateCCW!</code></h3>
+<div class="sourceCode" id="cb46"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.rotateCCW!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagerotateccw"><code>ImageRotateCCW(image)</code></a></p>
+<p>Rotate image counter-clockwise 90deg</p>
+</section>
+<section id="rotatecw_bang" class="level3">
+<h3><code>#rotateCW!</code></h3>
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.rotateCW!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagerotatecw"><code>ImageRotateCW(image)</code></a></p>
+<p>Rotate image clockwise 90deg</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb48"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="to_pot_bang" class="level3">
+<h3><code>#to_pot!</code></h3>
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.to_pot!</span>(fill)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#imagetopot"><code>ImageToPOT(image, fill)</code></a></p>
+<p>Convert image to POT (power-of-two)</p>
+</section>
+<section id="to_rectangle" class="level3">
+<h3><code>#to_rectangle</code></h3>
+<div class="sourceCode" id="cb50"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.to_rectangle</span></span></code></pre></div>
+<p>Returns <code>Rectangle.new(0, 0, width, height)</code></p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#unloadimage"><code>UnloadImage(image)</code></a></p>
+<p>Unload image from CPU memory (RAM)</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb52"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#isimagevalid"><code>IsImageValid(image)</code></a></p>
+<p>Check if an image is valid (data and parameters)</p>
+</section>
+<section id="width" class="level3">
+<h3><code>#width</code></h3>
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.width</span></span></code></pre></div>
+<p>Get field <code>width</code> of <code>struct Image</code></p>
+<p>Image base width</p>
+</section>
+<section id="width_equals" class="level3">
+<h3><code>#width=</code></h3>
+<div class="sourceCode" id="cb54"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>image<span class="at">.width</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>width</code> of <code>struct Image</code> to
+<code>new_value</code></p>
+<p>Image base width</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

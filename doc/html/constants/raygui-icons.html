@@ -1,0 +1,2349 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raygui</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raygui" class="level1">
+<h1>raygui</h1>
+<div id="icon_sheet_container">
+
+<p><map name="iconmap"><area shape="rect" coords="0,0,15,15" alt="ICON_FOLDER_FILE_OPEN" href="#icon_folder_file_open" title="ICON_FOLDER_FILE_OPEN" /><area shape="rect" coords="16,0,31,15" alt="ICON_FILE_SAVE_CLASSIC" href="#icon_file_save_classic" title="ICON_FILE_SAVE_CLASSIC" /><area shape="rect" coords="32,0,47,15" alt="ICON_FOLDER_OPEN" href="#icon_folder_open" title="ICON_FOLDER_OPEN" /><area shape="rect" coords="48,0,63,15" alt="ICON_FOLDER_SAVE" href="#icon_folder_save" title="ICON_FOLDER_SAVE" /><area shape="rect" coords="64,0,79,15" alt="ICON_FILE_OPEN" href="#icon_file_open" title="ICON_FILE_OPEN" /><area shape="rect" coords="80,0,95,15" alt="ICON_FILE_SAVE" href="#icon_file_save" title="ICON_FILE_SAVE" /><area shape="rect" coords="96,0,111,15" alt="ICON_FILE_EXPORT" href="#icon_file_export" title="ICON_FILE_EXPORT" /><area shape="rect" coords="112,0,127,15" alt="ICON_FILE_ADD" href="#icon_file_add" title="ICON_FILE_ADD" /><area shape="rect" coords="128,0,143,15" alt="ICON_FILE_DELETE" href="#icon_file_delete" title="ICON_FILE_DELETE" /><area shape="rect" coords="144,0,159,15" alt="ICON_FILETYPE_TEXT" href="#icon_filetype_text" title="ICON_FILETYPE_TEXT" /><area shape="rect" coords="160,0,175,15" alt="ICON_FILETYPE_AUDIO" href="#icon_filetype_audio" title="ICON_FILETYPE_AUDIO" /><area shape="rect" coords="176,0,191,15" alt="ICON_FILETYPE_IMAGE" href="#icon_filetype_image" title="ICON_FILETYPE_IMAGE" /><area shape="rect" coords="192,0,207,15" alt="ICON_FILETYPE_PLAY" href="#icon_filetype_play" title="ICON_FILETYPE_PLAY" /><area shape="rect" coords="208,0,223,15" alt="ICON_FILETYPE_VIDEO" href="#icon_filetype_video" title="ICON_FILETYPE_VIDEO" /><area shape="rect" coords="224,0,239,15" alt="ICON_FILETYPE_INFO" href="#icon_filetype_info" title="ICON_FILETYPE_INFO" /><area shape="rect" coords="240,0,255,15" alt="ICON_FILE_COPY" href="#icon_file_copy" title="ICON_FILE_COPY" /><area shape="rect" coords="0,16,15,31" alt="ICON_FILE_CUT" href="#icon_file_cut" title="ICON_FILE_CUT" /><area shape="rect" coords="16,16,31,31" alt="ICON_FILE_PASTE" href="#icon_file_paste" title="ICON_FILE_PASTE" /><area shape="rect" coords="32,16,47,31" alt="ICON_CURSOR_HAND" href="#icon_cursor_hand" title="ICON_CURSOR_HAND" /><area shape="rect" coords="48,16,63,31" alt="ICON_CURSOR_POINTER" href="#icon_cursor_pointer" title="ICON_CURSOR_POINTER" /><area shape="rect" coords="64,16,79,31" alt="ICON_CURSOR_CLASSIC" href="#icon_cursor_classic" title="ICON_CURSOR_CLASSIC" /><area shape="rect" coords="80,16,95,31" alt="ICON_PENCIL" href="#icon_pencil" title="ICON_PENCIL" /><area shape="rect" coords="96,16,111,31" alt="ICON_PENCIL_BIG" href="#icon_pencil_big" title="ICON_PENCIL_BIG" /><area shape="rect" coords="112,16,127,31" alt="ICON_BRUSH_CLASSIC" href="#icon_brush_classic" title="ICON_BRUSH_CLASSIC" /><area shape="rect" coords="128,16,143,31" alt="ICON_BRUSH_PAINTER" href="#icon_brush_painter" title="ICON_BRUSH_PAINTER" /><area shape="rect" coords="144,16,159,31" alt="ICON_WATER_DROP" href="#icon_water_drop" title="ICON_WATER_DROP" /><area shape="rect" coords="160,16,175,31" alt="ICON_COLOR_PICKER" href="#icon_color_picker" title="ICON_COLOR_PICKER" /><area shape="rect" coords="176,16,191,31" alt="ICON_RUBBER" href="#icon_rubber" title="ICON_RUBBER" /><area shape="rect" coords="192,16,207,31" alt="ICON_COLOR_BUCKET" href="#icon_color_bucket" title="ICON_COLOR_BUCKET" /><area shape="rect" coords="208,16,223,31" alt="ICON_TEXT_T" href="#icon_text_t" title="ICON_TEXT_T" /><area shape="rect" coords="224,16,239,31" alt="ICON_TEXT_A" href="#icon_text_a" title="ICON_TEXT_A" /><area shape="rect" coords="240,16,255,31" alt="ICON_SCALE" href="#icon_scale" title="ICON_SCALE" /><area shape="rect" coords="0,32,15,47" alt="ICON_RESIZE" href="#icon_resize" title="ICON_RESIZE" /><area shape="rect" coords="16,32,31,47" alt="ICON_FILTER_POINT" href="#icon_filter_point" title="ICON_FILTER_POINT" /><area shape="rect" coords="32,32,47,47" alt="ICON_FILTER_BILINEAR" href="#icon_filter_bilinear" title="ICON_FILTER_BILINEAR" /><area shape="rect" coords="48,32,63,47" alt="ICON_CROP" href="#icon_crop" title="ICON_CROP" /><area shape="rect" coords="64,32,79,47" alt="ICON_CROP_ALPHA" href="#icon_crop_alpha" title="ICON_CROP_ALPHA" /><area shape="rect" coords="80,32,95,47" alt="ICON_SQUARE_TOGGLE" href="#icon_square_toggle" title="ICON_SQUARE_TOGGLE" /><area shape="rect" coords="96,32,111,47" alt="ICON_SYMMETRY" href="#icon_symmetry" title="ICON_SYMMETRY" /><area shape="rect" coords="112,32,127,47" alt="ICON_SYMMETRY_HORIZONTAL" href="#icon_symmetry_horizontal" title="ICON_SYMMETRY_HORIZONTAL" /><area shape="rect" coords="128,32,143,47" alt="ICON_SYMMETRY_VERTICAL" href="#icon_symmetry_vertical" title="ICON_SYMMETRY_VERTICAL" /><area shape="rect" coords="144,32,159,47" alt="ICON_LENS" href="#icon_lens" title="ICON_LENS" /><area shape="rect" coords="160,32,175,47" alt="ICON_LENS_BIG" href="#icon_lens_big" title="ICON_LENS_BIG" /><area shape="rect" coords="176,32,191,47" alt="ICON_EYE_ON" href="#icon_eye_on" title="ICON_EYE_ON" /><area shape="rect" coords="192,32,207,47" alt="ICON_EYE_OFF" href="#icon_eye_off" title="ICON_EYE_OFF" /><area shape="rect" coords="208,32,223,47" alt="ICON_FILTER_TOP" href="#icon_filter_top" title="ICON_FILTER_TOP" /><area shape="rect" coords="224,32,239,47" alt="ICON_FILTER" href="#icon_filter" title="ICON_FILTER" /><area shape="rect" coords="240,32,255,47" alt="ICON_TARGET_POINT" href="#icon_target_point" title="ICON_TARGET_POINT" /><area shape="rect" coords="0,48,15,63" alt="ICON_TARGET_SMALL" href="#icon_target_small" title="ICON_TARGET_SMALL" /><area shape="rect" coords="16,48,31,63" alt="ICON_TARGET_BIG" href="#icon_target_big" title="ICON_TARGET_BIG" /><area shape="rect" coords="32,48,47,63" alt="ICON_TARGET_MOVE" href="#icon_target_move" title="ICON_TARGET_MOVE" /><area shape="rect" coords="48,48,63,63" alt="ICON_CURSOR_MOVE" href="#icon_cursor_move" title="ICON_CURSOR_MOVE" /><area shape="rect" coords="64,48,79,63" alt="ICON_CURSOR_SCALE" href="#icon_cursor_scale" title="ICON_CURSOR_SCALE" /><area shape="rect" coords="80,48,95,63" alt="ICON_CURSOR_SCALE_RIGHT" href="#icon_cursor_scale_right" title="ICON_CURSOR_SCALE_RIGHT" /><area shape="rect" coords="96,48,111,63" alt="ICON_CURSOR_SCALE_LEFT" href="#icon_cursor_scale_left" title="ICON_CURSOR_SCALE_LEFT" /><area shape="rect" coords="112,48,127,63" alt="ICON_UNDO" href="#icon_undo" title="ICON_UNDO" /><area shape="rect" coords="128,48,143,63" alt="ICON_REDO" href="#icon_redo" title="ICON_REDO" /><area shape="rect" coords="144,48,159,63" alt="ICON_REREDO" href="#icon_reredo" title="ICON_REREDO" /><area shape="rect" coords="160,48,175,63" alt="ICON_MUTATE" href="#icon_mutate" title="ICON_MUTATE" /><area shape="rect" coords="176,48,191,63" alt="ICON_ROTATE" href="#icon_rotate" title="ICON_ROTATE" /><area shape="rect" coords="192,48,207,63" alt="ICON_REPEAT" href="#icon_repeat" title="ICON_REPEAT" /><area shape="rect" coords="208,48,223,63" alt="ICON_SHUFFLE" href="#icon_shuffle" title="ICON_SHUFFLE" /><area shape="rect" coords="224,48,239,63" alt="ICON_EMPTYBOX" href="#icon_emptybox" title="ICON_EMPTYBOX" /><area shape="rect" coords="240,48,255,63" alt="ICON_TARGET" href="#icon_target" title="ICON_TARGET" /><area shape="rect" coords="0,64,15,79" alt="ICON_TARGET_SMALL_FILL" href="#icon_target_small_fill" title="ICON_TARGET_SMALL_FILL" /><area shape="rect" coords="16,64,31,79" alt="ICON_TARGET_BIG_FILL" href="#icon_target_big_fill" title="ICON_TARGET_BIG_FILL" /><area shape="rect" coords="32,64,47,79" alt="ICON_TARGET_MOVE_FILL" href="#icon_target_move_fill" title="ICON_TARGET_MOVE_FILL" /><area shape="rect" coords="48,64,63,79" alt="ICON_CURSOR_MOVE_FILL" href="#icon_cursor_move_fill" title="ICON_CURSOR_MOVE_FILL" /><area shape="rect" coords="64,64,79,79" alt="ICON_CURSOR_SCALE_FILL" href="#icon_cursor_scale_fill" title="ICON_CURSOR_SCALE_FILL" /><area shape="rect" coords="80,64,95,79" alt="ICON_CURSOR_SCALE_RIGHT_FILL" href="#icon_cursor_scale_right_fill" title="ICON_CURSOR_SCALE_RIGHT_FILL" /><area shape="rect" coords="96,64,111,79" alt="ICON_CURSOR_SCALE_LEFT_FILL" href="#icon_cursor_scale_left_fill" title="ICON_CURSOR_SCALE_LEFT_FILL" /><area shape="rect" coords="112,64,127,79" alt="ICON_UNDO_FILL" href="#icon_undo_fill" title="ICON_UNDO_FILL" /><area shape="rect" coords="128,64,143,79" alt="ICON_REDO_FILL" href="#icon_redo_fill" title="ICON_REDO_FILL" /><area shape="rect" coords="144,64,159,79" alt="ICON_REREDO_FILL" href="#icon_reredo_fill" title="ICON_REREDO_FILL" /><area shape="rect" coords="160,64,175,79" alt="ICON_MUTATE_FILL" href="#icon_mutate_fill" title="ICON_MUTATE_FILL" /><area shape="rect" coords="176,64,191,79" alt="ICON_ROTATE_FILL" href="#icon_rotate_fill" title="ICON_ROTATE_FILL" /><area shape="rect" coords="192,64,207,79" alt="ICON_REPEAT_FILL" href="#icon_repeat_fill" title="ICON_REPEAT_FILL" /><area shape="rect" coords="208,64,223,79" alt="ICON_SHUFFLE_FILL" href="#icon_shuffle_fill" title="ICON_SHUFFLE_FILL" /><area shape="rect" coords="224,64,239,79" alt="ICON_EMPTYBOX_SMALL" href="#icon_emptybox_small" title="ICON_EMPTYBOX_SMALL" /><area shape="rect" coords="240,64,255,79" alt="ICON_BOX" href="#icon_box" title="ICON_BOX" /><area shape="rect" coords="0,80,15,95" alt="ICON_BOX_TOP" href="#icon_box_top" title="ICON_BOX_TOP" /><area shape="rect" coords="16,80,31,95" alt="ICON_BOX_TOP_RIGHT" href="#icon_box_top_right" title="ICON_BOX_TOP_RIGHT" /><area shape="rect" coords="32,80,47,95" alt="ICON_BOX_RIGHT" href="#icon_box_right" title="ICON_BOX_RIGHT" /><area shape="rect" coords="48,80,63,95" alt="ICON_BOX_BOTTOM_RIGHT" href="#icon_box_bottom_right" title="ICON_BOX_BOTTOM_RIGHT" /><area shape="rect" coords="64,80,79,95" alt="ICON_BOX_BOTTOM" href="#icon_box_bottom" title="ICON_BOX_BOTTOM" /><area shape="rect" coords="80,80,95,95" alt="ICON_BOX_BOTTOM_LEFT" href="#icon_box_bottom_left" title="ICON_BOX_BOTTOM_LEFT" /><area shape="rect" coords="96,80,111,95" alt="ICON_BOX_LEFT" href="#icon_box_left" title="ICON_BOX_LEFT" /><area shape="rect" coords="112,80,127,95" alt="ICON_BOX_TOP_LEFT" href="#icon_box_top_left" title="ICON_BOX_TOP_LEFT" /><area shape="rect" coords="128,80,143,95" alt="ICON_BOX_CENTER" href="#icon_box_center" title="ICON_BOX_CENTER" /><area shape="rect" coords="144,80,159,95" alt="ICON_BOX_CIRCLE_MASK" href="#icon_box_circle_mask" title="ICON_BOX_CIRCLE_MASK" /><area shape="rect" coords="160,80,175,95" alt="ICON_POT" href="#icon_pot" title="ICON_POT" /><area shape="rect" coords="176,80,191,95" alt="ICON_ALPHA_MULTIPLY" href="#icon_alpha_multiply" title="ICON_ALPHA_MULTIPLY" /><area shape="rect" coords="192,80,207,95" alt="ICON_ALPHA_CLEAR" href="#icon_alpha_clear" title="ICON_ALPHA_CLEAR" /><area shape="rect" coords="208,80,223,95" alt="ICON_DITHERING" href="#icon_dithering" title="ICON_DITHERING" /><area shape="rect" coords="224,80,239,95" alt="ICON_MIPMAPS" href="#icon_mipmaps" title="ICON_MIPMAPS" /><area shape="rect" coords="240,80,255,95" alt="ICON_BOX_GRID" href="#icon_box_grid" title="ICON_BOX_GRID" /><area shape="rect" coords="0,96,15,111" alt="ICON_GRID" href="#icon_grid" title="ICON_GRID" /><area shape="rect" coords="16,96,31,111" alt="ICON_BOX_CORNERS_SMALL" href="#icon_box_corners_small" title="ICON_BOX_CORNERS_SMALL" /><area shape="rect" coords="32,96,47,111" alt="ICON_BOX_CORNERS_BIG" href="#icon_box_corners_big" title="ICON_BOX_CORNERS_BIG" /><area shape="rect" coords="48,96,63,111" alt="ICON_FOUR_BOXES" href="#icon_four_boxes" title="ICON_FOUR_BOXES" /><area shape="rect" coords="64,96,79,111" alt="ICON_GRID_FILL" href="#icon_grid_fill" title="ICON_GRID_FILL" /><area shape="rect" coords="80,96,95,111" alt="ICON_BOX_MULTISIZE" href="#icon_box_multisize" title="ICON_BOX_MULTISIZE" /><area shape="rect" coords="96,96,111,111" alt="ICON_ZOOM_SMALL" href="#icon_zoom_small" title="ICON_ZOOM_SMALL" /><area shape="rect" coords="112,96,127,111" alt="ICON_ZOOM_MEDIUM" href="#icon_zoom_medium" title="ICON_ZOOM_MEDIUM" /><area shape="rect" coords="128,96,143,111" alt="ICON_ZOOM_BIG" href="#icon_zoom_big" title="ICON_ZOOM_BIG" /><area shape="rect" coords="144,96,159,111" alt="ICON_ZOOM_ALL" href="#icon_zoom_all" title="ICON_ZOOM_ALL" /><area shape="rect" coords="160,96,175,111" alt="ICON_ZOOM_CENTER" href="#icon_zoom_center" title="ICON_ZOOM_CENTER" /><area shape="rect" coords="176,96,191,111" alt="ICON_BOX_DOTS_SMALL" href="#icon_box_dots_small" title="ICON_BOX_DOTS_SMALL" /><area shape="rect" coords="192,96,207,111" alt="ICON_BOX_DOTS_BIG" href="#icon_box_dots_big" title="ICON_BOX_DOTS_BIG" /><area shape="rect" coords="208,96,223,111" alt="ICON_BOX_CONCENTRIC" href="#icon_box_concentric" title="ICON_BOX_CONCENTRIC" /><area shape="rect" coords="224,96,239,111" alt="ICON_BOX_GRID_BIG" href="#icon_box_grid_big" title="ICON_BOX_GRID_BIG" /><area shape="rect" coords="240,96,255,111" alt="ICON_OK_TICK" href="#icon_ok_tick" title="ICON_OK_TICK" /><area shape="rect" coords="0,112,15,127" alt="ICON_CROSS" href="#icon_cross" title="ICON_CROSS" /><area shape="rect" coords="16,112,31,127" alt="ICON_ARROW_LEFT" href="#icon_arrow_left" title="ICON_ARROW_LEFT" /><area shape="rect" coords="32,112,47,127" alt="ICON_ARROW_RIGHT" href="#icon_arrow_right" title="ICON_ARROW_RIGHT" /><area shape="rect" coords="48,112,63,127" alt="ICON_ARROW_DOWN" href="#icon_arrow_down" title="ICON_ARROW_DOWN" /><area shape="rect" coords="64,112,79,127" alt="ICON_ARROW_UP" href="#icon_arrow_up" title="ICON_ARROW_UP" /><area shape="rect" coords="80,112,95,127" alt="ICON_ARROW_LEFT_FILL" href="#icon_arrow_left_fill" title="ICON_ARROW_LEFT_FILL" /><area shape="rect" coords="96,112,111,127" alt="ICON_ARROW_RIGHT_FILL" href="#icon_arrow_right_fill" title="ICON_ARROW_RIGHT_FILL" /><area shape="rect" coords="112,112,127,127" alt="ICON_ARROW_DOWN_FILL" href="#icon_arrow_down_fill" title="ICON_ARROW_DOWN_FILL" /><area shape="rect" coords="128,112,143,127" alt="ICON_ARROW_UP_FILL" href="#icon_arrow_up_fill" title="ICON_ARROW_UP_FILL" /><area shape="rect" coords="144,112,159,127" alt="ICON_AUDIO" href="#icon_audio" title="ICON_AUDIO" /><area shape="rect" coords="160,112,175,127" alt="ICON_FX" href="#icon_fx" title="ICON_FX" /><area shape="rect" coords="176,112,191,127" alt="ICON_WAVE" href="#icon_wave" title="ICON_WAVE" /><area shape="rect" coords="192,112,207,127" alt="ICON_WAVE_SINUS" href="#icon_wave_sinus" title="ICON_WAVE_SINUS" /><area shape="rect" coords="208,112,223,127" alt="ICON_WAVE_SQUARE" href="#icon_wave_square" title="ICON_WAVE_SQUARE" /><area shape="rect" coords="224,112,239,127" alt="ICON_WAVE_TRIANGULAR" href="#icon_wave_triangular" title="ICON_WAVE_TRIANGULAR" /><area shape="rect" coords="240,112,255,127" alt="ICON_CROSS_SMALL" href="#icon_cross_small" title="ICON_CROSS_SMALL" /><area shape="rect" coords="0,128,15,143" alt="ICON_PLAYER_PREVIOUS" href="#icon_player_previous" title="ICON_PLAYER_PREVIOUS" /><area shape="rect" coords="16,128,31,143" alt="ICON_PLAYER_PLAY_BACK" href="#icon_player_play_back" title="ICON_PLAYER_PLAY_BACK" /><area shape="rect" coords="32,128,47,143" alt="ICON_PLAYER_PLAY" href="#icon_player_play" title="ICON_PLAYER_PLAY" /><area shape="rect" coords="48,128,63,143" alt="ICON_PLAYER_PAUSE" href="#icon_player_pause" title="ICON_PLAYER_PAUSE" /><area shape="rect" coords="64,128,79,143" alt="ICON_PLAYER_STOP" href="#icon_player_stop" title="ICON_PLAYER_STOP" /><area shape="rect" coords="80,128,95,143" alt="ICON_PLAYER_NEXT" href="#icon_player_next" title="ICON_PLAYER_NEXT" /><area shape="rect" coords="96,128,111,143" alt="ICON_PLAYER_RECORD" href="#icon_player_record" title="ICON_PLAYER_RECORD" /><area shape="rect" coords="112,128,127,143" alt="ICON_MAGNET" href="#icon_magnet" title="ICON_MAGNET" /><area shape="rect" coords="128,128,143,143" alt="ICON_LOCK_CLOSE" href="#icon_lock_close" title="ICON_LOCK_CLOSE" /><area shape="rect" coords="144,128,159,143" alt="ICON_LOCK_OPEN" href="#icon_lock_open" title="ICON_LOCK_OPEN" /><area shape="rect" coords="160,128,175,143" alt="ICON_CLOCK" href="#icon_clock" title="ICON_CLOCK" /><area shape="rect" coords="176,128,191,143" alt="ICON_TOOLS" href="#icon_tools" title="ICON_TOOLS" /><area shape="rect" coords="192,128,207,143" alt="ICON_GEAR" href="#icon_gear" title="ICON_GEAR" /><area shape="rect" coords="208,128,223,143" alt="ICON_GEAR_BIG" href="#icon_gear_big" title="ICON_GEAR_BIG" /><area shape="rect" coords="224,128,239,143" alt="ICON_BIN" href="#icon_bin" title="ICON_BIN" /><area shape="rect" coords="240,128,255,143" alt="ICON_HAND_POINTER" href="#icon_hand_pointer" title="ICON_HAND_POINTER" /><area shape="rect" coords="0,144,15,159" alt="ICON_LASER" href="#icon_laser" title="ICON_LASER" /><area shape="rect" coords="16,144,31,159" alt="ICON_COIN" href="#icon_coin" title="ICON_COIN" /><area shape="rect" coords="32,144,47,159" alt="ICON_EXPLOSION" href="#icon_explosion" title="ICON_EXPLOSION" /><area shape="rect" coords="48,144,63,159" alt="ICON_1UP" href="#icon_1up" title="ICON_1UP" /><area shape="rect" coords="64,144,79,159" alt="ICON_PLAYER" href="#icon_player" title="ICON_PLAYER" /><area shape="rect" coords="80,144,95,159" alt="ICON_PLAYER_JUMP" href="#icon_player_jump" title="ICON_PLAYER_JUMP" /><area shape="rect" coords="96,144,111,159" alt="ICON_KEY" href="#icon_key" title="ICON_KEY" /><area shape="rect" coords="112,144,127,159" alt="ICON_DEMON" href="#icon_demon" title="ICON_DEMON" /><area shape="rect" coords="128,144,143,159" alt="ICON_TEXT_POPUP" href="#icon_text_popup" title="ICON_TEXT_POPUP" /><area shape="rect" coords="144,144,159,159" alt="ICON_GEAR_EX" href="#icon_gear_ex" title="ICON_GEAR_EX" /><area shape="rect" coords="160,144,175,159" alt="ICON_CRACK" href="#icon_crack" title="ICON_CRACK" /><area shape="rect" coords="176,144,191,159" alt="ICON_CRACK_POINTS" href="#icon_crack_points" title="ICON_CRACK_POINTS" /><area shape="rect" coords="192,144,207,159" alt="ICON_STAR" href="#icon_star" title="ICON_STAR" /><area shape="rect" coords="208,144,223,159" alt="ICON_DOOR" href="#icon_door" title="ICON_DOOR" /><area shape="rect" coords="224,144,239,159" alt="ICON_EXIT" href="#icon_exit" title="ICON_EXIT" /><area shape="rect" coords="240,144,255,159" alt="ICON_MODE_2D" href="#icon_mode_2d" title="ICON_MODE_2D" /><area shape="rect" coords="0,160,15,175" alt="ICON_MODE_3D" href="#icon_mode_3d" title="ICON_MODE_3D" /><area shape="rect" coords="16,160,31,175" alt="ICON_CUBE" href="#icon_cube" title="ICON_CUBE" /><area shape="rect" coords="32,160,47,175" alt="ICON_CUBE_FACE_TOP" href="#icon_cube_face_top" title="ICON_CUBE_FACE_TOP" /><area shape="rect" coords="48,160,63,175" alt="ICON_CUBE_FACE_LEFT" href="#icon_cube_face_left" title="ICON_CUBE_FACE_LEFT" /><area shape="rect" coords="64,160,79,175" alt="ICON_CUBE_FACE_FRONT" href="#icon_cube_face_front" title="ICON_CUBE_FACE_FRONT" /><area shape="rect" coords="80,160,95,175" alt="ICON_CUBE_FACE_BOTTOM" href="#icon_cube_face_bottom" title="ICON_CUBE_FACE_BOTTOM" /><area shape="rect" coords="96,160,111,175" alt="ICON_CUBE_FACE_RIGHT" href="#icon_cube_face_right" title="ICON_CUBE_FACE_RIGHT" /><area shape="rect" coords="112,160,127,175" alt="ICON_CUBE_FACE_BACK" href="#icon_cube_face_back" title="ICON_CUBE_FACE_BACK" /><area shape="rect" coords="128,160,143,175" alt="ICON_CAMERA" href="#icon_camera" title="ICON_CAMERA" /><area shape="rect" coords="144,160,159,175" alt="ICON_SPECIAL" href="#icon_special" title="ICON_SPECIAL" /><area shape="rect" coords="160,160,175,175" alt="ICON_LINK_NET" href="#icon_link_net" title="ICON_LINK_NET" /><area shape="rect" coords="176,160,191,175" alt="ICON_LINK_BOXES" href="#icon_link_boxes" title="ICON_LINK_BOXES" /><area shape="rect" coords="192,160,207,175" alt="ICON_LINK_MULTI" href="#icon_link_multi" title="ICON_LINK_MULTI" /><area shape="rect" coords="208,160,223,175" alt="ICON_LINK" href="#icon_link" title="ICON_LINK" /><area shape="rect" coords="224,160,239,175" alt="ICON_LINK_BROKE" href="#icon_link_broke" title="ICON_LINK_BROKE" /><area shape="rect" coords="240,160,255,175" alt="ICON_TEXT_NOTES" href="#icon_text_notes" title="ICON_TEXT_NOTES" /><area shape="rect" coords="0,176,15,191" alt="ICON_NOTEBOOK" href="#icon_notebook" title="ICON_NOTEBOOK" /><area shape="rect" coords="16,176,31,191" alt="ICON_SUITCASE" href="#icon_suitcase" title="ICON_SUITCASE" /><area shape="rect" coords="32,176,47,191" alt="ICON_SUITCASE_ZIP" href="#icon_suitcase_zip" title="ICON_SUITCASE_ZIP" /><area shape="rect" coords="48,176,63,191" alt="ICON_MAILBOX" href="#icon_mailbox" title="ICON_MAILBOX" /><area shape="rect" coords="64,176,79,191" alt="ICON_MONITOR" href="#icon_monitor" title="ICON_MONITOR" /><area shape="rect" coords="80,176,95,191" alt="ICON_PRINTER" href="#icon_printer" title="ICON_PRINTER" /><area shape="rect" coords="96,176,111,191" alt="ICON_PHOTO_CAMERA" href="#icon_photo_camera" title="ICON_PHOTO_CAMERA" /><area shape="rect" coords="112,176,127,191" alt="ICON_PHOTO_CAMERA_FLASH" href="#icon_photo_camera_flash" title="ICON_PHOTO_CAMERA_FLASH" /><area shape="rect" coords="128,176,143,191" alt="ICON_HOUSE" href="#icon_house" title="ICON_HOUSE" /><area shape="rect" coords="144,176,159,191" alt="ICON_HEART" href="#icon_heart" title="ICON_HEART" /><area shape="rect" coords="160,176,175,191" alt="ICON_CORNER" href="#icon_corner" title="ICON_CORNER" /><area shape="rect" coords="176,176,191,191" alt="ICON_VERTICAL_BARS" href="#icon_vertical_bars" title="ICON_VERTICAL_BARS" /><area shape="rect" coords="192,176,207,191" alt="ICON_VERTICAL_BARS_FILL" href="#icon_vertical_bars_fill" title="ICON_VERTICAL_BARS_FILL" /><area shape="rect" coords="208,176,223,191" alt="ICON_LIFE_BARS" href="#icon_life_bars" title="ICON_LIFE_BARS" /><area shape="rect" coords="224,176,239,191" alt="ICON_INFO" href="#icon_info" title="ICON_INFO" /><area shape="rect" coords="240,176,255,191" alt="ICON_CROSSLINE" href="#icon_crossline" title="ICON_CROSSLINE" /><area shape="rect" coords="0,192,15,207" alt="ICON_HELP" href="#icon_help" title="ICON_HELP" /><area shape="rect" coords="16,192,31,207" alt="ICON_FILETYPE_ALPHA" href="#icon_filetype_alpha" title="ICON_FILETYPE_ALPHA" /><area shape="rect" coords="32,192,47,207" alt="ICON_FILETYPE_HOME" href="#icon_filetype_home" title="ICON_FILETYPE_HOME" /><area shape="rect" coords="48,192,63,207" alt="ICON_LAYERS_VISIBLE" href="#icon_layers_visible" title="ICON_LAYERS_VISIBLE" /><area shape="rect" coords="64,192,79,207" alt="ICON_LAYERS" href="#icon_layers" title="ICON_LAYERS" /><area shape="rect" coords="80,192,95,207" alt="ICON_WINDOW" href="#icon_window" title="ICON_WINDOW" /><area shape="rect" coords="96,192,111,207" alt="ICON_HIDPI" href="#icon_hidpi" title="ICON_HIDPI" /><area shape="rect" coords="112,192,127,207" alt="ICON_FILETYPE_BINARY" href="#icon_filetype_binary" title="ICON_FILETYPE_BINARY" /><area shape="rect" coords="128,192,143,207" alt="ICON_HEX" href="#icon_hex" title="ICON_HEX" /><area shape="rect" coords="144,192,159,207" alt="ICON_SHIELD" href="#icon_shield" title="ICON_SHIELD" /><area shape="rect" coords="160,192,175,207" alt="ICON_FILE_NEW" href="#icon_file_new" title="ICON_FILE_NEW" /><area shape="rect" coords="176,192,191,207" alt="ICON_FOLDER_ADD" href="#icon_folder_add" title="ICON_FOLDER_ADD" /><area shape="rect" coords="192,192,207,207" alt="ICON_ALARM" href="#icon_alarm" title="ICON_ALARM" /><area shape="rect" coords="208,192,223,207" alt="ICON_CPU" href="#icon_cpu" title="ICON_CPU" /><area shape="rect" coords="224,192,239,207" alt="ICON_ROM" href="#icon_rom" title="ICON_ROM" /><area shape="rect" coords="240,192,255,207" alt="ICON_STEP_OVER" href="#icon_step_over" title="ICON_STEP_OVER" /><area shape="rect" coords="0,208,15,223" alt="ICON_STEP_INTO" href="#icon_step_into" title="ICON_STEP_INTO" /><area shape="rect" coords="16,208,31,223" alt="ICON_STEP_OUT" href="#icon_step_out" title="ICON_STEP_OUT" /><area shape="rect" coords="32,208,47,223" alt="ICON_RESTART" href="#icon_restart" title="ICON_RESTART" /><area shape="rect" coords="48,208,63,223" alt="ICON_BREAKPOINT_ON" href="#icon_breakpoint_on" title="ICON_BREAKPOINT_ON" /><area shape="rect" coords="64,208,79,223" alt="ICON_BREAKPOINT_OFF" href="#icon_breakpoint_off" title="ICON_BREAKPOINT_OFF" /><area shape="rect" coords="80,208,95,223" alt="ICON_BURGER_MENU" href="#icon_burger_menu" title="ICON_BURGER_MENU" /><area shape="rect" coords="96,208,111,223" alt="ICON_CASE_SENSITIVE" href="#icon_case_sensitive" title="ICON_CASE_SENSITIVE" /><area shape="rect" coords="112,208,127,223" alt="ICON_REG_EXP" href="#icon_reg_exp" title="ICON_REG_EXP" /><area shape="rect" coords="128,208,143,223" alt="ICON_FOLDER" href="#icon_folder" title="ICON_FOLDER" /><area shape="rect" coords="144,208,159,223" alt="ICON_FILE" href="#icon_file" title="ICON_FILE" /><area shape="rect" coords="160,208,175,223" alt="ICON_SAND_TIMER" href="#icon_sand_timer" title="ICON_SAND_TIMER" /><area shape="rect" coords="176,208,191,223" alt="ICON_WARNING" href="#icon_warning" title="ICON_WARNING" /><area shape="rect" coords="192,208,207,223" alt="ICON_HELP_BOX" href="#icon_help_box" title="ICON_HELP_BOX" /><area shape="rect" coords="208,208,223,223" alt="ICON_INFO_BOX" href="#icon_info_box" title="ICON_INFO_BOX" /><area shape="rect" coords="224,208,239,223" alt="ICON_PRIORITY" href="#icon_priority" title="ICON_PRIORITY" /><area shape="rect" coords="240,208,255,223" alt="ICON_LAYERS_ISO" href="#icon_layers_iso" title="ICON_LAYERS_ISO" /><area shape="rect" coords="0,224,15,239" alt="ICON_LAYERS2" href="#icon_layers2" title="ICON_LAYERS2" /><area shape="rect" coords="16,224,31,239" alt="ICON_MLAYERS" href="#icon_mlayers" title="ICON_MLAYERS" /><area shape="rect" coords="32,224,47,239" alt="ICON_MAPS" href="#icon_maps" title="ICON_MAPS" /><area shape="rect" coords="48,224,63,239" alt="ICON_HOT" href="#icon_hot" title="ICON_HOT" /><area shape="rect" coords="64,224,79,239" alt="ICON_LABEL" href="#icon_label" title="ICON_LABEL" /><area shape="rect" coords="80,224,95,239" alt="ICON_NAME_ID" href="#icon_name_id" title="ICON_NAME_ID" /><area shape="rect" coords="96,224,111,239" alt="ICON_SLICING" href="#icon_slicing" title="ICON_SLICING" /><area shape="rect" coords="112,224,127,239" alt="ICON_MANUAL_CONTROL" href="#icon_manual_control" title="ICON_MANUAL_CONTROL" /><area shape="rect" coords="128,224,143,239" alt="ICON_COLLISION" href="#icon_collision" title="ICON_COLLISION" /><area shape="rect" coords="144,224,159,239" alt="ICON_CIRCLE_ADD" href="#icon_circle_add" title="ICON_CIRCLE_ADD" /><area shape="rect" coords="160,224,175,239" alt="ICON_CIRCLE_ADD_FILL" href="#icon_circle_add_fill" title="ICON_CIRCLE_ADD_FILL" /><area shape="rect" coords="176,224,191,239" alt="ICON_CIRCLE_WARNING" href="#icon_circle_warning" title="ICON_CIRCLE_WARNING" /><area shape="rect" coords="192,224,207,239" alt="ICON_CIRCLE_WARNING_FILL" href="#icon_circle_warning_fill" title="ICON_CIRCLE_WARNING_FILL" /><area shape="rect" coords="208,224,223,239" alt="ICON_BOX_MORE" href="#icon_box_more" title="ICON_BOX_MORE" /><area shape="rect" coords="224,224,239,239" alt="ICON_BOX_MORE_FILL" href="#icon_box_more_fill" title="ICON_BOX_MORE_FILL" /><area shape="rect" coords="240,224,255,239" alt="ICON_BOX_MINUS" href="#icon_box_minus" title="ICON_BOX_MINUS" /><area shape="rect" coords="0,240,15,255" alt="ICON_BOX_MINUS_FILL" href="#icon_box_minus_fill" title="ICON_BOX_MINUS_FILL" /><area shape="rect" coords="16,240,31,255" alt="ICON_UNION" href="#icon_union" title="ICON_UNION" /><area shape="rect" coords="32,240,47,255" alt="ICON_INTERSECTION" href="#icon_intersection" title="ICON_INTERSECTION" /><area shape="rect" coords="48,240,63,255" alt="ICON_DIFFERENCE" href="#icon_difference" title="ICON_DIFFERENCE" /><area shape="rect" coords="64,240,79,255" alt="ICON_SPHERE" href="#icon_sphere" title="ICON_SPHERE" /><area shape="rect" coords="80,240,95,255" alt="ICON_CYLINDER" href="#icon_cylinder" title="ICON_CYLINDER" /><area shape="rect" coords="96,240,111,255" alt="ICON_CONE" href="#icon_cone" title="ICON_CONE" /><area shape="rect" coords="112,240,127,255" alt="ICON_ELLIPSOID" href="#icon_ellipsoid" title="ICON_ELLIPSOID" /><area shape="rect" coords="128,240,143,255" alt="ICON_CAPSULE" href="#icon_capsule" title="ICON_CAPSULE" /><area shape="rect" coords="144,240,159,255" alt="ICON_FILETYPE_FONT" href="#icon_filetype_font" title="ICON_FILETYPE_FONT" /><area shape="rect" coords="160,240,175,255" alt="ICON_FILETYPE_3D" href="#icon_filetype_3d" title="ICON_FILETYPE_3D" /><area shape="rect" coords="176,240,191,255" alt="ICON_FILETYPE_CODE_XML" href="#icon_filetype_code_xml" title="ICON_FILETYPE_CODE_XML" /><area shape="rect" coords="192,240,207,255" alt="ICON_FILETYPE_CODE_C" href="#icon_filetype_code_c" title="ICON_FILETYPE_CODE_C" /><area shape="rect" coords="208,240,223,255" alt="ICON_FILETYPE_CODE_PYTHON" href="#icon_filetype_code_python" title="ICON_FILETYPE_CODE_PYTHON" /><area shape="rect" coords="224,240,239,255" alt="ICON_FILETYPE_CODE_JS" href="#icon_filetype_code_js" title="ICON_FILETYPE_CODE_JS" /><area shape="rect" coords="240,240,255,255" alt="ICON_FILETYPE_ICON" href="#icon_filetype_icon" title="ICON_FILETYPE_ICON" /></map>
+<img src="../icon_sheet.png" usemap="#iconmap" alt="icon sheet" /></p>
+</div>
+
+<section id="constants" class="level2">
+<h2>Constants</h2>
+<section id="icon_none" class="level3">
+<h3><code>ICON_NONE</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_NONE</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  0</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+</section>
+<section id="icon_folder_file_open" class="level3">
+<h3><code>ICON_FOLDER_FILE_OPEN</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOLDER_FILE_OPEN</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  1</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px 0px;"></span></p>
+</section>
+<section id="icon_file_save_classic" class="level3">
+<h3><code>ICON_FILE_SAVE_CLASSIC</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_SAVE_CLASSIC</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  2</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px 0px;"></span></p>
+</section>
+<section id="icon_folder_open" class="level3">
+<h3><code>ICON_FOLDER_OPEN</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOLDER_OPEN</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  3</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px 0px;"></span></p>
+</section>
+<section id="icon_folder_save" class="level3">
+<h3><code>ICON_FOLDER_SAVE</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOLDER_SAVE</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  4</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px 0px;"></span></p>
+</section>
+<section id="icon_file_open" class="level3">
+<h3><code>ICON_FILE_OPEN</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_OPEN</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  5</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px 0px;"></span></p>
+</section>
+<section id="icon_file_save" class="level3">
+<h3><code>ICON_FILE_SAVE</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_SAVE</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  6</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px 0px;"></span></p>
+</section>
+<section id="icon_file_export" class="level3">
+<h3><code>ICON_FILE_EXPORT</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_EXPORT</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  7</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px 0px;"></span></p>
+</section>
+<section id="icon_file_add" class="level3">
+<h3><code>ICON_FILE_ADD</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_ADD</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  8</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px 0px;"></span></p>
+</section>
+<section id="icon_file_delete" class="level3">
+<h3><code>ICON_FILE_DELETE</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_DELETE</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  9</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px 0px;"></span></p>
+</section>
+<section id="icon_filetype_text" class="level3">
+<h3><code>ICON_FILETYPE_TEXT</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_TEXT</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  10</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px 0px;"></span></p>
+</section>
+<section id="icon_filetype_audio" class="level3">
+<h3><code>ICON_FILETYPE_AUDIO</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_AUDIO</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  11</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px 0px;"></span></p>
+</section>
+<section id="icon_filetype_image" class="level3">
+<h3><code>ICON_FILETYPE_IMAGE</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_IMAGE</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  12</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px 0px;"></span></p>
+</section>
+<section id="icon_filetype_play" class="level3">
+<h3><code>ICON_FILETYPE_PLAY</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_PLAY</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  13</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px 0px;"></span></p>
+</section>
+<section id="icon_filetype_video" class="level3">
+<h3><code>ICON_FILETYPE_VIDEO</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_VIDEO</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  14</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px 0px;"></span></p>
+</section>
+<section id="icon_filetype_info" class="level3">
+<h3><code>ICON_FILETYPE_INFO</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_INFO</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  15</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px 0px;"></span></p>
+</section>
+<section id="icon_file_copy" class="level3">
+<h3><code>ICON_FILE_COPY</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_COPY</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  16</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px 0px;"></span></p>
+</section>
+<section id="icon_file_cut" class="level3">
+<h3><code>ICON_FILE_CUT</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_CUT</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  17</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -32px;"></span></p>
+</section>
+<section id="icon_file_paste" class="level3">
+<h3><code>ICON_FILE_PASTE</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_PASTE</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  18</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -32px;"></span></p>
+</section>
+<section id="icon_cursor_hand" class="level3">
+<h3><code>ICON_CURSOR_HAND</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_HAND</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  19</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -32px;"></span></p>
+</section>
+<section id="icon_cursor_pointer" class="level3">
+<h3><code>ICON_CURSOR_POINTER</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_POINTER</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  20</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -32px;"></span></p>
+</section>
+<section id="icon_cursor_classic" class="level3">
+<h3><code>ICON_CURSOR_CLASSIC</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_CLASSIC</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  21</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -32px;"></span></p>
+</section>
+<section id="icon_pencil" class="level3">
+<h3><code>ICON_PENCIL</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PENCIL</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  22</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -32px;"></span></p>
+</section>
+<section id="icon_pencil_big" class="level3">
+<h3><code>ICON_PENCIL_BIG</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PENCIL_BIG</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  23</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -32px;"></span></p>
+</section>
+<section id="icon_brush_classic" class="level3">
+<h3><code>ICON_BRUSH_CLASSIC</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BRUSH_CLASSIC</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  24</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -32px;"></span></p>
+</section>
+<section id="icon_brush_painter" class="level3">
+<h3><code>ICON_BRUSH_PAINTER</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BRUSH_PAINTER</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  25</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -32px;"></span></p>
+</section>
+<section id="icon_water_drop" class="level3">
+<h3><code>ICON_WATER_DROP</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WATER_DROP</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  26</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -32px;"></span></p>
+</section>
+<section id="icon_color_picker" class="level3">
+<h3><code>ICON_COLOR_PICKER</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_COLOR_PICKER</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  27</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -32px;"></span></p>
+</section>
+<section id="icon_rubber" class="level3">
+<h3><code>ICON_RUBBER</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_RUBBER</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  28</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -32px;"></span></p>
+</section>
+<section id="icon_color_bucket" class="level3">
+<h3><code>ICON_COLOR_BUCKET</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_COLOR_BUCKET</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  29</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -32px;"></span></p>
+</section>
+<section id="icon_text_t" class="level3">
+<h3><code>ICON_TEXT_T</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TEXT_T</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  30</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -32px;"></span></p>
+</section>
+<section id="icon_text_a" class="level3">
+<h3><code>ICON_TEXT_A</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TEXT_A</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  31</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -32px;"></span></p>
+</section>
+<section id="icon_scale" class="level3">
+<h3><code>ICON_SCALE</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SCALE</span></span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  32</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -32px;"></span></p>
+</section>
+<section id="icon_resize" class="level3">
+<h3><code>ICON_RESIZE</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_RESIZE</span></span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  33</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -64px;"></span></p>
+</section>
+<section id="icon_filter_point" class="level3">
+<h3><code>ICON_FILTER_POINT</code></h3>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILTER_POINT</span></span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  34</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -64px;"></span></p>
+</section>
+<section id="icon_filter_bilinear" class="level3">
+<h3><code>ICON_FILTER_BILINEAR</code></h3>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILTER_BILINEAR</span></span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  35</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -64px;"></span></p>
+</section>
+<section id="icon_crop" class="level3">
+<h3><code>ICON_CROP</code></h3>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CROP</span></span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  36</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -64px;"></span></p>
+</section>
+<section id="icon_crop_alpha" class="level3">
+<h3><code>ICON_CROP_ALPHA</code></h3>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CROP_ALPHA</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  37</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -64px;"></span></p>
+</section>
+<section id="icon_square_toggle" class="level3">
+<h3><code>ICON_SQUARE_TOGGLE</code></h3>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SQUARE_TOGGLE</span></span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  38</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -64px;"></span></p>
+</section>
+<section id="icon_symmetry" class="level3">
+<h3><code>ICON_SYMMETRY</code></h3>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SYMMETRY</span></span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  39</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -64px;"></span></p>
+</section>
+<section id="icon_symmetry_horizontal" class="level3">
+<h3><code>ICON_SYMMETRY_HORIZONTAL</code></h3>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SYMMETRY_HORIZONTAL</span></span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  40</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -64px;"></span></p>
+</section>
+<section id="icon_symmetry_vertical" class="level3">
+<h3><code>ICON_SYMMETRY_VERTICAL</code></h3>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SYMMETRY_VERTICAL</span></span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  41</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -64px;"></span></p>
+</section>
+<section id="icon_lens" class="level3">
+<h3><code>ICON_LENS</code></h3>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LENS</span></span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  42</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -64px;"></span></p>
+</section>
+<section id="icon_lens_big" class="level3">
+<h3><code>ICON_LENS_BIG</code></h3>
+<div class="sourceCode" id="cb44"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LENS_BIG</span></span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  43</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -64px;"></span></p>
+</section>
+<section id="icon_eye_on" class="level3">
+<h3><code>ICON_EYE_ON</code></h3>
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EYE_ON</span></span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  44</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -64px;"></span></p>
+</section>
+<section id="icon_eye_off" class="level3">
+<h3><code>ICON_EYE_OFF</code></h3>
+<div class="sourceCode" id="cb46"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EYE_OFF</span></span>
+<span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  45</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -64px;"></span></p>
+</section>
+<section id="icon_filter_top" class="level3">
+<h3><code>ICON_FILTER_TOP</code></h3>
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILTER_TOP</span></span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  46</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -64px;"></span></p>
+</section>
+<section id="icon_filter" class="level3">
+<h3><code>ICON_FILTER</code></h3>
+<div class="sourceCode" id="cb48"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILTER</span></span>
+<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  47</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -64px;"></span></p>
+</section>
+<section id="icon_target_point" class="level3">
+<h3><code>ICON_TARGET_POINT</code></h3>
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_POINT</span></span>
+<span id="cb49-2"><a href="#cb49-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  48</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -64px;"></span></p>
+</section>
+<section id="icon_target_small" class="level3">
+<h3><code>ICON_TARGET_SMALL</code></h3>
+<div class="sourceCode" id="cb50"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_SMALL</span></span>
+<span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  49</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -96px;"></span></p>
+</section>
+<section id="icon_target_big" class="level3">
+<h3><code>ICON_TARGET_BIG</code></h3>
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_BIG</span></span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  50</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -96px;"></span></p>
+</section>
+<section id="icon_target_move" class="level3">
+<h3><code>ICON_TARGET_MOVE</code></h3>
+<div class="sourceCode" id="cb52"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_MOVE</span></span>
+<span id="cb52-2"><a href="#cb52-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  51</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -96px;"></span></p>
+</section>
+<section id="icon_cursor_move" class="level3">
+<h3><code>ICON_CURSOR_MOVE</code></h3>
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_MOVE</span></span>
+<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  52</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -96px;"></span></p>
+</section>
+<section id="icon_cursor_scale" class="level3">
+<h3><code>ICON_CURSOR_SCALE</code></h3>
+<div class="sourceCode" id="cb54"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE</span></span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  53</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -96px;"></span></p>
+</section>
+<section id="icon_cursor_scale_right" class="level3">
+<h3><code>ICON_CURSOR_SCALE_RIGHT</code></h3>
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE_RIGHT</span></span>
+<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  54</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -96px;"></span></p>
+</section>
+<section id="icon_cursor_scale_left" class="level3">
+<h3><code>ICON_CURSOR_SCALE_LEFT</code></h3>
+<div class="sourceCode" id="cb56"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE_LEFT</span></span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  55</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -96px;"></span></p>
+</section>
+<section id="icon_undo" class="level3">
+<h3><code>ICON_UNDO</code></h3>
+<div class="sourceCode" id="cb57"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_UNDO</span></span>
+<span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  56</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -96px;"></span></p>
+</section>
+<section id="icon_redo" class="level3">
+<h3><code>ICON_REDO</code></h3>
+<div class="sourceCode" id="cb58"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REDO</span></span>
+<span id="cb58-2"><a href="#cb58-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  57</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -96px;"></span></p>
+</section>
+<section id="icon_reredo" class="level3">
+<h3><code>ICON_REREDO</code></h3>
+<div class="sourceCode" id="cb59"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REREDO</span></span>
+<span id="cb59-2"><a href="#cb59-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  58</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -96px;"></span></p>
+</section>
+<section id="icon_mutate" class="level3">
+<h3><code>ICON_MUTATE</code></h3>
+<div class="sourceCode" id="cb60"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MUTATE</span></span>
+<span id="cb60-2"><a href="#cb60-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  59</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -96px;"></span></p>
+</section>
+<section id="icon_rotate" class="level3">
+<h3><code>ICON_ROTATE</code></h3>
+<div class="sourceCode" id="cb61"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ROTATE</span></span>
+<span id="cb61-2"><a href="#cb61-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  60</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -96px;"></span></p>
+</section>
+<section id="icon_repeat" class="level3">
+<h3><code>ICON_REPEAT</code></h3>
+<div class="sourceCode" id="cb62"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REPEAT</span></span>
+<span id="cb62-2"><a href="#cb62-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  61</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -96px;"></span></p>
+</section>
+<section id="icon_shuffle" class="level3">
+<h3><code>ICON_SHUFFLE</code></h3>
+<div class="sourceCode" id="cb63"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SHUFFLE</span></span>
+<span id="cb63-2"><a href="#cb63-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  62</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -96px;"></span></p>
+</section>
+<section id="icon_emptybox" class="level3">
+<h3><code>ICON_EMPTYBOX</code></h3>
+<div class="sourceCode" id="cb64"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EMPTYBOX</span></span>
+<span id="cb64-2"><a href="#cb64-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  63</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -96px;"></span></p>
+</section>
+<section id="icon_target" class="level3">
+<h3><code>ICON_TARGET</code></h3>
+<div class="sourceCode" id="cb65"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET</span></span>
+<span id="cb65-2"><a href="#cb65-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  64</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -96px;"></span></p>
+</section>
+<section id="icon_target_small_fill" class="level3">
+<h3><code>ICON_TARGET_SMALL_FILL</code></h3>
+<div class="sourceCode" id="cb66"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_SMALL_FILL</span></span>
+<span id="cb66-2"><a href="#cb66-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  65</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -128px;"></span></p>
+</section>
+<section id="icon_target_big_fill" class="level3">
+<h3><code>ICON_TARGET_BIG_FILL</code></h3>
+<div class="sourceCode" id="cb67"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_BIG_FILL</span></span>
+<span id="cb67-2"><a href="#cb67-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  66</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -128px;"></span></p>
+</section>
+<section id="icon_target_move_fill" class="level3">
+<h3><code>ICON_TARGET_MOVE_FILL</code></h3>
+<div class="sourceCode" id="cb68"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TARGET_MOVE_FILL</span></span>
+<span id="cb68-2"><a href="#cb68-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  67</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -128px;"></span></p>
+</section>
+<section id="icon_cursor_move_fill" class="level3">
+<h3><code>ICON_CURSOR_MOVE_FILL</code></h3>
+<div class="sourceCode" id="cb69"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_MOVE_FILL</span></span>
+<span id="cb69-2"><a href="#cb69-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  68</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -128px;"></span></p>
+</section>
+<section id="icon_cursor_scale_fill" class="level3">
+<h3><code>ICON_CURSOR_SCALE_FILL</code></h3>
+<div class="sourceCode" id="cb70"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE_FILL</span></span>
+<span id="cb70-2"><a href="#cb70-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  69</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -128px;"></span></p>
+</section>
+<section id="icon_cursor_scale_right_fill" class="level3">
+<h3><code>ICON_CURSOR_SCALE_RIGHT_FILL</code></h3>
+<div class="sourceCode" id="cb71"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE_RIGHT_FILL</span></span>
+<span id="cb71-2"><a href="#cb71-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  70</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -128px;"></span></p>
+</section>
+<section id="icon_cursor_scale_left_fill" class="level3">
+<h3><code>ICON_CURSOR_SCALE_LEFT_FILL</code></h3>
+<div class="sourceCode" id="cb72"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CURSOR_SCALE_LEFT_FILL</span></span>
+<span id="cb72-2"><a href="#cb72-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  71</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -128px;"></span></p>
+</section>
+<section id="icon_undo_fill" class="level3">
+<h3><code>ICON_UNDO_FILL</code></h3>
+<div class="sourceCode" id="cb73"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_UNDO_FILL</span></span>
+<span id="cb73-2"><a href="#cb73-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  72</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -128px;"></span></p>
+</section>
+<section id="icon_redo_fill" class="level3">
+<h3><code>ICON_REDO_FILL</code></h3>
+<div class="sourceCode" id="cb74"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REDO_FILL</span></span>
+<span id="cb74-2"><a href="#cb74-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  73</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -128px;"></span></p>
+</section>
+<section id="icon_reredo_fill" class="level3">
+<h3><code>ICON_REREDO_FILL</code></h3>
+<div class="sourceCode" id="cb75"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REREDO_FILL</span></span>
+<span id="cb75-2"><a href="#cb75-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  74</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -128px;"></span></p>
+</section>
+<section id="icon_mutate_fill" class="level3">
+<h3><code>ICON_MUTATE_FILL</code></h3>
+<div class="sourceCode" id="cb76"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MUTATE_FILL</span></span>
+<span id="cb76-2"><a href="#cb76-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  75</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -128px;"></span></p>
+</section>
+<section id="icon_rotate_fill" class="level3">
+<h3><code>ICON_ROTATE_FILL</code></h3>
+<div class="sourceCode" id="cb77"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ROTATE_FILL</span></span>
+<span id="cb77-2"><a href="#cb77-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  76</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -128px;"></span></p>
+</section>
+<section id="icon_repeat_fill" class="level3">
+<h3><code>ICON_REPEAT_FILL</code></h3>
+<div class="sourceCode" id="cb78"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REPEAT_FILL</span></span>
+<span id="cb78-2"><a href="#cb78-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  77</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -128px;"></span></p>
+</section>
+<section id="icon_shuffle_fill" class="level3">
+<h3><code>ICON_SHUFFLE_FILL</code></h3>
+<div class="sourceCode" id="cb79"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SHUFFLE_FILL</span></span>
+<span id="cb79-2"><a href="#cb79-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  78</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -128px;"></span></p>
+</section>
+<section id="icon_emptybox_small" class="level3">
+<h3><code>ICON_EMPTYBOX_SMALL</code></h3>
+<div class="sourceCode" id="cb80"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EMPTYBOX_SMALL</span></span>
+<span id="cb80-2"><a href="#cb80-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  79</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -128px;"></span></p>
+</section>
+<section id="icon_box" class="level3">
+<h3><code>ICON_BOX</code></h3>
+<div class="sourceCode" id="cb81"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX</span></span>
+<span id="cb81-2"><a href="#cb81-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  80</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -128px;"></span></p>
+</section>
+<section id="icon_box_top" class="level3">
+<h3><code>ICON_BOX_TOP</code></h3>
+<div class="sourceCode" id="cb82"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_TOP</span></span>
+<span id="cb82-2"><a href="#cb82-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  81</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -160px;"></span></p>
+</section>
+<section id="icon_box_top_right" class="level3">
+<h3><code>ICON_BOX_TOP_RIGHT</code></h3>
+<div class="sourceCode" id="cb83"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_TOP_RIGHT</span></span>
+<span id="cb83-2"><a href="#cb83-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  82</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -160px;"></span></p>
+</section>
+<section id="icon_box_right" class="level3">
+<h3><code>ICON_BOX_RIGHT</code></h3>
+<div class="sourceCode" id="cb84"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_RIGHT</span></span>
+<span id="cb84-2"><a href="#cb84-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  83</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -160px;"></span></p>
+</section>
+<section id="icon_box_bottom_right" class="level3">
+<h3><code>ICON_BOX_BOTTOM_RIGHT</code></h3>
+<div class="sourceCode" id="cb85"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb85-1"><a href="#cb85-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_BOTTOM_RIGHT</span></span>
+<span id="cb85-2"><a href="#cb85-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  84</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -160px;"></span></p>
+</section>
+<section id="icon_box_bottom" class="level3">
+<h3><code>ICON_BOX_BOTTOM</code></h3>
+<div class="sourceCode" id="cb86"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_BOTTOM</span></span>
+<span id="cb86-2"><a href="#cb86-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  85</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -160px;"></span></p>
+</section>
+<section id="icon_box_bottom_left" class="level3">
+<h3><code>ICON_BOX_BOTTOM_LEFT</code></h3>
+<div class="sourceCode" id="cb87"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_BOTTOM_LEFT</span></span>
+<span id="cb87-2"><a href="#cb87-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  86</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -160px;"></span></p>
+</section>
+<section id="icon_box_left" class="level3">
+<h3><code>ICON_BOX_LEFT</code></h3>
+<div class="sourceCode" id="cb88"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_LEFT</span></span>
+<span id="cb88-2"><a href="#cb88-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  87</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -160px;"></span></p>
+</section>
+<section id="icon_box_top_left" class="level3">
+<h3><code>ICON_BOX_TOP_LEFT</code></h3>
+<div class="sourceCode" id="cb89"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_TOP_LEFT</span></span>
+<span id="cb89-2"><a href="#cb89-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  88</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -160px;"></span></p>
+</section>
+<section id="icon_box_center" class="level3">
+<h3><code>ICON_BOX_CENTER</code></h3>
+<div class="sourceCode" id="cb90"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_CENTER</span></span>
+<span id="cb90-2"><a href="#cb90-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  89</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -160px;"></span></p>
+</section>
+<section id="icon_box_circle_mask" class="level3">
+<h3><code>ICON_BOX_CIRCLE_MASK</code></h3>
+<div class="sourceCode" id="cb91"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb91-1"><a href="#cb91-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_CIRCLE_MASK</span></span>
+<span id="cb91-2"><a href="#cb91-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  90</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -160px;"></span></p>
+</section>
+<section id="icon_pot" class="level3">
+<h3><code>ICON_POT</code></h3>
+<div class="sourceCode" id="cb92"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_POT</span></span>
+<span id="cb92-2"><a href="#cb92-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  91</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -160px;"></span></p>
+</section>
+<section id="icon_alpha_multiply" class="level3">
+<h3><code>ICON_ALPHA_MULTIPLY</code></h3>
+<div class="sourceCode" id="cb93"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ALPHA_MULTIPLY</span></span>
+<span id="cb93-2"><a href="#cb93-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  92</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -160px;"></span></p>
+</section>
+<section id="icon_alpha_clear" class="level3">
+<h3><code>ICON_ALPHA_CLEAR</code></h3>
+<div class="sourceCode" id="cb94"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ALPHA_CLEAR</span></span>
+<span id="cb94-2"><a href="#cb94-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  93</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -160px;"></span></p>
+</section>
+<section id="icon_dithering" class="level3">
+<h3><code>ICON_DITHERING</code></h3>
+<div class="sourceCode" id="cb95"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_DITHERING</span></span>
+<span id="cb95-2"><a href="#cb95-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  94</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -160px;"></span></p>
+</section>
+<section id="icon_mipmaps" class="level3">
+<h3><code>ICON_MIPMAPS</code></h3>
+<div class="sourceCode" id="cb96"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MIPMAPS</span></span>
+<span id="cb96-2"><a href="#cb96-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  95</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -160px;"></span></p>
+</section>
+<section id="icon_box_grid" class="level3">
+<h3><code>ICON_BOX_GRID</code></h3>
+<div class="sourceCode" id="cb97"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_GRID</span></span>
+<span id="cb97-2"><a href="#cb97-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  96</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -160px;"></span></p>
+</section>
+<section id="icon_grid" class="level3">
+<h3><code>ICON_GRID</code></h3>
+<div class="sourceCode" id="cb98"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_GRID</span></span>
+<span id="cb98-2"><a href="#cb98-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  97</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -192px;"></span></p>
+</section>
+<section id="icon_box_corners_small" class="level3">
+<h3><code>ICON_BOX_CORNERS_SMALL</code></h3>
+<div class="sourceCode" id="cb99"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_CORNERS_SMALL</span></span>
+<span id="cb99-2"><a href="#cb99-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  98</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -192px;"></span></p>
+</section>
+<section id="icon_box_corners_big" class="level3">
+<h3><code>ICON_BOX_CORNERS_BIG</code></h3>
+<div class="sourceCode" id="cb100"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb100-1"><a href="#cb100-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_CORNERS_BIG</span></span>
+<span id="cb100-2"><a href="#cb100-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  99</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -192px;"></span></p>
+</section>
+<section id="icon_four_boxes" class="level3">
+<h3><code>ICON_FOUR_BOXES</code></h3>
+<div class="sourceCode" id="cb101"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOUR_BOXES</span></span>
+<span id="cb101-2"><a href="#cb101-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  100</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -192px;"></span></p>
+</section>
+<section id="icon_grid_fill" class="level3">
+<h3><code>ICON_GRID_FILL</code></h3>
+<div class="sourceCode" id="cb102"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_GRID_FILL</span></span>
+<span id="cb102-2"><a href="#cb102-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  101</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -192px;"></span></p>
+</section>
+<section id="icon_box_multisize" class="level3">
+<h3><code>ICON_BOX_MULTISIZE</code></h3>
+<div class="sourceCode" id="cb103"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_MULTISIZE</span></span>
+<span id="cb103-2"><a href="#cb103-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  102</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -192px;"></span></p>
+</section>
+<section id="icon_zoom_small" class="level3">
+<h3><code>ICON_ZOOM_SMALL</code></h3>
+<div class="sourceCode" id="cb104"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ZOOM_SMALL</span></span>
+<span id="cb104-2"><a href="#cb104-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  103</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -192px;"></span></p>
+</section>
+<section id="icon_zoom_medium" class="level3">
+<h3><code>ICON_ZOOM_MEDIUM</code></h3>
+<div class="sourceCode" id="cb105"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ZOOM_MEDIUM</span></span>
+<span id="cb105-2"><a href="#cb105-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  104</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -192px;"></span></p>
+</section>
+<section id="icon_zoom_big" class="level3">
+<h3><code>ICON_ZOOM_BIG</code></h3>
+<div class="sourceCode" id="cb106"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb106-1"><a href="#cb106-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ZOOM_BIG</span></span>
+<span id="cb106-2"><a href="#cb106-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  105</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -192px;"></span></p>
+</section>
+<section id="icon_zoom_all" class="level3">
+<h3><code>ICON_ZOOM_ALL</code></h3>
+<div class="sourceCode" id="cb107"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ZOOM_ALL</span></span>
+<span id="cb107-2"><a href="#cb107-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  106</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -192px;"></span></p>
+</section>
+<section id="icon_zoom_center" class="level3">
+<h3><code>ICON_ZOOM_CENTER</code></h3>
+<div class="sourceCode" id="cb108"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ZOOM_CENTER</span></span>
+<span id="cb108-2"><a href="#cb108-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  107</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -192px;"></span></p>
+</section>
+<section id="icon_box_dots_small" class="level3">
+<h3><code>ICON_BOX_DOTS_SMALL</code></h3>
+<div class="sourceCode" id="cb109"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb109-1"><a href="#cb109-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_DOTS_SMALL</span></span>
+<span id="cb109-2"><a href="#cb109-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  108</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -192px;"></span></p>
+</section>
+<section id="icon_box_dots_big" class="level3">
+<h3><code>ICON_BOX_DOTS_BIG</code></h3>
+<div class="sourceCode" id="cb110"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_DOTS_BIG</span></span>
+<span id="cb110-2"><a href="#cb110-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  109</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -192px;"></span></p>
+</section>
+<section id="icon_box_concentric" class="level3">
+<h3><code>ICON_BOX_CONCENTRIC</code></h3>
+<div class="sourceCode" id="cb111"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_CONCENTRIC</span></span>
+<span id="cb111-2"><a href="#cb111-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  110</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -192px;"></span></p>
+</section>
+<section id="icon_box_grid_big" class="level3">
+<h3><code>ICON_BOX_GRID_BIG</code></h3>
+<div class="sourceCode" id="cb112"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_GRID_BIG</span></span>
+<span id="cb112-2"><a href="#cb112-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  111</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -192px;"></span></p>
+</section>
+<section id="icon_ok_tick" class="level3">
+<h3><code>ICON_OK_TICK</code></h3>
+<div class="sourceCode" id="cb113"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_OK_TICK</span></span>
+<span id="cb113-2"><a href="#cb113-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  112</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -192px;"></span></p>
+</section>
+<section id="icon_cross" class="level3">
+<h3><code>ICON_CROSS</code></h3>
+<div class="sourceCode" id="cb114"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb114-1"><a href="#cb114-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CROSS</span></span>
+<span id="cb114-2"><a href="#cb114-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  113</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -224px;"></span></p>
+</section>
+<section id="icon_arrow_left" class="level3">
+<h3><code>ICON_ARROW_LEFT</code></h3>
+<div class="sourceCode" id="cb115"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb115-1"><a href="#cb115-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_LEFT</span></span>
+<span id="cb115-2"><a href="#cb115-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  114</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -224px;"></span></p>
+</section>
+<section id="icon_arrow_right" class="level3">
+<h3><code>ICON_ARROW_RIGHT</code></h3>
+<div class="sourceCode" id="cb116"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb116-1"><a href="#cb116-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_RIGHT</span></span>
+<span id="cb116-2"><a href="#cb116-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  115</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -224px;"></span></p>
+</section>
+<section id="icon_arrow_down" class="level3">
+<h3><code>ICON_ARROW_DOWN</code></h3>
+<div class="sourceCode" id="cb117"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb117-1"><a href="#cb117-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_DOWN</span></span>
+<span id="cb117-2"><a href="#cb117-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  116</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -224px;"></span></p>
+</section>
+<section id="icon_arrow_up" class="level3">
+<h3><code>ICON_ARROW_UP</code></h3>
+<div class="sourceCode" id="cb118"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_UP</span></span>
+<span id="cb118-2"><a href="#cb118-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  117</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -224px;"></span></p>
+</section>
+<section id="icon_arrow_left_fill" class="level3">
+<h3><code>ICON_ARROW_LEFT_FILL</code></h3>
+<div class="sourceCode" id="cb119"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb119-1"><a href="#cb119-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_LEFT_FILL</span></span>
+<span id="cb119-2"><a href="#cb119-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  118</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -224px;"></span></p>
+</section>
+<section id="icon_arrow_right_fill" class="level3">
+<h3><code>ICON_ARROW_RIGHT_FILL</code></h3>
+<div class="sourceCode" id="cb120"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_RIGHT_FILL</span></span>
+<span id="cb120-2"><a href="#cb120-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  119</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -224px;"></span></p>
+</section>
+<section id="icon_arrow_down_fill" class="level3">
+<h3><code>ICON_ARROW_DOWN_FILL</code></h3>
+<div class="sourceCode" id="cb121"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb121-1"><a href="#cb121-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_DOWN_FILL</span></span>
+<span id="cb121-2"><a href="#cb121-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  120</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -224px;"></span></p>
+</section>
+<section id="icon_arrow_up_fill" class="level3">
+<h3><code>ICON_ARROW_UP_FILL</code></h3>
+<div class="sourceCode" id="cb122"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ARROW_UP_FILL</span></span>
+<span id="cb122-2"><a href="#cb122-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  121</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -224px;"></span></p>
+</section>
+<section id="icon_audio" class="level3">
+<h3><code>ICON_AUDIO</code></h3>
+<div class="sourceCode" id="cb123"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb123-1"><a href="#cb123-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_AUDIO</span></span>
+<span id="cb123-2"><a href="#cb123-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  122</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -224px;"></span></p>
+</section>
+<section id="icon_fx" class="level3">
+<h3><code>ICON_FX</code></h3>
+<div class="sourceCode" id="cb124"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FX</span></span>
+<span id="cb124-2"><a href="#cb124-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  123</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -224px;"></span></p>
+</section>
+<section id="icon_wave" class="level3">
+<h3><code>ICON_WAVE</code></h3>
+<div class="sourceCode" id="cb125"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb125-1"><a href="#cb125-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WAVE</span></span>
+<span id="cb125-2"><a href="#cb125-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  124</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -224px;"></span></p>
+</section>
+<section id="icon_wave_sinus" class="level3">
+<h3><code>ICON_WAVE_SINUS</code></h3>
+<div class="sourceCode" id="cb126"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb126-1"><a href="#cb126-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WAVE_SINUS</span></span>
+<span id="cb126-2"><a href="#cb126-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  125</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -224px;"></span></p>
+</section>
+<section id="icon_wave_square" class="level3">
+<h3><code>ICON_WAVE_SQUARE</code></h3>
+<div class="sourceCode" id="cb127"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb127-1"><a href="#cb127-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WAVE_SQUARE</span></span>
+<span id="cb127-2"><a href="#cb127-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  126</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -224px;"></span></p>
+</section>
+<section id="icon_wave_triangular" class="level3">
+<h3><code>ICON_WAVE_TRIANGULAR</code></h3>
+<div class="sourceCode" id="cb128"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb128-1"><a href="#cb128-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WAVE_TRIANGULAR</span></span>
+<span id="cb128-2"><a href="#cb128-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  127</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -224px;"></span></p>
+</section>
+<section id="icon_cross_small" class="level3">
+<h3><code>ICON_CROSS_SMALL</code></h3>
+<div class="sourceCode" id="cb129"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb129-1"><a href="#cb129-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CROSS_SMALL</span></span>
+<span id="cb129-2"><a href="#cb129-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  128</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -224px;"></span></p>
+</section>
+<section id="icon_player_previous" class="level3">
+<h3><code>ICON_PLAYER_PREVIOUS</code></h3>
+<div class="sourceCode" id="cb130"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb130-1"><a href="#cb130-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_PREVIOUS</span></span>
+<span id="cb130-2"><a href="#cb130-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  129</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -256px;"></span></p>
+</section>
+<section id="icon_player_play_back" class="level3">
+<h3><code>ICON_PLAYER_PLAY_BACK</code></h3>
+<div class="sourceCode" id="cb131"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb131-1"><a href="#cb131-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_PLAY_BACK</span></span>
+<span id="cb131-2"><a href="#cb131-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  130</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -256px;"></span></p>
+</section>
+<section id="icon_player_play" class="level3">
+<h3><code>ICON_PLAYER_PLAY</code></h3>
+<div class="sourceCode" id="cb132"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb132-1"><a href="#cb132-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_PLAY</span></span>
+<span id="cb132-2"><a href="#cb132-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  131</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -256px;"></span></p>
+</section>
+<section id="icon_player_pause" class="level3">
+<h3><code>ICON_PLAYER_PAUSE</code></h3>
+<div class="sourceCode" id="cb133"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb133-1"><a href="#cb133-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_PAUSE</span></span>
+<span id="cb133-2"><a href="#cb133-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  132</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -256px;"></span></p>
+</section>
+<section id="icon_player_stop" class="level3">
+<h3><code>ICON_PLAYER_STOP</code></h3>
+<div class="sourceCode" id="cb134"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb134-1"><a href="#cb134-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_STOP</span></span>
+<span id="cb134-2"><a href="#cb134-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  133</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -256px;"></span></p>
+</section>
+<section id="icon_player_next" class="level3">
+<h3><code>ICON_PLAYER_NEXT</code></h3>
+<div class="sourceCode" id="cb135"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb135-1"><a href="#cb135-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_NEXT</span></span>
+<span id="cb135-2"><a href="#cb135-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  134</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -256px;"></span></p>
+</section>
+<section id="icon_player_record" class="level3">
+<h3><code>ICON_PLAYER_RECORD</code></h3>
+<div class="sourceCode" id="cb136"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb136-1"><a href="#cb136-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_RECORD</span></span>
+<span id="cb136-2"><a href="#cb136-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  135</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -256px;"></span></p>
+</section>
+<section id="icon_magnet" class="level3">
+<h3><code>ICON_MAGNET</code></h3>
+<div class="sourceCode" id="cb137"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb137-1"><a href="#cb137-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MAGNET</span></span>
+<span id="cb137-2"><a href="#cb137-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  136</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -256px;"></span></p>
+</section>
+<section id="icon_lock_close" class="level3">
+<h3><code>ICON_LOCK_CLOSE</code></h3>
+<div class="sourceCode" id="cb138"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb138-1"><a href="#cb138-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LOCK_CLOSE</span></span>
+<span id="cb138-2"><a href="#cb138-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  137</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -256px;"></span></p>
+</section>
+<section id="icon_lock_open" class="level3">
+<h3><code>ICON_LOCK_OPEN</code></h3>
+<div class="sourceCode" id="cb139"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb139-1"><a href="#cb139-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LOCK_OPEN</span></span>
+<span id="cb139-2"><a href="#cb139-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  138</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -256px;"></span></p>
+</section>
+<section id="icon_clock" class="level3">
+<h3><code>ICON_CLOCK</code></h3>
+<div class="sourceCode" id="cb140"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb140-1"><a href="#cb140-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CLOCK</span></span>
+<span id="cb140-2"><a href="#cb140-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  139</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -256px;"></span></p>
+</section>
+<section id="icon_tools" class="level3">
+<h3><code>ICON_TOOLS</code></h3>
+<div class="sourceCode" id="cb141"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb141-1"><a href="#cb141-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TOOLS</span></span>
+<span id="cb141-2"><a href="#cb141-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  140</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -256px;"></span></p>
+</section>
+<section id="icon_gear" class="level3">
+<h3><code>ICON_GEAR</code></h3>
+<div class="sourceCode" id="cb142"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb142-1"><a href="#cb142-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_GEAR</span></span>
+<span id="cb142-2"><a href="#cb142-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  141</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -256px;"></span></p>
+</section>
+<section id="icon_gear_big" class="level3">
+<h3><code>ICON_GEAR_BIG</code></h3>
+<div class="sourceCode" id="cb143"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb143-1"><a href="#cb143-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_GEAR_BIG</span></span>
+<span id="cb143-2"><a href="#cb143-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  142</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -256px;"></span></p>
+</section>
+<section id="icon_bin" class="level3">
+<h3><code>ICON_BIN</code></h3>
+<div class="sourceCode" id="cb144"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb144-1"><a href="#cb144-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BIN</span></span>
+<span id="cb144-2"><a href="#cb144-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  143</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -256px;"></span></p>
+</section>
+<section id="icon_hand_pointer" class="level3">
+<h3><code>ICON_HAND_POINTER</code></h3>
+<div class="sourceCode" id="cb145"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb145-1"><a href="#cb145-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HAND_POINTER</span></span>
+<span id="cb145-2"><a href="#cb145-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  144</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -256px;"></span></p>
+</section>
+<section id="icon_laser" class="level3">
+<h3><code>ICON_LASER</code></h3>
+<div class="sourceCode" id="cb146"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb146-1"><a href="#cb146-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LASER</span></span>
+<span id="cb146-2"><a href="#cb146-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  145</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -288px;"></span></p>
+</section>
+<section id="icon_coin" class="level3">
+<h3><code>ICON_COIN</code></h3>
+<div class="sourceCode" id="cb147"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb147-1"><a href="#cb147-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_COIN</span></span>
+<span id="cb147-2"><a href="#cb147-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  146</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -288px;"></span></p>
+</section>
+<section id="icon_explosion" class="level3">
+<h3><code>ICON_EXPLOSION</code></h3>
+<div class="sourceCode" id="cb148"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb148-1"><a href="#cb148-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EXPLOSION</span></span>
+<span id="cb148-2"><a href="#cb148-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  147</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -288px;"></span></p>
+</section>
+<section id="icon_1up" class="level3">
+<h3><code>ICON_1UP</code></h3>
+<div class="sourceCode" id="cb149"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb149-1"><a href="#cb149-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_1UP</span></span>
+<span id="cb149-2"><a href="#cb149-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  148</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -288px;"></span></p>
+</section>
+<section id="icon_player" class="level3">
+<h3><code>ICON_PLAYER</code></h3>
+<div class="sourceCode" id="cb150"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb150-1"><a href="#cb150-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER</span></span>
+<span id="cb150-2"><a href="#cb150-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  149</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -288px;"></span></p>
+</section>
+<section id="icon_player_jump" class="level3">
+<h3><code>ICON_PLAYER_JUMP</code></h3>
+<div class="sourceCode" id="cb151"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb151-1"><a href="#cb151-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PLAYER_JUMP</span></span>
+<span id="cb151-2"><a href="#cb151-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  150</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -288px;"></span></p>
+</section>
+<section id="icon_key" class="level3">
+<h3><code>ICON_KEY</code></h3>
+<div class="sourceCode" id="cb152"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb152-1"><a href="#cb152-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_KEY</span></span>
+<span id="cb152-2"><a href="#cb152-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  151</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -288px;"></span></p>
+</section>
+<section id="icon_demon" class="level3">
+<h3><code>ICON_DEMON</code></h3>
+<div class="sourceCode" id="cb153"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb153-1"><a href="#cb153-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_DEMON</span></span>
+<span id="cb153-2"><a href="#cb153-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  152</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -288px;"></span></p>
+</section>
+<section id="icon_text_popup" class="level3">
+<h3><code>ICON_TEXT_POPUP</code></h3>
+<div class="sourceCode" id="cb154"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb154-1"><a href="#cb154-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TEXT_POPUP</span></span>
+<span id="cb154-2"><a href="#cb154-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  153</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -288px;"></span></p>
+</section>
+<section id="icon_gear_ex" class="level3">
+<h3><code>ICON_GEAR_EX</code></h3>
+<div class="sourceCode" id="cb155"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb155-1"><a href="#cb155-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_GEAR_EX</span></span>
+<span id="cb155-2"><a href="#cb155-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  154</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -288px;"></span></p>
+</section>
+<section id="icon_crack" class="level3">
+<h3><code>ICON_CRACK</code></h3>
+<div class="sourceCode" id="cb156"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb156-1"><a href="#cb156-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CRACK</span></span>
+<span id="cb156-2"><a href="#cb156-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  155</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -288px;"></span></p>
+</section>
+<section id="icon_crack_points" class="level3">
+<h3><code>ICON_CRACK_POINTS</code></h3>
+<div class="sourceCode" id="cb157"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb157-1"><a href="#cb157-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CRACK_POINTS</span></span>
+<span id="cb157-2"><a href="#cb157-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  156</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -288px;"></span></p>
+</section>
+<section id="icon_star" class="level3">
+<h3><code>ICON_STAR</code></h3>
+<div class="sourceCode" id="cb158"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb158-1"><a href="#cb158-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_STAR</span></span>
+<span id="cb158-2"><a href="#cb158-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  157</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -288px;"></span></p>
+</section>
+<section id="icon_door" class="level3">
+<h3><code>ICON_DOOR</code></h3>
+<div class="sourceCode" id="cb159"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb159-1"><a href="#cb159-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_DOOR</span></span>
+<span id="cb159-2"><a href="#cb159-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  158</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -288px;"></span></p>
+</section>
+<section id="icon_exit" class="level3">
+<h3><code>ICON_EXIT</code></h3>
+<div class="sourceCode" id="cb160"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb160-1"><a href="#cb160-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_EXIT</span></span>
+<span id="cb160-2"><a href="#cb160-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  159</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -288px;"></span></p>
+</section>
+<section id="icon_mode_2d" class="level3">
+<h3><code>ICON_MODE_2D</code></h3>
+<div class="sourceCode" id="cb161"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb161-1"><a href="#cb161-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MODE_2D</span></span>
+<span id="cb161-2"><a href="#cb161-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  160</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -288px;"></span></p>
+</section>
+<section id="icon_mode_3d" class="level3">
+<h3><code>ICON_MODE_3D</code></h3>
+<div class="sourceCode" id="cb162"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb162-1"><a href="#cb162-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MODE_3D</span></span>
+<span id="cb162-2"><a href="#cb162-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  161</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -320px;"></span></p>
+</section>
+<section id="icon_cube" class="level3">
+<h3><code>ICON_CUBE</code></h3>
+<div class="sourceCode" id="cb163"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb163-1"><a href="#cb163-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE</span></span>
+<span id="cb163-2"><a href="#cb163-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  162</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_top" class="level3">
+<h3><code>ICON_CUBE_FACE_TOP</code></h3>
+<div class="sourceCode" id="cb164"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb164-1"><a href="#cb164-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_TOP</span></span>
+<span id="cb164-2"><a href="#cb164-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  163</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_left" class="level3">
+<h3><code>ICON_CUBE_FACE_LEFT</code></h3>
+<div class="sourceCode" id="cb165"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb165-1"><a href="#cb165-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_LEFT</span></span>
+<span id="cb165-2"><a href="#cb165-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  164</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_front" class="level3">
+<h3><code>ICON_CUBE_FACE_FRONT</code></h3>
+<div class="sourceCode" id="cb166"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb166-1"><a href="#cb166-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_FRONT</span></span>
+<span id="cb166-2"><a href="#cb166-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  165</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_bottom" class="level3">
+<h3><code>ICON_CUBE_FACE_BOTTOM</code></h3>
+<div class="sourceCode" id="cb167"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb167-1"><a href="#cb167-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_BOTTOM</span></span>
+<span id="cb167-2"><a href="#cb167-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  166</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_right" class="level3">
+<h3><code>ICON_CUBE_FACE_RIGHT</code></h3>
+<div class="sourceCode" id="cb168"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb168-1"><a href="#cb168-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_RIGHT</span></span>
+<span id="cb168-2"><a href="#cb168-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  167</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -320px;"></span></p>
+</section>
+<section id="icon_cube_face_back" class="level3">
+<h3><code>ICON_CUBE_FACE_BACK</code></h3>
+<div class="sourceCode" id="cb169"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb169-1"><a href="#cb169-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CUBE_FACE_BACK</span></span>
+<span id="cb169-2"><a href="#cb169-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  168</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -320px;"></span></p>
+</section>
+<section id="icon_camera" class="level3">
+<h3><code>ICON_CAMERA</code></h3>
+<div class="sourceCode" id="cb170"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb170-1"><a href="#cb170-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CAMERA</span></span>
+<span id="cb170-2"><a href="#cb170-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  169</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -320px;"></span></p>
+</section>
+<section id="icon_special" class="level3">
+<h3><code>ICON_SPECIAL</code></h3>
+<div class="sourceCode" id="cb171"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb171-1"><a href="#cb171-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SPECIAL</span></span>
+<span id="cb171-2"><a href="#cb171-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  170</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -320px;"></span></p>
+</section>
+<section id="icon_link_net" class="level3">
+<h3><code>ICON_LINK_NET</code></h3>
+<div class="sourceCode" id="cb172"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb172-1"><a href="#cb172-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LINK_NET</span></span>
+<span id="cb172-2"><a href="#cb172-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  171</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -320px;"></span></p>
+</section>
+<section id="icon_link_boxes" class="level3">
+<h3><code>ICON_LINK_BOXES</code></h3>
+<div class="sourceCode" id="cb173"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb173-1"><a href="#cb173-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LINK_BOXES</span></span>
+<span id="cb173-2"><a href="#cb173-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  172</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -320px;"></span></p>
+</section>
+<section id="icon_link_multi" class="level3">
+<h3><code>ICON_LINK_MULTI</code></h3>
+<div class="sourceCode" id="cb174"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb174-1"><a href="#cb174-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LINK_MULTI</span></span>
+<span id="cb174-2"><a href="#cb174-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  173</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -320px;"></span></p>
+</section>
+<section id="icon_link" class="level3">
+<h3><code>ICON_LINK</code></h3>
+<div class="sourceCode" id="cb175"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb175-1"><a href="#cb175-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LINK</span></span>
+<span id="cb175-2"><a href="#cb175-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  174</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -320px;"></span></p>
+</section>
+<section id="icon_link_broke" class="level3">
+<h3><code>ICON_LINK_BROKE</code></h3>
+<div class="sourceCode" id="cb176"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb176-1"><a href="#cb176-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LINK_BROKE</span></span>
+<span id="cb176-2"><a href="#cb176-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  175</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -320px;"></span></p>
+</section>
+<section id="icon_text_notes" class="level3">
+<h3><code>ICON_TEXT_NOTES</code></h3>
+<div class="sourceCode" id="cb177"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb177-1"><a href="#cb177-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_TEXT_NOTES</span></span>
+<span id="cb177-2"><a href="#cb177-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  176</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -320px;"></span></p>
+</section>
+<section id="icon_notebook" class="level3">
+<h3><code>ICON_NOTEBOOK</code></h3>
+<div class="sourceCode" id="cb178"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb178-1"><a href="#cb178-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_NOTEBOOK</span></span>
+<span id="cb178-2"><a href="#cb178-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  177</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -352px;"></span></p>
+</section>
+<section id="icon_suitcase" class="level3">
+<h3><code>ICON_SUITCASE</code></h3>
+<div class="sourceCode" id="cb179"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb179-1"><a href="#cb179-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SUITCASE</span></span>
+<span id="cb179-2"><a href="#cb179-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  178</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -352px;"></span></p>
+</section>
+<section id="icon_suitcase_zip" class="level3">
+<h3><code>ICON_SUITCASE_ZIP</code></h3>
+<div class="sourceCode" id="cb180"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb180-1"><a href="#cb180-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SUITCASE_ZIP</span></span>
+<span id="cb180-2"><a href="#cb180-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  179</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -352px;"></span></p>
+</section>
+<section id="icon_mailbox" class="level3">
+<h3><code>ICON_MAILBOX</code></h3>
+<div class="sourceCode" id="cb181"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb181-1"><a href="#cb181-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MAILBOX</span></span>
+<span id="cb181-2"><a href="#cb181-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  180</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -352px;"></span></p>
+</section>
+<section id="icon_monitor" class="level3">
+<h3><code>ICON_MONITOR</code></h3>
+<div class="sourceCode" id="cb182"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb182-1"><a href="#cb182-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MONITOR</span></span>
+<span id="cb182-2"><a href="#cb182-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  181</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -352px;"></span></p>
+</section>
+<section id="icon_printer" class="level3">
+<h3><code>ICON_PRINTER</code></h3>
+<div class="sourceCode" id="cb183"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb183-1"><a href="#cb183-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PRINTER</span></span>
+<span id="cb183-2"><a href="#cb183-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  182</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -352px;"></span></p>
+</section>
+<section id="icon_photo_camera" class="level3">
+<h3><code>ICON_PHOTO_CAMERA</code></h3>
+<div class="sourceCode" id="cb184"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb184-1"><a href="#cb184-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PHOTO_CAMERA</span></span>
+<span id="cb184-2"><a href="#cb184-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  183</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -352px;"></span></p>
+</section>
+<section id="icon_photo_camera_flash" class="level3">
+<h3><code>ICON_PHOTO_CAMERA_FLASH</code></h3>
+<div class="sourceCode" id="cb185"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb185-1"><a href="#cb185-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PHOTO_CAMERA_FLASH</span></span>
+<span id="cb185-2"><a href="#cb185-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  184</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -352px;"></span></p>
+</section>
+<section id="icon_house" class="level3">
+<h3><code>ICON_HOUSE</code></h3>
+<div class="sourceCode" id="cb186"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb186-1"><a href="#cb186-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HOUSE</span></span>
+<span id="cb186-2"><a href="#cb186-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  185</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -352px;"></span></p>
+</section>
+<section id="icon_heart" class="level3">
+<h3><code>ICON_HEART</code></h3>
+<div class="sourceCode" id="cb187"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb187-1"><a href="#cb187-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HEART</span></span>
+<span id="cb187-2"><a href="#cb187-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  186</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -352px;"></span></p>
+</section>
+<section id="icon_corner" class="level3">
+<h3><code>ICON_CORNER</code></h3>
+<div class="sourceCode" id="cb188"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb188-1"><a href="#cb188-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CORNER</span></span>
+<span id="cb188-2"><a href="#cb188-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  187</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -352px;"></span></p>
+</section>
+<section id="icon_vertical_bars" class="level3">
+<h3><code>ICON_VERTICAL_BARS</code></h3>
+<div class="sourceCode" id="cb189"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb189-1"><a href="#cb189-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_VERTICAL_BARS</span></span>
+<span id="cb189-2"><a href="#cb189-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  188</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -352px;"></span></p>
+</section>
+<section id="icon_vertical_bars_fill" class="level3">
+<h3><code>ICON_VERTICAL_BARS_FILL</code></h3>
+<div class="sourceCode" id="cb190"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb190-1"><a href="#cb190-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_VERTICAL_BARS_FILL</span></span>
+<span id="cb190-2"><a href="#cb190-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  189</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -352px;"></span></p>
+</section>
+<section id="icon_life_bars" class="level3">
+<h3><code>ICON_LIFE_BARS</code></h3>
+<div class="sourceCode" id="cb191"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb191-1"><a href="#cb191-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LIFE_BARS</span></span>
+<span id="cb191-2"><a href="#cb191-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  190</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -352px;"></span></p>
+</section>
+<section id="icon_info" class="level3">
+<h3><code>ICON_INFO</code></h3>
+<div class="sourceCode" id="cb192"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb192-1"><a href="#cb192-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_INFO</span></span>
+<span id="cb192-2"><a href="#cb192-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  191</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -352px;"></span></p>
+</section>
+<section id="icon_crossline" class="level3">
+<h3><code>ICON_CROSSLINE</code></h3>
+<div class="sourceCode" id="cb193"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb193-1"><a href="#cb193-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CROSSLINE</span></span>
+<span id="cb193-2"><a href="#cb193-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  192</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -352px;"></span></p>
+</section>
+<section id="icon_help" class="level3">
+<h3><code>ICON_HELP</code></h3>
+<div class="sourceCode" id="cb194"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb194-1"><a href="#cb194-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HELP</span></span>
+<span id="cb194-2"><a href="#cb194-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  193</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -384px;"></span></p>
+</section>
+<section id="icon_filetype_alpha" class="level3">
+<h3><code>ICON_FILETYPE_ALPHA</code></h3>
+<div class="sourceCode" id="cb195"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb195-1"><a href="#cb195-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_ALPHA</span></span>
+<span id="cb195-2"><a href="#cb195-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  194</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -384px;"></span></p>
+</section>
+<section id="icon_filetype_home" class="level3">
+<h3><code>ICON_FILETYPE_HOME</code></h3>
+<div class="sourceCode" id="cb196"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb196-1"><a href="#cb196-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_HOME</span></span>
+<span id="cb196-2"><a href="#cb196-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  195</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -384px;"></span></p>
+</section>
+<section id="icon_layers_visible" class="level3">
+<h3><code>ICON_LAYERS_VISIBLE</code></h3>
+<div class="sourceCode" id="cb197"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb197-1"><a href="#cb197-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LAYERS_VISIBLE</span></span>
+<span id="cb197-2"><a href="#cb197-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  196</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -384px;"></span></p>
+</section>
+<section id="icon_layers" class="level3">
+<h3><code>ICON_LAYERS</code></h3>
+<div class="sourceCode" id="cb198"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb198-1"><a href="#cb198-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LAYERS</span></span>
+<span id="cb198-2"><a href="#cb198-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  197</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -384px;"></span></p>
+</section>
+<section id="icon_window" class="level3">
+<h3><code>ICON_WINDOW</code></h3>
+<div class="sourceCode" id="cb199"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb199-1"><a href="#cb199-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WINDOW</span></span>
+<span id="cb199-2"><a href="#cb199-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  198</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -384px;"></span></p>
+</section>
+<section id="icon_hidpi" class="level3">
+<h3><code>ICON_HIDPI</code></h3>
+<div class="sourceCode" id="cb200"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb200-1"><a href="#cb200-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HIDPI</span></span>
+<span id="cb200-2"><a href="#cb200-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  199</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -384px;"></span></p>
+</section>
+<section id="icon_filetype_binary" class="level3">
+<h3><code>ICON_FILETYPE_BINARY</code></h3>
+<div class="sourceCode" id="cb201"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb201-1"><a href="#cb201-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_BINARY</span></span>
+<span id="cb201-2"><a href="#cb201-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  200</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -384px;"></span></p>
+</section>
+<section id="icon_hex" class="level3">
+<h3><code>ICON_HEX</code></h3>
+<div class="sourceCode" id="cb202"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb202-1"><a href="#cb202-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HEX</span></span>
+<span id="cb202-2"><a href="#cb202-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  201</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -384px;"></span></p>
+</section>
+<section id="icon_shield" class="level3">
+<h3><code>ICON_SHIELD</code></h3>
+<div class="sourceCode" id="cb203"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb203-1"><a href="#cb203-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SHIELD</span></span>
+<span id="cb203-2"><a href="#cb203-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  202</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -384px;"></span></p>
+</section>
+<section id="icon_file_new" class="level3">
+<h3><code>ICON_FILE_NEW</code></h3>
+<div class="sourceCode" id="cb204"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb204-1"><a href="#cb204-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE_NEW</span></span>
+<span id="cb204-2"><a href="#cb204-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  203</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -384px;"></span></p>
+</section>
+<section id="icon_folder_add" class="level3">
+<h3><code>ICON_FOLDER_ADD</code></h3>
+<div class="sourceCode" id="cb205"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb205-1"><a href="#cb205-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOLDER_ADD</span></span>
+<span id="cb205-2"><a href="#cb205-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  204</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -384px;"></span></p>
+</section>
+<section id="icon_alarm" class="level3">
+<h3><code>ICON_ALARM</code></h3>
+<div class="sourceCode" id="cb206"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb206-1"><a href="#cb206-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ALARM</span></span>
+<span id="cb206-2"><a href="#cb206-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  205</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -384px;"></span></p>
+</section>
+<section id="icon_cpu" class="level3">
+<h3><code>ICON_CPU</code></h3>
+<div class="sourceCode" id="cb207"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb207-1"><a href="#cb207-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CPU</span></span>
+<span id="cb207-2"><a href="#cb207-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  206</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -384px;"></span></p>
+</section>
+<section id="icon_rom" class="level3">
+<h3><code>ICON_ROM</code></h3>
+<div class="sourceCode" id="cb208"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb208-1"><a href="#cb208-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ROM</span></span>
+<span id="cb208-2"><a href="#cb208-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  207</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -384px;"></span></p>
+</section>
+<section id="icon_step_over" class="level3">
+<h3><code>ICON_STEP_OVER</code></h3>
+<div class="sourceCode" id="cb209"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb209-1"><a href="#cb209-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_STEP_OVER</span></span>
+<span id="cb209-2"><a href="#cb209-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  208</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -384px;"></span></p>
+</section>
+<section id="icon_step_into" class="level3">
+<h3><code>ICON_STEP_INTO</code></h3>
+<div class="sourceCode" id="cb210"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb210-1"><a href="#cb210-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_STEP_INTO</span></span>
+<span id="cb210-2"><a href="#cb210-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  209</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -416px;"></span></p>
+</section>
+<section id="icon_step_out" class="level3">
+<h3><code>ICON_STEP_OUT</code></h3>
+<div class="sourceCode" id="cb211"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb211-1"><a href="#cb211-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_STEP_OUT</span></span>
+<span id="cb211-2"><a href="#cb211-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  210</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -416px;"></span></p>
+</section>
+<section id="icon_restart" class="level3">
+<h3><code>ICON_RESTART</code></h3>
+<div class="sourceCode" id="cb212"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb212-1"><a href="#cb212-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_RESTART</span></span>
+<span id="cb212-2"><a href="#cb212-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  211</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -416px;"></span></p>
+</section>
+<section id="icon_breakpoint_on" class="level3">
+<h3><code>ICON_BREAKPOINT_ON</code></h3>
+<div class="sourceCode" id="cb213"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb213-1"><a href="#cb213-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BREAKPOINT_ON</span></span>
+<span id="cb213-2"><a href="#cb213-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  212</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -416px;"></span></p>
+</section>
+<section id="icon_breakpoint_off" class="level3">
+<h3><code>ICON_BREAKPOINT_OFF</code></h3>
+<div class="sourceCode" id="cb214"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb214-1"><a href="#cb214-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BREAKPOINT_OFF</span></span>
+<span id="cb214-2"><a href="#cb214-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  213</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -416px;"></span></p>
+</section>
+<section id="icon_burger_menu" class="level3">
+<h3><code>ICON_BURGER_MENU</code></h3>
+<div class="sourceCode" id="cb215"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb215-1"><a href="#cb215-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BURGER_MENU</span></span>
+<span id="cb215-2"><a href="#cb215-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  214</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -416px;"></span></p>
+</section>
+<section id="icon_case_sensitive" class="level3">
+<h3><code>ICON_CASE_SENSITIVE</code></h3>
+<div class="sourceCode" id="cb216"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb216-1"><a href="#cb216-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CASE_SENSITIVE</span></span>
+<span id="cb216-2"><a href="#cb216-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  215</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -416px;"></span></p>
+</section>
+<section id="icon_reg_exp" class="level3">
+<h3><code>ICON_REG_EXP</code></h3>
+<div class="sourceCode" id="cb217"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb217-1"><a href="#cb217-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_REG_EXP</span></span>
+<span id="cb217-2"><a href="#cb217-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  216</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -416px;"></span></p>
+</section>
+<section id="icon_folder" class="level3">
+<h3><code>ICON_FOLDER</code></h3>
+<div class="sourceCode" id="cb218"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb218-1"><a href="#cb218-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FOLDER</span></span>
+<span id="cb218-2"><a href="#cb218-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  217</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -416px;"></span></p>
+</section>
+<section id="icon_file" class="level3">
+<h3><code>ICON_FILE</code></h3>
+<div class="sourceCode" id="cb219"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb219-1"><a href="#cb219-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILE</span></span>
+<span id="cb219-2"><a href="#cb219-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  218</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -416px;"></span></p>
+</section>
+<section id="icon_sand_timer" class="level3">
+<h3><code>ICON_SAND_TIMER</code></h3>
+<div class="sourceCode" id="cb220"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb220-1"><a href="#cb220-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SAND_TIMER</span></span>
+<span id="cb220-2"><a href="#cb220-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  219</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -416px;"></span></p>
+</section>
+<section id="icon_warning" class="level3">
+<h3><code>ICON_WARNING</code></h3>
+<div class="sourceCode" id="cb221"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb221-1"><a href="#cb221-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_WARNING</span></span>
+<span id="cb221-2"><a href="#cb221-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  220</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -416px;"></span></p>
+</section>
+<section id="icon_help_box" class="level3">
+<h3><code>ICON_HELP_BOX</code></h3>
+<div class="sourceCode" id="cb222"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb222-1"><a href="#cb222-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HELP_BOX</span></span>
+<span id="cb222-2"><a href="#cb222-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  221</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -416px;"></span></p>
+</section>
+<section id="icon_info_box" class="level3">
+<h3><code>ICON_INFO_BOX</code></h3>
+<div class="sourceCode" id="cb223"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb223-1"><a href="#cb223-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_INFO_BOX</span></span>
+<span id="cb223-2"><a href="#cb223-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  222</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -416px;"></span></p>
+</section>
+<section id="icon_priority" class="level3">
+<h3><code>ICON_PRIORITY</code></h3>
+<div class="sourceCode" id="cb224"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb224-1"><a href="#cb224-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_PRIORITY</span></span>
+<span id="cb224-2"><a href="#cb224-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  223</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -416px;"></span></p>
+</section>
+<section id="icon_layers_iso" class="level3">
+<h3><code>ICON_LAYERS_ISO</code></h3>
+<div class="sourceCode" id="cb225"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb225-1"><a href="#cb225-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LAYERS_ISO</span></span>
+<span id="cb225-2"><a href="#cb225-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  224</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -416px;"></span></p>
+</section>
+<section id="icon_layers2" class="level3">
+<h3><code>ICON_LAYERS2</code></h3>
+<div class="sourceCode" id="cb226"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb226-1"><a href="#cb226-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LAYERS2</span></span>
+<span id="cb226-2"><a href="#cb226-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  225</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -448px;"></span></p>
+</section>
+<section id="icon_mlayers" class="level3">
+<h3><code>ICON_MLAYERS</code></h3>
+<div class="sourceCode" id="cb227"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb227-1"><a href="#cb227-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MLAYERS</span></span>
+<span id="cb227-2"><a href="#cb227-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  226</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -448px;"></span></p>
+</section>
+<section id="icon_maps" class="level3">
+<h3><code>ICON_MAPS</code></h3>
+<div class="sourceCode" id="cb228"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb228-1"><a href="#cb228-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MAPS</span></span>
+<span id="cb228-2"><a href="#cb228-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  227</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -448px;"></span></p>
+</section>
+<section id="icon_hot" class="level3">
+<h3><code>ICON_HOT</code></h3>
+<div class="sourceCode" id="cb229"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb229-1"><a href="#cb229-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_HOT</span></span>
+<span id="cb229-2"><a href="#cb229-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  228</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -448px;"></span></p>
+</section>
+<section id="icon_label" class="level3">
+<h3><code>ICON_LABEL</code></h3>
+<div class="sourceCode" id="cb230"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb230-1"><a href="#cb230-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_LABEL</span></span>
+<span id="cb230-2"><a href="#cb230-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  229</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -448px;"></span></p>
+</section>
+<section id="icon_name_id" class="level3">
+<h3><code>ICON_NAME_ID</code></h3>
+<div class="sourceCode" id="cb231"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb231-1"><a href="#cb231-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_NAME_ID</span></span>
+<span id="cb231-2"><a href="#cb231-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  230</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -448px;"></span></p>
+</section>
+<section id="icon_slicing" class="level3">
+<h3><code>ICON_SLICING</code></h3>
+<div class="sourceCode" id="cb232"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb232-1"><a href="#cb232-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SLICING</span></span>
+<span id="cb232-2"><a href="#cb232-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  231</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -448px;"></span></p>
+</section>
+<section id="icon_manual_control" class="level3">
+<h3><code>ICON_MANUAL_CONTROL</code></h3>
+<div class="sourceCode" id="cb233"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb233-1"><a href="#cb233-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_MANUAL_CONTROL</span></span>
+<span id="cb233-2"><a href="#cb233-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  232</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -448px;"></span></p>
+</section>
+<section id="icon_collision" class="level3">
+<h3><code>ICON_COLLISION</code></h3>
+<div class="sourceCode" id="cb234"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb234-1"><a href="#cb234-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_COLLISION</span></span>
+<span id="cb234-2"><a href="#cb234-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  233</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -448px;"></span></p>
+</section>
+<section id="icon_circle_add" class="level3">
+<h3><code>ICON_CIRCLE_ADD</code></h3>
+<div class="sourceCode" id="cb235"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb235-1"><a href="#cb235-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CIRCLE_ADD</span></span>
+<span id="cb235-2"><a href="#cb235-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  234</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -448px;"></span></p>
+</section>
+<section id="icon_circle_add_fill" class="level3">
+<h3><code>ICON_CIRCLE_ADD_FILL</code></h3>
+<div class="sourceCode" id="cb236"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb236-1"><a href="#cb236-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CIRCLE_ADD_FILL</span></span>
+<span id="cb236-2"><a href="#cb236-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  235</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -448px;"></span></p>
+</section>
+<section id="icon_circle_warning" class="level3">
+<h3><code>ICON_CIRCLE_WARNING</code></h3>
+<div class="sourceCode" id="cb237"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb237-1"><a href="#cb237-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CIRCLE_WARNING</span></span>
+<span id="cb237-2"><a href="#cb237-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  236</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -448px;"></span></p>
+</section>
+<section id="icon_circle_warning_fill" class="level3">
+<h3><code>ICON_CIRCLE_WARNING_FILL</code></h3>
+<div class="sourceCode" id="cb238"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb238-1"><a href="#cb238-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CIRCLE_WARNING_FILL</span></span>
+<span id="cb238-2"><a href="#cb238-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  237</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -448px;"></span></p>
+</section>
+<section id="icon_box_more" class="level3">
+<h3><code>ICON_BOX_MORE</code></h3>
+<div class="sourceCode" id="cb239"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb239-1"><a href="#cb239-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_MORE</span></span>
+<span id="cb239-2"><a href="#cb239-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  238</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -448px;"></span></p>
+</section>
+<section id="icon_box_more_fill" class="level3">
+<h3><code>ICON_BOX_MORE_FILL</code></h3>
+<div class="sourceCode" id="cb240"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb240-1"><a href="#cb240-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_MORE_FILL</span></span>
+<span id="cb240-2"><a href="#cb240-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  239</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -448px;"></span></p>
+</section>
+<section id="icon_box_minus" class="level3">
+<h3><code>ICON_BOX_MINUS</code></h3>
+<div class="sourceCode" id="cb241"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb241-1"><a href="#cb241-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_MINUS</span></span>
+<span id="cb241-2"><a href="#cb241-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  240</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -448px;"></span></p>
+</section>
+<section id="icon_box_minus_fill" class="level3">
+<h3><code>ICON_BOX_MINUS_FILL</code></h3>
+<div class="sourceCode" id="cb242"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb242-1"><a href="#cb242-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_BOX_MINUS_FILL</span></span>
+<span id="cb242-2"><a href="#cb242-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  241</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: 0px -480px;"></span></p>
+</section>
+<section id="icon_union" class="level3">
+<h3><code>ICON_UNION</code></h3>
+<div class="sourceCode" id="cb243"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb243-1"><a href="#cb243-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_UNION</span></span>
+<span id="cb243-2"><a href="#cb243-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  242</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -32px -480px;"></span></p>
+</section>
+<section id="icon_intersection" class="level3">
+<h3><code>ICON_INTERSECTION</code></h3>
+<div class="sourceCode" id="cb244"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb244-1"><a href="#cb244-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_INTERSECTION</span></span>
+<span id="cb244-2"><a href="#cb244-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  243</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -64px -480px;"></span></p>
+</section>
+<section id="icon_difference" class="level3">
+<h3><code>ICON_DIFFERENCE</code></h3>
+<div class="sourceCode" id="cb245"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb245-1"><a href="#cb245-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_DIFFERENCE</span></span>
+<span id="cb245-2"><a href="#cb245-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  244</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -96px -480px;"></span></p>
+</section>
+<section id="icon_sphere" class="level3">
+<h3><code>ICON_SPHERE</code></h3>
+<div class="sourceCode" id="cb246"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb246-1"><a href="#cb246-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_SPHERE</span></span>
+<span id="cb246-2"><a href="#cb246-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  245</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -128px -480px;"></span></p>
+</section>
+<section id="icon_cylinder" class="level3">
+<h3><code>ICON_CYLINDER</code></h3>
+<div class="sourceCode" id="cb247"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb247-1"><a href="#cb247-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CYLINDER</span></span>
+<span id="cb247-2"><a href="#cb247-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  246</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -160px -480px;"></span></p>
+</section>
+<section id="icon_cone" class="level3">
+<h3><code>ICON_CONE</code></h3>
+<div class="sourceCode" id="cb248"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb248-1"><a href="#cb248-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CONE</span></span>
+<span id="cb248-2"><a href="#cb248-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  247</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -192px -480px;"></span></p>
+</section>
+<section id="icon_ellipsoid" class="level3">
+<h3><code>ICON_ELLIPSOID</code></h3>
+<div class="sourceCode" id="cb249"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb249-1"><a href="#cb249-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_ELLIPSOID</span></span>
+<span id="cb249-2"><a href="#cb249-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  248</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -224px -480px;"></span></p>
+</section>
+<section id="icon_capsule" class="level3">
+<h3><code>ICON_CAPSULE</code></h3>
+<div class="sourceCode" id="cb250"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb250-1"><a href="#cb250-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_CAPSULE</span></span>
+<span id="cb250-2"><a href="#cb250-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  249</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -256px -480px;"></span></p>
+</section>
+<section id="icon_filetype_font" class="level3">
+<h3><code>ICON_FILETYPE_FONT</code></h3>
+<div class="sourceCode" id="cb251"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb251-1"><a href="#cb251-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_FONT</span></span>
+<span id="cb251-2"><a href="#cb251-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  250</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -288px -480px;"></span></p>
+</section>
+<section id="icon_filetype_3d" class="level3">
+<h3><code>ICON_FILETYPE_3D</code></h3>
+<div class="sourceCode" id="cb252"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb252-1"><a href="#cb252-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_3D</span></span>
+<span id="cb252-2"><a href="#cb252-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  251</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -320px -480px;"></span></p>
+</section>
+<section id="icon_filetype_code_xml" class="level3">
+<h3><code>ICON_FILETYPE_CODE_XML</code></h3>
+<div class="sourceCode" id="cb253"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb253-1"><a href="#cb253-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_CODE_XML</span></span>
+<span id="cb253-2"><a href="#cb253-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  252</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -352px -480px;"></span></p>
+</section>
+<section id="icon_filetype_code_c" class="level3">
+<h3><code>ICON_FILETYPE_CODE_C</code></h3>
+<div class="sourceCode" id="cb254"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb254-1"><a href="#cb254-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_CODE_C</span></span>
+<span id="cb254-2"><a href="#cb254-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  253</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -384px -480px;"></span></p>
+</section>
+<section id="icon_filetype_code_python" class="level3">
+<h3><code>ICON_FILETYPE_CODE_PYTHON</code></h3>
+<div class="sourceCode" id="cb255"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb255-1"><a href="#cb255-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_CODE_PYTHON</span></span>
+<span id="cb255-2"><a href="#cb255-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  254</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -416px -480px;"></span></p>
+</section>
+<section id="icon_filetype_code_js" class="level3">
+<h3><code>ICON_FILETYPE_CODE_JS</code></h3>
+<div class="sourceCode" id="cb256"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb256-1"><a href="#cb256-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_CODE_JS</span></span>
+<span id="cb256-2"><a href="#cb256-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  255</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -448px -480px;"></span></p>
+</section>
+<section id="icon_filetype_icon" class="level3">
+<h3><code>ICON_FILETYPE_ICON</code></h3>
+<div class="sourceCode" id="cb257"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb257-1"><a href="#cb257-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="cn">ICON_FILETYPE_ICON</span></span>
+<span id="cb257-2"><a href="#cb257-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -&gt;  256</span></span></code></pre></div>
+<p>Member of <code>enum GuiIconName</code>, "Default icon set".</p>
+<p><span class="icon2x"
+style="background-position: -480px -480px;"></span></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

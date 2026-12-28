@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>easy_raylib</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="easy_raylib" class="level1">
+<h1>easy_raylib</h1>
+<p>Ruby bindings for <a
+href="https://github.com/raysan5/raylib">raylib</a> with <em>zero</em>
+additional dependencies.</p>
+<p>Instead of loading raylib from a
+<code>.dll</code>/<code>.dylib</code>/<code>.so</code>, easy_raylib
+bundles a complete copy of raylib in the gem.</p>
+<div class="warning">
+<div class="title">
+<p>Warning</p>
+</div>
+<p>This needs a lot more testing. Use at your own risk!</p>
+</div>
+<section id="example" class="level2">
+<h2>Example</h2>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">require</span> <span class="vs">&#39;raylib&#39;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">include</span> <span class="dt">Raylib</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="dt">InitWindow</span>(<span class="dv">800</span>, <span class="dv">600</span>, <span class="st">&quot;Basic Example&quot;</span>)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="dt">SetTargetFPS</span>(<span class="dv">60</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>center <span class="op">=</span> <span class="dt">Vector2</span><span class="at">.new</span>(<span class="dv">400</span>, <span class="dv">300</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>rotate <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.zero</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>step   <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span>(<span class="fl">0.2</span>, <span class="fl">1.0</span>, <span class="fl">3.3</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="cf">until</span> <span class="dt">WindowShouldClose</span>()</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>  rotate <span class="op">+=</span> step</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>  <span class="dt">BeginDrawing</span>() <span class="cf">do</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="dt">ClearBackground</span>(<span class="cn">BLACK</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPoly</span>(       center, <span class="dv">5</span>, <span class="fl">200.0</span>, rotate<span class="at">.x</span>,       <span class="cn">DARKBLUE</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPolyLinesEx</span>(center, <span class="dv">5</span>, <span class="fl">200.0</span>, rotate<span class="at">.x</span>, <span class="fl">10.0</span>, <span class="cn">BLUE</span>)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPoly</span>(       center, <span class="dv">4</span>, <span class="fl">175.0</span>, rotate<span class="at">.y</span>,       <span class="cn">DARKGREEN</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPolyLinesEx</span>(center, <span class="dv">4</span>, <span class="fl">175.0</span>, rotate<span class="at">.y</span>, <span class="fl">10.0</span>, <span class="cn">GREEN</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPoly</span>(       center, <span class="dv">3</span>, <span class="fl">150.0</span>, rotate<span class="at">.z</span>,       <span class="cn">MAROON</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    <span class="dt">DrawPolyLinesEx</span>(center, <span class="dv">3</span>, <span class="fl">150.0</span>, rotate<span class="at">.z</span>, <span class="fl">10.0</span>, <span class="cn">RED</span>)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="dt">CloseWindow</span>()</span></code></pre></div>
+</section>
+<section id="goals" class="level2">
+<h2>Goals</h2>
+<ol type="1">
+<li><p>Both ruby and raylib have a design that lets the programmer avoid
+a lot of the complexity experienced when using C/C++ and OpenGL. Using
+raylib in ruby should allow for very easy prototyping and
+experimentation.</p></li>
+<li><p>The implementation should attempt to replicate the C API so
+experience with raylib in C remains useful and to make porting from C
+easier.</p></li>
+<li><p>In <em>addition</em> to Goal 2, try to provide aliases or
+alternative API interfaces that are written in an ideomatic ruby
+style.</p></li>
+<li><p>While there will always be a performance cost from having to
+translate between C and Ruby data types, attempt to minimize wasteful
+data copying and memory management.</p></li>
+<li><p>Try to make raylib's C-style memory management abd ruby's garbage
+collector play nicely together, even if it requires more work.</p></li>
+</ol>
+</section>
+<section id="documentation" class="level2">
+<h2>Documentation</h2>
+<p><a href="https://pdkl95.github.io/easy_raylib/">Notes on design,
+C/Ruby interop, unsupported features, and procedurally generated class
+documentation</a></p>
+<p>Most of the raylib <a
+href="https://pdkl95.github.io/easy_raylib/examples">examples</a> have
+been ported to ruby, plus a few <a
+href="https://pdkl95.github.io/easy_raylib/examples/east_raylib/">new
+ruby examples</a>.</p>
+</section>
+<section id="installation" class="level2">
+<h2>Installation</h2>
+<div class="important">
+<div class="title">
+<p>Important</p>
+</div>
+<p>The usual installation method using
+<code>gem install &lt;gem_name&gt;</code> does not work, because
+easy_raylib has not been published to rubygems.org.</p>
+</div>
+<section id="requirements" class="level3">
+<h3>Requirements</h3>
+<ul>
+<li>Ruby (MRI)
+<ul>
+<li>Tested versions: <code>4.0.2</code>, <code>4.0.10</code></li>
+<li>Should work on any <code>4.0.x</code>?</li>
+</ul></li>
+<li>raylib's requirements for your environment</li>
+</ul>
+</section>
+<section id="building-from-source-git" class="level3">
+<h3>Building From Source (git)</h3>
+<p>First, fetch the project files and prepare the ruby gem
+prerequisites.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/pdkl95/easy_raylib.git</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> easy_raylib</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">bundle</span> install</span></code></pre></div>
+<p>Then, compile the extension, build the <code>.gem</code> file, and
+install it.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native gem</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">gem</span> install pkg/easy_raylib-0.1.0-x86_64-linux.gem</span></code></pre></div>
+<p>Alternatively, you can cunouke in==ubly and skip the
+<code>.gem</code> file. This is sufficent to run the <a
+href="https://pdkl95.github.io/easy_raylib/examples">examples</a>.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native</span></code></pre></div>
+</section>
+<section id="build-customization" class="level3">
+<h3>Build Customization</h3>
+<p>raylib has various optional features that are normally configured in
+raylib's <a
+href="https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/src/Makefile"><code>Makefile</code></a>
+and <a
+href="https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/src/config.h"><code>config.h</code></a>.
+easy_raylib exposes many of these options as flags that can be used when
+building the extension.</p>
+<div class="note">
+<div class="title">
+<p>Note</p>
+</div>
+<p>Some of the build options <em>disable</em> a feature that is enabled
+by default.</p>
+</div>
+<section id="default-builds" class="level4">
+<h4>Default Builds</h4>
+<p>The default build uses:</p>
+<table>
+<thead>
+<tr>
+<th>Build Option</th>
+<th>Original C</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--enable-glfw</code></td>
+<td><code>RAYLIB_DESKTOP_PLATFORM="glfw"</code></td>
+<td>GLFW</td>
+</tr>
+<tr>
+<td><code>--enable-opengl33</code></td>
+<td><code>RAYLIB_GRAPHICS_API="opengl33"</code></td>
+<td>OpenGL 3.3</td>
+</tr>
+</tbody>
+</table>
+<div class="warning">
+<div class="title">
+<p>Warning</p>
+</div>
+<p>Platforms and graphics APIs that are not GLFW/OpenGL3.3 have
+<em>NOT</em> been tested!</p>
+</div>
+</section>
+</section>
+<section id="build-options-rake-building-a-native-gem" class="level3">
+<h3>Build Options (rake, building a native <code>.gem</code>)</h3>
+<p>Build options can be passed directly to rake.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native gem <span class="at">--</span> <span class="va">$BUILD_OPTIONS</span></span></code></pre></div>
+<section id="examples" class="level4">
+<h4>Examples</h4>
+<p>Build raylib with OpenGL 4.3 (instead of the default OpenGL 3.3):</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native gem <span class="at">--</span> <span class="at">--enable-opengl43</span></span></code></pre></div>
+<p>Build with support for Netpbm image files:</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native gem <span class="at">--</span> <span class="at">--enable-fileformat-pnm</span></span></code></pre></div>
+<p>Build <em>without</em> raygui and physac:</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">rake</span> native gem <span class="at">--</span> <span class="at">--disable-raygui</span> <span class="at">--disable-physac</span></span></code></pre></div>
+</section>
+</section>
+<section id="build-options-gemfilebundler" class="level3">
+<h3>Build Options (Gemfile/bundler)</h3>
+<p>In the Gemfile:</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>gem <span class="st">&quot;easy_raylib&quot;</span>, <span class="st">&quot;~&gt; 0.1.0&quot;</span>, <span class="wa">git:</span> <span class="st">&quot;https://github.com/pdkl95/easy_raylib.git&quot;</span></span></code></pre></div>
+<p>Set build options with bundler. Bundler should use the configured
+option whenever the gem is built (i.e. <code>bundle install</code>)</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode sh"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">bundle</span> config set <span class="at">--local</span> build.easy_raylib <span class="at">--enable-opengl43</span> <span class="at">--disable-physac</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="ex">bundle</span> install</span></code></pre></div>
+</section>
+<section id="available-build-options" class="level3">
+<h3>Available Build Options</h3>
+<pre><code>  RAYLIB PLATFORM OPTIONS
+
+    --enable-glfw  (default)
+    --enable-sdl
+    --enable-rgfw
+    --enable-memory
+
+  RAYLIB GRAPHICS API
+
+    --enable-opengl11       OpenGL 1.1
+    --enable-opengl21       OpenGL 2.1
+    --enable-opengl33       OpenGL 3.3  (default)
+    --enable-opengl43       OpenGL 4.3
+    --enable-opengles2      OpenGL ES2
+    --enable-software       Software (CPU-only) rendering
+
+    Note: Some [platform, graphics API] combinations
+          are not supported.
+
+  OVERRIDE OS DETECTION
+
+    Normally auto-detected.
+
+    --force-linux
+    --force-osx
+    --force-bsd
+
+  RAYLIB FEATURES
+
+    Development Tools
+
+    --enable-opengl-debug-context  Enables RLGL_ENABLE_OPENGL_DEBUG_CONTEXT   (default: OFF)
+    --enable-show-gl-details-info  Enables RLGL_SHOW_GL_DETAILS_INFO   (default: OFF)
+
+    Hardware Compatibility Options
+
+    --disable-gpu-skinning          Disables SUPPORT_GPU_SKINNING       (default: ON)
+    --disable-quads-draw-mode       Disables SUPPORT_QUADS_DRAW_MODE    (default: ON)
+
+    Image Loading Formats
+
+    --disable-fileformat-png        Disables SUPPORT_FILEFORMAT_PMG     (default: ON)
+    --disable-fileformat-gif        Disables SUPPORT_FILEFORMAT_GIF     (default: ON)
+    --disable-fileformat-bmp        Disables SUPPORT_FILEFORMAT_BMP     (default: ON)
+     --enable-fileformat-tga        Enables SUPPORT_FILEFORMAT_TGA      (default: OFF)
+    --disable-fileformat-qoi        Disables SUPPORT_FILEFORMAT_QOI     (default: ON)
+     --enable-fileformat-pep        Enables SUPPORT_FILEFORMAT_PEP      (default: OFF)
+     --enable-fileformat-psd        Enables SUPPORT_FILEFORMAT_PSD      (default: OFF)
+    --disable-fileformat-jpg        Disables SUPPORT_FILEFORMAT_JPG     (default: ON)
+    --disable-fileformat-dds        Disables SUPPORT_FILEFORMAT_DDS     (default: ON)
+    --disable-fileformat-hdr        Disables SUPPORT_FILEFORMAT_HDR     (default: ON)
+     --enable-fileformat-pic        Enables SUPPORT_FILEFORMAT_PIC      (default: OFF)
+     --enable-fileformat-pnm        Enables SUPPORT_FILEFORMAT_PNM      (default: OFF)
+     --enable-fileformat-ktx        Enables SUPPORT_FILEFORMAT_KTX      (default: OFF)
+     --enable-fileformat-astc       Enables SUPPORT_FILEFORMAT_ASTC     (default: OFF)
+     --enable-fileformat-pkm        Enables SUPPORT_FILEFORMAT_PKM      (default: OFF)
+     --enable-fileformat-pvr        Enables SUPPORT_FILEFORMAT_PVR      (default: OFF)
+
+    Font Loading Formats
+
+    --disable-fileformat-ttf        Disables SUPPORT_FILEFORMAT_TTF     (default: ON)
+    --disable-fileformat-fnt        Disables SUPPORT_FILEFORMAT_FNT     (default: ON)
+     --enable-fileformat-bdf        Enables SUPPORT_FILEFORMAT_BDF      (default: OFF)
+
+    Model Loading Formats
+
+    --disable-fileformat-obj        Disables SUPPORT_FILEFORMAT_OBJ     (default: ON)
+    --disable-fileformat-mtl        Disables SUPPORT_FILEFORMAT_MTL     (default: ON)
+    --disable-fileformat-gltf       Disables SUPPORT_FILEFORMAT_GLTF    (default: ON)
+    --disable-fileformat-vox        Disables SUPPORT_FILEFORMAT_VOX     (default: ON)
+    --disable-fileformat-m3d        Disables SUPPORT_FILEFORMAT_M3D     (default: ON)
+
+    Audio Loading Formats
+
+    --disable-fileformat-wav        Disables SUPPORT_FILEFORMAT_WAV     (default: ON)
+    --disable-fileformat-ogg        Disables SUPPORT_FILEFORMAT_OGG     (default: ON)
+    --disable-fileformat-mp3        Disables SUPPORT_FILEFORMAT_MP3     (default: ON)
+    --disable-fileformat-qoa        Disables SUPPORT_FILEFORMAT_QOA     (default: ON)
+    --disable-fileformat-flac       Disables SUPPORT_FILEFORMAT_FLAC    (default: ON)
+    --disable-fileformat-xm         Disables SUPPORT_FILEFORMAT_XM      (default: ON)
+    --disable-fileformat-mod        Disables SUPPORT_FILEFORMAT_MOD     (default: ON)
+
+  RAYGUI FEATURES
+
+    --disable-raygui-icons-baking
+                            Baking icons into a font atlas is on by default.
+                            This option disable baking. Raygui&#39;s description:
+                              &quot;On gui font loading from style file, append
+                               the icons to font atlas image, so icons can
+                               be drawn along the text as a texture,
+                               instead of using shapes to draw them&quot;
+
+  EXTENSIONS
+
+    --disable-raygui        Remove the raygui immediate-mode GUI.
+    --disable-physac        Remove the Physac physics engine.
+
+  OTHER OPTIONS
+
+    --embed-structs=LIST    Enable the TypedData flag RUBY_TYPED_EMBEDDED
+                            for the LISTed classes. LIST should be a
+                            comma-separated list of class names.
+                            Embedding a struct directly into a ruby
+                            object removes a memory allocation at
+                            the cost of more memory pressure on
+                            ruby&#39;s garbage collector. Changing this
+                            list has an unpredictable effect on
+                            performance!
+
+                            Default:
+                            Rectangle,Vector2,Vector3
+
+                            Allowed classes:
+                            AutomationEvent,BoneInfo,Color,Quaternion,
+                            Rectangle,Vector2,Vector3,Vector4
+
+    --disable-check-frozen  Disables calls to rb_check_frozen() that
+                            prevent changing an object that is frozen.
+                            Removing those checks hypothetically might
+                            result in a minor speed boost in *some*
+                            situations. This option is dangerous!
+                            Don&#39;t use it!
+
+    --disable-silent-rules  Verbose build output
+
+    --enable-debug-util     Include extra C functions that were useful
+                            during development and debugging. Unless
+                            you are writing/fixing C arrays-of-structs,
+                            you do *NOT* need this and should leave
+                            it disabled.
+
+    --enable-debug          Build in debug mode. (forces -O0)
+
+    --help                  Print this help text.</code></pre>
+</section>
+</section>
+<section id="other-questions" class="level2">
+<h2>Other Questions</h2>
+<section id="why-not-ffi" class="level3">
+<h3>Why not FFI?</h3>
+<p>I had a lot of difficulty getting ffi to work, so I bypassed the
+problem with much more work writing this gem.</p>
+</section>
+<section id="why-not-publish-to-rubygemsorg" class="level3">
+<h3>Why not publish to rubygems.org?</h3>
+<p>I might, if i can figure out how to generate usable pre-compiled
+versions of the gem. Publishing it as a standard source-only gem would
+result in <code>gem install</code> having to compile all of raylib and
+all the .c files in this gem.</p>
+</section>
+<section
+id="what-is-the-problem-with-making-pre-compiled-versions-of-the-gem"
+class="level3">
+<h3>What is the problem with making pre-compiled versions of the
+gem?</h3>
+<ul>
+<li><p>I'm not sure how to do it?</p></li>
+<li><p>The <code>rake-compiler-dock</code> gem is not useful for me
+because my OS is very outdated (Linux 3.18, glibc-2.23) and does not
+support docker without a lot of work. I cannot easily change this
+because my old CPU (Core(TM) Quad Q9650) is dying from
+overheating.</p></li>
+</ul>
+</section>
+<section id="why-not-use-iobuffer" class="level3">
+<h3>Why not use <code>IO::Buffer</code>?</h3>
+<p>I did not know about <code>IO::Buffer</code> when I wrote most of the
+extension.</p>
+<p>In the future I will probably add support for accepting an
+<code>IO::Buffer</code> in any function that accepts a <a
+href="data_pointers.html">Data Pointer</a>.</p>
+</section>
+</section>
+<section id="license" class="level2">
+<h2>License</h2>
+<p>easy_raylib is licensed under an unmodified zlib license. See <a
+href="LICENSE">LICENSE</a> for details.</p>
+<p>This license was chosen to match the license used by raylib.</p>
+<p>The HTML documentation includes the font "<a
+href="https://github.com/adobe-fonts/source-code-pro">Source Code
+Pro</a>", which is <a href="doc/html/font/LICENSE.html">licensed</a>
+under the SIL Open Font License, Version 1.1.</p>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

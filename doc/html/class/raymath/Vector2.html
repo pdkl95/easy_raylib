@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Vector2 (raymath)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="vector2-raymath" class="level1">
+<h1>Vector2 (raymath)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#vector2initialize_params"><code>initialize_params</code></a>, <a
+href="#vector2one"><code>one</code></a>, <a
+href="#vector2zero"><code>zero</code></a>, <a
+href="#vector2new"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#op_star"><code>*</code></a>, <a
+href="#op_plus"><code>+</code></a>, <a
+href="#op_minus"><code>-</code></a>, <a
+href="#op_slash"><code>/</code></a>, <a
+href="#op_bracket"><code>[]</code></a>, <a
+href="#op_bracket_equals"><code>[]=</code></a>, <a
+href="#acos"><code>acos</code></a>, <a href="#add"><code>add</code></a>,
+<a href="#add_bang"><code>add!</code></a>, <a
+href="#add_value"><code>add_value</code></a>, <a
+href="#add_value_bang"><code>add_value!</code></a>, <a
+href="#almost_equal_qmark"><code>almost_equal?</code></a>, <a
+href="#angle"><code>angle</code></a>, <a
+href="#asin"><code>asin</code></a>, <a
+href="#atan"><code>atan</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#clamp"><code>clamp</code></a>, <a
+href="#clamp_bang"><code>clamp!</code></a>, <a
+href="#copy"><code>copy</code></a>, <a href="#cos"><code>cos</code></a>,
+<a href="#cross_product"><code>cross_product</code></a>, <a
+href="#degrees"><code>degrees</code></a>, <a
+href="#distance"><code>distance</code></a>, <a
+href="#distance_sqr"><code>distance_sqr</code></a>, <a
+href="#divide"><code>divide</code></a>, <a
+href="#divide_bang"><code>divide!</code></a>, <a
+href="#dot_product"><code>dot_product</code></a>, <a
+href="#hypot"><code>hypot</code></a>, <a
+href="#invert"><code>invert</code></a>, <a
+href="#invert_bang"><code>invert!</code></a>, <a
+href="#length"><code>length</code></a>, <a
+href="#length_sqr"><code>length_sqr</code></a>, <a
+href="#lerp"><code>lerp</code></a>, <a
+href="#lerp_bang"><code>lerp!</code></a>, <a
+href="#line_angle"><code>line_angle</code></a>, <a
+href="#max"><code>max</code></a>, <a
+href="#midpoint"><code>midpoint</code></a>, <a
+href="#min"><code>min</code></a>, <a
+href="#move_towards"><code>move_towards</code></a>, <a
+href="#move_towards_bang"><code>move_towards!</code></a>, <a
+href="#multiply"><code>multiply</code></a>, <a
+href="#multiply_bang"><code>multiply!</code></a>, <a
+href="#negate"><code>negate</code></a>, <a
+href="#negate_bang"><code>negate!</code></a>, <a
+href="#normalize"><code>normalize</code></a>, <a
+href="#normalize_bang"><code>normalize!</code></a>, <a
+href="#project"><code>project</code></a>, <a
+href="#project_bang"><code>project!</code></a>, <a
+href="#radians"><code>radians</code></a>, <a
+href="#reflect"><code>reflect</code></a>, <a
+href="#reflect_bang"><code>reflect!</code></a>, <a
+href="#refract"><code>refract</code></a>, <a
+href="#refract_bang"><code>refract!</code></a>, <a
+href="#rotate"><code>rotate</code></a>, <a
+href="#rotate_bang"><code>rotate!</code></a>, <a
+href="#rotateccw90"><code>rotateCCW90</code></a>, <a
+href="#rotateccw90_bang"><code>rotateCCW90!</code></a>, <a
+href="#rotatecw90"><code>rotateCW90</code></a>, <a
+href="#rotatecw90_bang"><code>rotateCW90!</code></a>, <a
+href="#rotate_around"><code>rotate_around</code></a>, <a
+href="#rotate_around_bang"><code>rotate_around!</code></a>, <a
+href="#scale"><code>scale</code></a>, <a
+href="#scale_bang"><code>scale!</code></a>, <a
+href="#set"><code>set</code></a>, <a href="#sin"><code>sin</code></a>,
+<a href="#subtract"><code>subtract</code></a>, <a
+href="#subtract_bang"><code>subtract!</code></a>, <a
+href="#subtract_value"><code>subtract_value</code></a>, <a
+href="#subtract_value_bang"><code>subtract_value!</code></a>, <a
+href="#tan"><code>tan</code></a>, <a href="#to_a"><code>to_a</code></a>,
+<a href="#transform"><code>transform</code></a>, <a
+href="#transform_bang"><code>transform!</code></a>, <a
+href="#x"><code>x</code></a>, <a href="#x_equals"><code>x=</code></a>,
+<a href="#y"><code>y</code></a>, <a
+href="#y_equals"><code>y=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="vector2initialize_params" class="level3">
+<h3><code>Vector2.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:x, :y]</code></p>
+</section>
+<section id="vector2one" class="level3">
+<h3><code>Vector2.one</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.one</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2one"><code>Vector2One()</code></a></p>
+<p>Vector with components value 1.0f</p>
+</section>
+<section id="vector2zero" class="level3">
+<h3><code>Vector2.zero</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.zero</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2zero"><code>Vector2Zero()</code></a></p>
+<p>Vector with components value 0.0f</p>
+</section>
+<section id="vector2new" class="level3">
+<h3><code>Vector2.new</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.new</span>()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.new</span>(x, y)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.new</span>(<span class="kw">[</span>x, y<span class="kw">]</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector2</span><span class="at">.new</span>(<span class="wa">x:</span> <span class="dt">Float</span>, <span class="wa">y:</span> <span class="dt">Float</span>)</span></code></pre></div>
+<p>Create a new <code>Vector2</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="op_star" class="level3">
+<h3><code>#*</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> vector2 <span class="op">*</span> other</span></code></pre></div>
+<p>Calls <a href="#multiply"><code>#multiply</code></a> when called with
+an object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>.</p>
+<p>Calls <a href="#scale"><code>#scale</code></a> when called with a
+<code>Float</code>.</p>
+</section>
+<section id="op_plus" class="level3">
+<h3><code>#+</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> vector2 <span class="op">+</span> other</span></code></pre></div>
+<p>Calls <a href="#add"><code>#add</code></a> when called with an object
+that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>.</p>
+<p>Calls <a href="#add_value"><code>#add_value</code></a> when called
+with a <code>Float</code>.</p>
+</section>
+<section id="op_minus" class="level3">
+<h3><code>#-</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> vector2 <span class="op">-</span> other</span></code></pre></div>
+<p>Calls <a href="#subtract"><code>#subtract</code></a> when called with
+an object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>.</p>
+<p>Calls <a href="#subtract_value"><code>#subtract_value</code></a> when
+called with a <code>Float</code>.</p>
+</section>
+<section id="op_slash" class="level3">
+<h3><code>#/</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> vector2 <span class="op">/</span> other</span></code></pre></div>
+<p>Calls <a href="#divide"><code>#divide</code></a> when called with an
+object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>.</p>
+<p>Calls <a href="#scale"><code>#scale</code></a> with the value
+<code>1.0 / other</code> when called with a <code>Float</code>.</p>
+</section>
+<section id="op_bracket" class="level3">
+<h3><code>#[]</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="kw">[</span>index<span class="kw">]</span></span></code></pre></div>
+<p>Get the <code>index</code> value in the vector (where 0 is
+<code>.x</code>, 1 is <code>.y</code>, <em>etc</em>).</p>
+</section>
+<section id="op_bracket_equals" class="level3">
+<h3><code>#[]=</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="kw">[</span>index<span class="kw">]</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set the <code>index</code> value in the vector (where 0 is
+<code>.x</code>, 1 is <code>.y</code>, <em>etc</em>) to
+<code>new_value</code>.</p>
+</section>
+<section id="acos" class="level3">
+<h3><code>#acos</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.acos</span></span></code></pre></div>
+<p>Returns the inverse cosine of each component.</p>
+</section>
+<section id="add" class="level3">
+<h3><code>#add</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.add</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2add"><code>Vector2Add(v1, v2)</code></a></p>
+<p>Add two vectors (v1 + v2)</p>
+</section>
+<section id="add_bang" class="level3">
+<h3><code>#add!</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.add!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2add"><code>Vector2Add(v1, v2)</code></a></p>
+<p>Add two vectors (v1 + v2)</p>
+</section>
+<section id="add_value" class="level3">
+<h3><code>#add_value</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.add_value</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2addvalue"><code>Vector2AddValue(v, add)</code></a></p>
+<p>Add vector and float value</p>
+</section>
+<section id="add_value_bang" class="level3">
+<h3><code>#add_value!</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.add_value!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2addvalue"><code>Vector2AddValue(v, add)</code></a></p>
+<p>Add vector and float value</p>
+</section>
+<section id="almost_equal_qmark" class="level3">
+<h3><code>#almost_equal?</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.almost_equal?</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2equals"><code>Vector2Equals(p, q)</code></a></p>
+<p>Check whether two given vectors are almost equal</p>
+</section>
+<section id="angle" class="level3">
+<h3><code>#angle</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.angle</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2angle"><code>Vector2Angle(v1, v2)</code></a></p>
+<p>Calculate the signed angle from v1 to v2, relative to the origin (0,
+0)<br>NOTE: Coordinate system convention: positive X right, positive Y
+downpositive angles appear clockwise, and negative angles appear
+counterclockwise</p>
+</section>
+<section id="asin" class="level3">
+<h3><code>#asin</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.asin</span></span></code></pre></div>
+<p>Returns the inverse sine of each component.</p>
+</section>
+<section id="atan" class="level3">
+<h3><code>#atan</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.atan</span></span></code></pre></div>
+<p>Returns the inverse tangent of each component.</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="clamp" class="level3">
+<h3><code>#clamp</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.clamp</span>(min, max)</span></code></pre></div>
+<p>If both <code>min</code> and <code>max</code> are <code>Float</code>,
+returns a copy of <code>self</code> with each component clamped between
+<code>min</code> and <code>max</code>.<br><br>Otherwise, expects both
+<code>min</code> and <code>max</code> to <code>respond_to?</code>
+<code>#x</code> and <code>#y</code>; then returns a copy of
+<code>self</code> with its magnitude clamped between the magnitude of
+<code>min</code> and <code>max</code>.</p>
+</section>
+<section id="clamp_bang" class="level3">
+<h3><code>#clamp!</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.clamp!</span>(min, max)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Same as <a href="#clamp"><code>clamp</code></a>. but modifies
+<code>self</code>.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.copy</span>( other_object_with_Vector2_getters )</span></code></pre></div>
+<p>Calls <code>#x</code>, <code>#y</code> on the given object and writes
+the returned values to the corresponding attribute on self.</p>
+</section>
+<section id="cos" class="level3">
+<h3><code>#cos</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.cos</span></span></code></pre></div>
+<p>Returns the cosine of each component.</p>
+</section>
+<section id="cross_product" class="level3">
+<h3><code>#cross_product</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.cross_product</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2crossproduct"><code>Vector2CrossProduct(v1, v2)</code></a></p>
+<p>Calculate two vectors cross product</p>
+</section>
+<section id="cross" class="level3">
+<h3><code>#cross</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.cross</span>(other)</span></code></pre></div>
+<p>Alias for <a href="#cross_product"><code>cross_product</code></a></p>
+</section>
+<section id="degrees" class="level3">
+<h3><code>#degrees</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.degrees</span></span></code></pre></div>
+<p>Returns each component converted from radians to degrees.</p>
+</section>
+<section id="distance" class="level3">
+<h3><code>#distance</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.distance</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2distance"><code>Vector2Distance(v1, v2)</code></a></p>
+<p>Calculate distance between two vectors</p>
+</section>
+<section id="distance_sqr" class="level3">
+<h3><code>#distance_sqr</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.distance_sqr</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2distancesqr"><code>Vector2DistanceSqr(v1, v2)</code></a></p>
+<p>Calculate square distance between two vectors</p>
+</section>
+<section id="divide" class="level3">
+<h3><code>#divide</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.divide</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2divide"><code>Vector2Divide(v1, v2)</code></a></p>
+<p>Divide vector by vector</p>
+</section>
+<section id="divide_bang" class="level3">
+<h3><code>#divide!</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.divide!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2divide"><code>Vector2Divide(v1, v2)</code></a></p>
+<p>Divide vector by vector</p>
+</section>
+<section id="dot_product" class="level3">
+<h3><code>#dot_product</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.dot_product</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2dotproduct"><code>Vector2DotProduct(v1, v2)</code></a></p>
+<p>Calculate two vectors dot product</p>
+</section>
+<section id="dot" class="level3">
+<h3><code>#dot</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.dot</span>(other)</span></code></pre></div>
+<p>Alias for <a href="#dot_product"><code>dot_product</code></a></p>
+</section>
+<section id="hypot" class="level3">
+<h3><code>#hypot</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.hypot</span></span></code></pre></div>
+<p>Returns <code>Math.sqrt(x * x, y * y)</code></p>
+</section>
+<section id="invert" class="level3">
+<h3><code>#invert</code></h3>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.invert</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2invert"><code>Vector2Invert(v)</code></a></p>
+<p>Invert the given vector</p>
+</section>
+<section id="invert_bang" class="level3">
+<h3><code>#invert!</code></h3>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.invert!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2invert"><code>Vector2Invert(v)</code></a></p>
+<p>Invert the given vector</p>
+</section>
+<section id="length" class="level3">
+<h3><code>#length</code></h3>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.length</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2length"><code>Vector2Length(v)</code></a></p>
+<p>Calculate vector length</p>
+</section>
+<section id="length_sqr" class="level3">
+<h3><code>#length_sqr</code></h3>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.length_sqr</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2lengthsqr"><code>Vector2LengthSqr(v)</code></a></p>
+<p>Calculate vector square length</p>
+</section>
+<section id="lerp" class="level3">
+<h3><code>#lerp</code></h3>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.lerp</span>(other, amount)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2lerp"><code>Vector2Lerp(v1, v2, amount)</code></a></p>
+<p>Calculate linear interpolation between two vectors</p>
+</section>
+<section id="lerp_bang" class="level3">
+<h3><code>#lerp!</code></h3>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.lerp!</span>(other, amount)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2lerp"><code>Vector2Lerp(v1, v2, amount)</code></a></p>
+<p>Calculate linear interpolation between two vectors</p>
+</section>
+<section id="line_angle" class="level3">
+<h3><code>#line_angle</code></h3>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.line_angle</span>(<span class="cf">end</span>)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2lineangle"><code>Vector2LineAngle(start, end)</code></a></p>
+<p>Calculate angle defined by a two vectors line<br>NOTE: Parameters
+need to be normalized\n\nCurrent implementation should be aligned with
+glm::angle</p>
+</section>
+<section id="max" class="level3">
+<h3><code>#max</code></h3>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.max</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2max"><code>Vector2Max(v1, v2)</code></a></p>
+<p>Get max value for each pair of components</p>
+</section>
+<section id="midpoint" class="level3">
+<h3><code>#midpoint</code></h3>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.midpoint</span>(other)</span></code></pre></div>
+<p>Returns the midpoint (average) between <code>vector2</code> and
+<code>other</code>.</p>
+</section>
+<section id="min" class="level3">
+<h3><code>#min</code></h3>
+<div class="sourceCode" id="cb44"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.min</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2min"><code>Vector2Min(v1, v2)</code></a></p>
+<p>Get min value for each pair of components</p>
+</section>
+<section id="move_towards" class="level3">
+<h3><code>#move_towards</code></h3>
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.move_towards</span>(target, maxDistance)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2movetowards"><code>Vector2MoveTowards(v, target, maxDistance)</code></a></p>
+<p>Move Vector towards target</p>
+</section>
+<section id="move_towards_bang" class="level3">
+<h3><code>#move_towards!</code></h3>
+<div class="sourceCode" id="cb46"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.move_towards!</span>(target, maxDistance)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2movetowards"><code>Vector2MoveTowards(v, target, maxDistance)</code></a></p>
+<p>Move Vector towards target</p>
+</section>
+<section id="multiply" class="level3">
+<h3><code>#multiply</code></h3>
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.multiply</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2multiply"><code>Vector2Multiply(v1, v2)</code></a></p>
+<p>Multiply vector by vector</p>
+</section>
+<section id="multiply_bang" class="level3">
+<h3><code>#multiply!</code></h3>
+<div class="sourceCode" id="cb48"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.multiply!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2multiply"><code>Vector2Multiply(v1, v2)</code></a></p>
+<p>Multiply vector by vector</p>
+</section>
+<section id="negate" class="level3">
+<h3><code>#negate</code></h3>
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.negate</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2negate"><code>Vector2Negate(v)</code></a></p>
+<p>Negate vector</p>
+</section>
+<section id="-" class="level3">
+<h3><code>#-@</code></h3>
+<div class="sourceCode" id="cb50"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="op">-</span>vector2</span></code></pre></div>
+<p>Alias for <a href="#negate"><code>negate</code></a></p>
+</section>
+<section id="negate_bang" class="level3">
+<h3><code>#negate!</code></h3>
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.negate!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2negate"><code>Vector2Negate(v)</code></a></p>
+<p>Negate vector</p>
+</section>
+<section id="normalize" class="level3">
+<h3><code>#normalize</code></h3>
+<div class="sourceCode" id="cb52"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.normalize</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2normalize"><code>Vector2Normalize(v)</code></a></p>
+<p>Normalize provided vector</p>
+</section>
+<section id="normalize_bang" class="level3">
+<h3><code>#normalize!</code></h3>
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.normalize!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2normalize"><code>Vector2Normalize(v)</code></a></p>
+<p>Normalize provided vector</p>
+</section>
+<section id="project" class="level3">
+<h3><code>#project</code></h3>
+<div class="sourceCode" id="cb54"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.project</span>(vproj)</span></code></pre></div>
+<p>Returns the projection of <code>self</code> on to
+<code>vproj</code>.</p>
+</section>
+<section id="project_bang" class="level3">
+<h3><code>#project!</code></h3>
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.project!</span>(vproj)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Projects <code>self</code> onto vector <code>vproj</code>.</p>
+</section>
+<section id="radians" class="level3">
+<h3><code>#radians</code></h3>
+<div class="sourceCode" id="cb56"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.radians</span></span></code></pre></div>
+<p>Returns each component converted from degrees to radians.</p>
+</section>
+<section id="reflect" class="level3">
+<h3><code>#reflect</code></h3>
+<div class="sourceCode" id="cb57"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.reflect</span>(normal)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2reflect"><code>Vector2Reflect(v, normal)</code></a></p>
+<p>Calculate reflected vector to normal</p>
+</section>
+<section id="reflect_bang" class="level3">
+<h3><code>#reflect!</code></h3>
+<div class="sourceCode" id="cb58"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.reflect!</span>(normal)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2reflect"><code>Vector2Reflect(v, normal)</code></a></p>
+<p>Calculate reflected vector to normal</p>
+</section>
+<section id="refract" class="level3">
+<h3><code>#refract</code></h3>
+<div class="sourceCode" id="cb59"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.refract</span>(n, r)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2refract"><code>Vector2Refract(v, n, r)</code></a></p>
+<p>Compute the direction of a refracted ray<br>v: normalized direction
+of the incoming ray<br>n: normalized normal vector of the interface of
+two optical media<br>r: ratio of the refractive index of the medium from
+where the ray comes to the refractive index of the medium on the other
+side of the surface</p>
+</section>
+<section id="refract_bang" class="level3">
+<h3><code>#refract!</code></h3>
+<div class="sourceCode" id="cb60"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.refract!</span>(n, r)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2refract"><code>Vector2Refract(v, n, r)</code></a></p>
+<p>Compute the direction of a refracted ray<br>v: normalized direction
+of the incoming ray<br>n: normalized normal vector of the interface of
+two optical media<br>r: ratio of the refractive index of the medium from
+where the ray comes to the refractive index of the medium on the other
+side of the surface</p>
+</section>
+<section id="rotate" class="level3">
+<h3><code>#rotate</code></h3>
+<div class="sourceCode" id="cb61"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotate</span>(angle)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2rotate"><code>Vector2Rotate(v, angle)</code></a></p>
+<p>Rotate vector by angle</p>
+</section>
+<section id="rotate_bang" class="level3">
+<h3><code>#rotate!</code></h3>
+<div class="sourceCode" id="cb62"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotate!</span>(angle)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2rotate"><code>Vector2Rotate(v, angle)</code></a></p>
+<p>Rotate vector by angle</p>
+</section>
+<section id="rotateccw90" class="level3">
+<h3><code>#rotateCCW90</code></h3>
+<div class="sourceCode" id="cb63"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotateCCW90</span></span></code></pre></div>
+<p>Returns a <code>Vector2</code> that is <code>self</code> rotated 90
+degrees <em>counter</em> clockwise.<br><br>Simply returns
+<code>[-y, x]</code>, which is much faster than <a
+href="#rotate"><code>rotate</code></a>.</p>
+</section>
+<section id="rotateccw90_bang" class="level3">
+<h3><code>#rotateCCW90!</code></h3>
+<div class="sourceCode" id="cb64"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotateCCW90!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Rotates <code>self</code> 90 degrees <em>counter</em>
+clockwise.<br><br>Simply swaps <code>[x, y]</code> for
+<code>[-y, x]</code>, which is much faster than <a
+href="#rotate_bang"><code>rotate!</code></a>.</p>
+</section>
+<section id="rotatecw90" class="level3">
+<h3><code>#rotateCW90</code></h3>
+<div class="sourceCode" id="cb65"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotateCW90</span></span></code></pre></div>
+<p>Returns a <code>Vector2</code> that is <code>self</code> rotated 90
+degrees clockwise.<br><br>Simply returns <code>[y, -x]</code>, which is
+much faster than <a href="#rotate"><code>rotate</code></a>.</p>
+</section>
+<section id="rotatecw90_bang" class="level3">
+<h3><code>#rotateCW90!</code></h3>
+<div class="sourceCode" id="cb66"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotateCW90!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Rotates <code>self</code> 90 degrees clockwise.<br><br>Simply swaps
+<code>[x, y]</code> for <code>[y, -x]</code>, which is much faster than
+<a href="#rotate_bang"><code>rotate!!</code></a>.</p>
+</section>
+<section id="rotate_around" class="level3">
+<h3><code>#rotate_around</code></h3>
+<div class="sourceCode" id="cb67"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotate_around</span>(angle, center)</span></code></pre></div>
+<p>Returns a <code>Vector2</code> that is <code>self</code> rotated
+around <code>center</code> by <code>angle</code> radians.</p>
+</section>
+<section id="rotate_around_bang" class="level3">
+<h3><code>#rotate_around!</code></h3>
+<div class="sourceCode" id="cb68"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.rotate_around!</span>(angle, center)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Rotates <code>self</code> around <code>center</code> by
+<code>angle</code> radians.</p>
+</section>
+<section id="scale" class="level3">
+<h3><code>#scale</code></h3>
+<div class="sourceCode" id="cb69"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.scale</span>(scale)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2scale"><code>Vector2Scale(v, scale)</code></a></p>
+<p>Scale vector (multiply by value)</p>
+</section>
+<section id="scale_bang" class="level3">
+<h3><code>#scale!</code></h3>
+<div class="sourceCode" id="cb70"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.scale!</span>(scale)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2scale"><code>Vector2Scale(v, scale)</code></a></p>
+<p>Scale vector (multiply by value)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb71"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="sin" class="level3">
+<h3><code>#sin</code></h3>
+<div class="sourceCode" id="cb72"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.sin</span></span></code></pre></div>
+<p>Returns the sine of each component.</p>
+</section>
+<section id="subtract" class="level3">
+<h3><code>#subtract</code></h3>
+<div class="sourceCode" id="cb73"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.subtract</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2subtract"><code>Vector2Subtract(v1, v2)</code></a></p>
+<p>Subtract two vectors (v1 - v2)</p>
+</section>
+<section id="subtract_bang" class="level3">
+<h3><code>#subtract!</code></h3>
+<div class="sourceCode" id="cb74"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.subtract!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2subtract"><code>Vector2Subtract(v1, v2)</code></a></p>
+<p>Subtract two vectors (v1 - v2)</p>
+</section>
+<section id="subtract_value" class="level3">
+<h3><code>#subtract_value</code></h3>
+<div class="sourceCode" id="cb75"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.subtract_value</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2subtractvalue"><code>Vector2SubtractValue(v, sub)</code></a></p>
+<p>Subtract vector by float value</p>
+</section>
+<section id="subtract_value_bang" class="level3">
+<h3><code>#subtract_value!</code></h3>
+<div class="sourceCode" id="cb76"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.subtract_value!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2subtractvalue"><code>Vector2SubtractValue(v, sub)</code></a></p>
+<p>Subtract vector by float value</p>
+</section>
+<section id="tan" class="level3">
+<h3><code>#tan</code></h3>
+<div class="sourceCode" id="cb77"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.tan</span></span></code></pre></div>
+<p>Returns the tangent of each component.</p>
+</section>
+<section id="to_a" class="level3">
+<h3><code>#to_a</code></h3>
+<div class="sourceCode" id="cb78"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.to_a</span></span></code></pre></div>
+<p>Returns <code>[x, y]</code></p>
+</section>
+<section id="to_ary" class="level3">
+<h3><code>#to_ary</code></h3>
+<div class="sourceCode" id="cb79"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.to_ary</span></span></code></pre></div>
+<p>Alias for <a href="#to_a"><code>to_a</code></a></p>
+</section>
+<section id="transform" class="level3">
+<h3><code>#transform</code></h3>
+<div class="sourceCode" id="cb80"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.transform</span>(mat)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2transform"><code>Vector2Transform(v, mat)</code></a></p>
+<p>Transforms a Vector2 by a given Matrix</p>
+</section>
+<section id="transform_bang" class="level3">
+<h3><code>#transform!</code></h3>
+<div class="sourceCode" id="cb81"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.transform!</span>(mat)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Vector2.html#vector2transform"><code>Vector2Transform(v, mat)</code></a></p>
+<p>Transforms a Vector2 by a given Matrix</p>
+</section>
+<section id="x" class="level3">
+<h3><code>#x</code></h3>
+<div class="sourceCode" id="cb82"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.x</span></span></code></pre></div>
+<p>Get field <code>x</code> of <code>struct Vector2</code></p>
+</section>
+<section id="x_equals" class="level3">
+<h3><code>#x=</code></h3>
+<div class="sourceCode" id="cb83"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.x</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>x</code> of <code>struct Vector2</code> to
+<code>new_value</code></p>
+</section>
+<section id="y" class="level3">
+<h3><code>#y</code></h3>
+<div class="sourceCode" id="cb84"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.y</span></span></code></pre></div>
+<p>Get field <code>y</code> of <code>struct Vector2</code></p>
+</section>
+<section id="y_equals" class="level3">
+<h3><code>#y=</code></h3>
+<div class="sourceCode" id="cb85"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb85-1"><a href="#cb85-1" aria-hidden="true" tabindex="-1"></a>vector2<span class="at">.y</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>y</code> of <code>struct Vector2</code> to
+<code>new_value</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

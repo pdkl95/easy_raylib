@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RLDrawCall (rlgl)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="rldrawcall-rlgl" class="level1">
+<h1>RLDrawCall (rlgl)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#rldrawcallnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#mode"><code>mode</code></a>, <a
+href="#mode_equals"><code>mode=</code></a>, <a
+href="#textureid"><code>textureId</code></a>, <a
+href="#textureid_equals"><code>textureId=</code></a>, <a
+href="#vertexalignment"><code>vertexAlignment</code></a>, <a
+href="#vertexalignment_equals"><code>vertexAlignment=</code></a>, <a
+href="#vertexcount"><code>vertexCount</code></a>, <a
+href="#vertexcount_equals"><code>vertexCount=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rldrawcallnew" class="level3">
+<h3><code>RLDrawCall.new</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RLDrawCall</span><span class="at">.new</span>()</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">RLDrawCall</span><span class="at">.new</span>(mode, vertexCount, vertexAlignment, textureId)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">RLDrawCall</span><span class="at">.new</span>(<span class="kw">[</span>mode, vertexCount, vertexAlignment, textureId<span class="kw">]</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="dt">RLDrawCall</span><span class="at">.new</span>(<span class="wa">mode:</span> <span class="dt">Integer</span>, <span class="wa">vertexCount:</span> <span class="dt">Integer</span>, <span class="wa">vertexAlignment:</span> <span class="dt">Integer</span>, <span class="wa">textureId:</span> <span class="dt">UnsignedInteger</span>)</span></code></pre></div>
+<p>Create a new <code>RLDrawCall</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="mode" class="level3">
+<h3><code>#mode</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.mode</span></span></code></pre></div>
+<p>Get field <code>mode</code> of <code>struct RLDrawCall</code></p>
+<p>Drawing mode: LINES, TRIANGLES, QUADS</p>
+</section>
+<section id="mode_equals" class="level3">
+<h3><code>#mode=</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.mode</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>mode</code> of <code>struct RLDrawCall</code> to
+<code>new_value</code></p>
+<p>Drawing mode: LINES, TRIANGLES, QUADS</p>
+</section>
+<section id="textureid" class="level3">
+<h3><code>#textureId</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.textureId</span></span></code></pre></div>
+<p>Get field <code>textureId</code> of
+<code>struct RLDrawCall</code></p>
+<p>Texture id to be used on the draw -&gt; Use to create new draw call
+if changes</p>
+</section>
+<section id="textureid_equals" class="level3">
+<h3><code>#textureId=</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.textureId</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>textureId</code> of <code>struct RLDrawCall</code> to
+<code>new_value</code></p>
+<p>Texture id to be used on the draw -&gt; Use to create new draw call
+if changes</p>
+</section>
+<section id="vertexalignment" class="level3">
+<h3><code>#vertexAlignment</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.vertexAlignment</span></span></code></pre></div>
+<p>Get field <code>vertexAlignment</code> of
+<code>struct RLDrawCall</code></p>
+<p>Number of vertex required for index alignment (LINES, TRIANGLES)</p>
+</section>
+<section id="vertexalignment_equals" class="level3">
+<h3><code>#vertexAlignment=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.vertexAlignment</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexAlignment</code> of
+<code>struct RLDrawCall</code> to <code>new_value</code></p>
+<p>Number of vertex required for index alignment (LINES, TRIANGLES)</p>
+</section>
+<section id="vertexcount" class="level3">
+<h3><code>#vertexCount</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.vertexCount</span></span></code></pre></div>
+<p>Get field <code>vertexCount</code> of
+<code>struct RLDrawCall</code></p>
+<p>Number of vertex of the draw</p>
+</section>
+<section id="vertexcount_equals" class="level3">
+<h3><code>#vertexCount=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>rldrawcall<span class="at">.vertexCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexCount</code> of <code>struct RLDrawCall</code>
+to <code>new_value</code></p>
+<p>Number of vertex of the draw</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

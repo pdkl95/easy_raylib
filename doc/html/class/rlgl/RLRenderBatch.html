@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RLRenderBatch (rlgl)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="rlrenderbatch-rlgl" class="level1">
+<h1>RLRenderBatch (rlgl)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#rlrenderbatchnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#buffercount"><code>bufferCount</code></a>, <a
+href="#buffercount_equals"><code>bufferCount=</code></a>, <a
+href="#currentbuffer"><code>currentBuffer</code></a>, <a
+href="#currentbuffer_equals"><code>currentBuffer=</code></a>, <a
+href="#currentdepth"><code>currentDepth</code></a>, <a
+href="#currentdepth_equals"><code>currentDepth=</code></a>, <a
+href="#drawcounter"><code>drawCounter</code></a>, <a
+href="#drawcounter_equals"><code>drawCounter=</code></a>, <a
+href="#draws"><code>draws</code></a>, <a
+href="#draws_equals"><code>draws=</code></a>, <a
+href="#vertexbuffer"><code>vertexBuffer</code></a>, <a
+href="#vertexbuffer_equals"><code>vertexBuffer=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rlrenderbatchnew" class="level3">
+<h3><code>RLRenderBatch.new</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RLRenderBatch</span><span class="at">.new</span>()</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">RLRenderBatch</span><span class="at">.new</span>(bufferCount, currentBuffer, vertexBuffer, draws, drawCounter, currentDepth)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">RLRenderBatch</span><span class="at">.new</span>(<span class="kw">[</span>bufferCount, currentBuffer, vertexBuffer, draws, drawCounter, currentDepth<span class="kw">]</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="dt">RLRenderBatch</span><span class="at">.new</span>(<span class="wa">bufferCount:</span> <span class="dt">Integer</span>, <span class="wa">currentBuffer:</span> <span class="dt">Integer</span>, <span class="wa">vertexBuffer:</span> rlVertexBuffer<span class="kw">[]</span>, <span class="wa">draws:</span> rlDrawCall<span class="kw">[]</span>, <span class="wa">drawCounter:</span> <span class="dt">Integer</span>, <span class="wa">currentDepth:</span> <span class="dt">Float</span>)</span></code></pre></div>
+<p>Create a new <code>RLRenderBatch</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="buffercount" class="level3">
+<h3><code>#bufferCount</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.bufferCount</span></span></code></pre></div>
+<p>Get field <code>bufferCount</code> of
+<code>struct RLRenderBatch</code></p>
+<p>Number of vertex buffers (multi-buffering support)</p>
+</section>
+<section id="buffercount_equals" class="level3">
+<h3><code>#bufferCount=</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.bufferCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>bufferCount</code> of
+<code>struct RLRenderBatch</code> to <code>new_value</code></p>
+<p>Number of vertex buffers (multi-buffering support)</p>
+</section>
+<section id="currentbuffer" class="level3">
+<h3><code>#currentBuffer</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.currentBuffer</span></span></code></pre></div>
+<p>Get field <code>currentBuffer</code> of
+<code>struct RLRenderBatch</code></p>
+<p>Current buffer tracking in case of multi-buffering</p>
+</section>
+<section id="currentbuffer_equals" class="level3">
+<h3><code>#currentBuffer=</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.currentBuffer</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>currentBuffer</code> of
+<code>struct RLRenderBatch</code> to <code>new_value</code></p>
+<p>Current buffer tracking in case of multi-buffering</p>
+</section>
+<section id="currentdepth" class="level3">
+<h3><code>#currentDepth</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.currentDepth</span></span></code></pre></div>
+<p>Get field <code>currentDepth</code> of
+<code>struct RLRenderBatch</code></p>
+<p>Current depth value for next draw</p>
+</section>
+<section id="currentdepth_equals" class="level3">
+<h3><code>#currentDepth=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.currentDepth</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>currentDepth</code> of
+<code>struct RLRenderBatch</code> to <code>new_value</code></p>
+<p>Current depth value for next draw</p>
+</section>
+<section id="drawcounter" class="level3">
+<h3><code>#drawCounter</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.drawCounter</span></span></code></pre></div>
+<p>Get field <code>drawCounter</code> of
+<code>struct RLRenderBatch</code></p>
+<p>Draw calls counter</p>
+</section>
+<section id="drawcounter_equals" class="level3">
+<h3><code>#drawCounter=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.drawCounter</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>drawCounter</code> of
+<code>struct RLRenderBatch</code> to <code>new_value</code></p>
+<p>Draw calls counter</p>
+</section>
+<section id="draws" class="level3">
+<h3><code>#draws</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.draws</span></span></code></pre></div>
+<p>Get field <code>draws</code> of <code>struct RLRenderBatch</code></p>
+<p>Draw calls array, depends on textureId</p>
+</section>
+<section id="draws_equals" class="level3">
+<h3><code>#draws=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.draws</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>draws</code> of <code>struct RLRenderBatch</code> to
+<code>new_value</code></p>
+<p>Draw calls array, depends on textureId</p>
+</section>
+<section id="vertexbuffer" class="level3">
+<h3><code>#vertexBuffer</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.vertexBuffer</span></span></code></pre></div>
+<p>Get field <code>vertexBuffer</code> of
+<code>struct RLRenderBatch</code></p>
+<p>Dynamic buffer(s) for vertex data</p>
+</section>
+<section id="vertexbuffer_equals" class="level3">
+<h3><code>#vertexBuffer=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>rlrenderbatch<span class="at">.vertexBuffer</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexBuffer</code> of
+<code>struct RLRenderBatch</code> to <code>new_value</code></p>
+<p>Dynamic buffer(s) for vertex data</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

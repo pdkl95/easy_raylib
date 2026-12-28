@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Camera3D (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="camera3d-raylib" class="level1">
+<h1>Camera3D (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#camera3dinitialize_params"><code>initialize_params</code></a>, <a
+href="#camera3dnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#fovy"><code>fovy</code></a>, <a
+href="#fovy_equals"><code>fovy=</code></a>, <a
+href="#get_matrix"><code>get_matrix</code></a>, <a
+href="#position"><code>position</code></a>, <a
+href="#position_equals"><code>position=</code></a>, <a
+href="#projection"><code>projection</code></a>, <a
+href="#projection_equals"><code>projection=</code></a>, <a
+href="#projection_name"><code>projection_name</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#target"><code>target</code></a>, <a
+href="#target_equals"><code>target=</code></a>, <a
+href="#up"><code>up</code></a>, <a
+href="#up_equals"><code>up=</code></a>, <a
+href="#update"><code>update</code></a>, <a
+href="#update_pro"><code>update_pro</code></a>, <a
+href="#world_to_screen"><code>world_to_screen</code></a>, <a
+href="#world_to_screen_ex"><code>world_to_screen_ex</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="camera3dinitialize_params" class="level3">
+<h3><code>Camera3D.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Camera3D</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:position, :target, :up, :fovy, :projection]</code></p>
+</section>
+<section id="camera3dnew" class="level3">
+<h3><code>Camera3D.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Camera3D</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Camera3D</span><span class="at">.new</span>(position, target, up, fovy, projection)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Camera3D</span><span class="at">.new</span>(<span class="kw">[</span>position, target, up, fovy, projection<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Camera3D</span><span class="at">.new</span>(<span class="wa">position:</span> <span class="dt">Vector3</span>, <span class="wa">target:</span> <span class="dt">Vector3</span>, <span class="wa">up:</span> <span class="dt">Vector3</span>, <span class="wa">fovy:</span> <span class="dt">Float</span>, <span class="wa">projection:</span> <span class="dt">Integer</span>)</span></code></pre></div>
+<p>Create a new <code>Camera3D</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.copy</span>( other_object_with_Camera3D_getters )</span></code></pre></div>
+<p>Calls <code>#position</code>, <code>#target</code>, <code>#up</code>,
+<code>#fovy</code>, <code>#projection</code> on the given object and
+writes the returned values to the corresponding attribute on self.</p>
+</section>
+<section id="fovy" class="level3">
+<h3><code>#fovy</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.fovy</span></span></code></pre></div>
+<p>Get field <code>fovy</code> of <code>struct Camera3D</code></p>
+<p>Camera field-of-view aperture in Y (degrees) in perspective, used as
+near plane height in world units in orthographic</p>
+</section>
+<section id="fovy_equals" class="level3">
+<h3><code>#fovy=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.fovy</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>fovy</code> of <code>struct Camera3D</code> to
+<code>new_value</code></p>
+<p>Camera field-of-view aperture in Y (degrees) in perspective, used as
+near plane height in world units in orthographic</p>
+</section>
+<section id="get_matrix" class="level3">
+<h3><code>#get_matrix</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.get_matrix</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rcore.html#getcameramatrix"><code>GetCameraMatrix(camera)</code></a></p>
+<p>Get camera transform matrix (view matrix)</p>
+</section>
+<section id="position" class="level3">
+<h3><code>#position</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.position</span></span></code></pre></div>
+<p>Get field <code>position</code> of <code>struct Camera3D</code></p>
+<p>Camera position</p>
+</section>
+<section id="position_equals" class="level3">
+<h3><code>#position=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.position</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>position</code> of <code>struct Camera3D</code> to
+<code>new_value</code></p>
+<p>Camera position</p>
+</section>
+<section id="projection" class="level3">
+<h3><code>#projection</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.projection</span></span></code></pre></div>
+<p>Get field <code>projection</code> of <code>struct Camera3D</code></p>
+<p>Camera projection: CAMERA_PERSPECTIVE or CAMERA_ORTHOGRAPHIC</p>
+</section>
+<section id="projection_equals" class="level3">
+<h3><code>#projection=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.projection</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>projection</code> of <code>struct Camera3D</code> to
+<code>new_value</code></p>
+<p>Camera projection: CAMERA_PERSPECTIVE or CAMERA_ORTHOGRAPHIC</p>
+</section>
+<section id="projection_name" class="level3">
+<h3><code>#projection_name</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.projection_name</span></span></code></pre></div>
+<p>Returns the <code>String</code> name of the <a
+href="#projection"><code>#projection</code></a>.</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="target" class="level3">
+<h3><code>#target</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.target</span></span></code></pre></div>
+<p>Get field <code>target</code> of <code>struct Camera3D</code></p>
+<p>Camera target it looks-at</p>
+</section>
+<section id="target_equals" class="level3">
+<h3><code>#target=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.target</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>target</code> of <code>struct Camera3D</code> to
+<code>new_value</code></p>
+<p>Camera target it looks-at</p>
+</section>
+<section id="up" class="level3">
+<h3><code>#up</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.up</span></span></code></pre></div>
+<p>Get field <code>up</code> of <code>struct Camera3D</code></p>
+<p>Camera up vector (rotation over its axis)</p>
+</section>
+<section id="up_equals" class="level3">
+<h3><code>#up=</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.up</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>up</code> of <code>struct Camera3D</code> to
+<code>new_value</code></p>
+<p>Camera up vector (rotation over its axis)</p>
+</section>
+<section id="update" class="level3">
+<h3><code>#update</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.update</span>(mode)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rcore.html#updatecamera"><code>UpdateCamera(camera, mode)</code></a></p>
+<p>Update camera position for selected mode</p>
+</section>
+<section id="update_pro" class="level3">
+<h3><code>#update_pro</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.update_pro</span>(movement, rotation, zoom)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rcore.html#updatecamerapro"><code>UpdateCameraPro(camera, movement, rotation, zoom)</code></a></p>
+<p>Update camera movement/rotation</p>
+</section>
+<section id="world_to_screen" class="level3">
+<h3><code>#world_to_screen</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.world_to_screen</span>(position)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rcore.html#getworldtoscreen"><code>GetWorldToScreen(position, camera)</code></a></p>
+<p>Get screen space position for a 3d world space position</p>
+</section>
+<section id="world_to_screen_ex" class="level3">
+<h3><code>#world_to_screen_ex</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>camera3d<span class="at">.world_to_screen_ex</span>(position, width, height)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rcore.html#getworldtoscreenex"><code>GetWorldToScreenEx(position, camera, width, height)</code></a></p>
+<p>Get sized screen space position for a 3d world space position</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

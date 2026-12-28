@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AudioStream (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="audiostream-raylib" class="level1">
+<h1>AudioStream (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#audiostreaminitialize_params"><code>initialize_params</code></a>,
+<a href="#audiostreamload"><code>load</code></a>, <a
+href="#audiostreamset_buffer_size_default"><code>set_buffer_size_default</code></a>,
+<a href="#audiostreamnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#channels"><code>channels</code></a>, <a
+href="#channels_equals"><code>channels=</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#pause"><code>pause</code></a>, <a
+href="#play"><code>play</code></a>, <a
+href="#playing_qmark"><code>playing?</code></a>, <a
+href="#processed_qmark"><code>processed?</code></a>, <a
+href="#resume"><code>resume</code></a>, <a
+href="#samplerate"><code>sampleRate</code></a>, <a
+href="#samplerate_equals"><code>sampleRate=</code></a>, <a
+href="#samplesize"><code>sampleSize</code></a>, <a
+href="#samplesize_equals"><code>sampleSize=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#set_pan"><code>set_pan</code></a>, <a
+href="#set_pitch"><code>set_pitch</code></a>, <a
+href="#set_volume"><code>set_volume</code></a>, <a
+href="#stop"><code>stop</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="audiostreaminitialize_params" class="level3">
+<h3><code>AudioStream.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:sampleRate, :sampleSize, :channels]</code></p>
+</section>
+<section id="audiostreamload" class="level3">
+<h3><code>AudioStream.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.load</span>(sampleRate, sampleSize, channels)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#loadaudiostream"><code>LoadAudioStream(sampleRate, sampleSize, channels)</code></a></p>
+<p>Load audio stream (to stream raw audio pcm data)</p>
+</section>
+<section id="audiostreamset_buffer_size_default" class="level3">
+<h3><code>AudioStream.set_buffer_size_default</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.set_buffer_size_default</span>(size)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setaudiostreambuffersizedefault"><code>SetAudioStreamBufferSizeDefault(size)</code></a></p>
+<p>Default size for new audio streams</p>
+</section>
+<section id="audiostreamnew" class="level3">
+<h3><code>AudioStream.new</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.new</span>()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.new</span>(sampleRate, sampleSize, channels)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.new</span>(<span class="kw">[</span>sampleRate, sampleSize, channels<span class="kw">]</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="dt">AudioStream</span><span class="at">.new</span>(<span class="wa">sampleRate:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">sampleSize:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">channels:</span> <span class="dt">UnsignedInteger</span>)</span></code></pre></div>
+<p>Create a new <code>AudioStream</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="channels" class="level3">
+<h3><code>#channels</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.channels</span></span></code></pre></div>
+<p>Get field <code>channels</code> of
+<code>struct AudioStream</code></p>
+<p>Number of channels (1-mono, 2-stereo, ...)</p>
+</section>
+<section id="channels_equals" class="level3">
+<h3><code>#channels=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.channels</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>channels</code> of <code>struct AudioStream</code> to
+<code>new_value</code></p>
+<p>Number of channels (1-mono, 2-stereo, ...)</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.copy</span>( other_object_with_AudioStream_getters )</span></code></pre></div>
+<p>Calls <code>#sampleRate</code>, <code>#sampleSize</code>,
+<code>#channels</code> on the given object and writes the returned
+values to the corresponding attribute on self.</p>
+</section>
+<section id="pause" class="level3">
+<h3><code>#pause</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.pause</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#pauseaudiostream"><code>PauseAudioStream(stream)</code></a></p>
+<p>Pause audio stream</p>
+</section>
+<section id="play" class="level3">
+<h3><code>#play</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.play</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#playaudiostream"><code>PlayAudioStream(stream)</code></a></p>
+<p>Play audio stream</p>
+</section>
+<section id="playing_qmark" class="level3">
+<h3><code>#playing?</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.playing?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#isaudiostreamplaying"><code>IsAudioStreamPlaying(stream)</code></a></p>
+<p>Check if audio stream is playing</p>
+</section>
+<section id="processed_qmark" class="level3">
+<h3><code>#processed?</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.processed?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#isaudiostreamprocessed"><code>IsAudioStreamProcessed(stream)</code></a></p>
+<p>Check if any audio stream buffers requires refill</p>
+</section>
+<section id="resume" class="level3">
+<h3><code>#resume</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.resume</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#resumeaudiostream"><code>ResumeAudioStream(stream)</code></a></p>
+<p>Resume audio stream</p>
+</section>
+<section id="samplerate" class="level3">
+<h3><code>#sampleRate</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.sampleRate</span></span></code></pre></div>
+<p>Get field <code>sampleRate</code> of
+<code>struct AudioStream</code></p>
+<p>Frequency (samples per second)</p>
+</section>
+<section id="samplerate_equals" class="level3">
+<h3><code>#sampleRate=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.sampleRate</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>sampleRate</code> of <code>struct AudioStream</code>
+to <code>new_value</code></p>
+<p>Frequency (samples per second)</p>
+</section>
+<section id="samplesize" class="level3">
+<h3><code>#sampleSize</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.sampleSize</span></span></code></pre></div>
+<p>Get field <code>sampleSize</code> of
+<code>struct AudioStream</code></p>
+<p>Bit depth (bits per sample): 8, 16, 32 (24 not supported)</p>
+</section>
+<section id="samplesize_equals" class="level3">
+<h3><code>#sampleSize=</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.sampleSize</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>sampleSize</code> of <code>struct AudioStream</code>
+to <code>new_value</code></p>
+<p>Bit depth (bits per sample): 8, 16, 32 (24 not supported)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="set_pan" class="level3">
+<h3><code>#set_pan</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.set_pan</span>(pan)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setaudiostreampan"><code>SetAudioStreamPan(stream, pan)</code></a></p>
+<p>Set pan for audio stream (-1.0 left, 0.0 center, 1.0 right)</p>
+</section>
+<section id="set_pitch" class="level3">
+<h3><code>#set_pitch</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.set_pitch</span>(pitch)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setaudiostreampitch"><code>SetAudioStreamPitch(stream, pitch)</code></a></p>
+<p>Set pitch for audio stream (1.0 is base level)</p>
+</section>
+<section id="set_volume" class="level3">
+<h3><code>#set_volume</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.set_volume</span>(volume)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setaudiostreamvolume"><code>SetAudioStreamVolume(stream, volume)</code></a></p>
+<p>Set volume for audio stream (1.0 is max level)</p>
+</section>
+<section id="stop" class="level3">
+<h3><code>#stop</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.stop</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#stopaudiostream"><code>StopAudioStream(stream)</code></a></p>
+<p>Stop audio stream</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#unloadaudiostream"><code>UnloadAudioStream(stream)</code></a></p>
+<p>Unload audio stream and free memory</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>audiostream<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#isaudiostreamvalid"><code>IsAudioStreamValid(stream)</code></a></p>
+<p>Check if an audio stream is valid (buffers initialized)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Incomplete Structs</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="incomplete-structs" class="level1">
+<h1>Incomplete Structs</h1>
+<section id="raylib" class="level2">
+<h2>raylib</h2>
+<section id="filepathlist" class="level3">
+<h3>FilePathList</h3>
+<p>Cannot be created with <code>.new</code>.</p>
+<p>Unimplemented methods:</p>
+<ul>
+<li><code>#count=</code></li>
+<li><code>#paths=</code></li>
+</ul>
+</section>
+<section id="modelanimation" class="level3">
+<h3>ModelAnimation</h3>
+<p>Cannot be created with <code>.new</code>.</p>
+<p>Unimplemented methods:</p>
+<ul>
+<li><code>#boneCount=</code></li>
+<li><code>#keyframeCount=</code></li>
+<li><code>#keyframePoses=</code></li>
+</ul>
+</section>
+<section id="modelskeleton" class="level3">
+<h3>ModelSkeleton</h3>
+<p>Cannot be created with <code>.new</code>.</p>
+<p>Unimplemented methods:</p>
+<ul>
+<li><code>#boneCount=</code></li>
+<li><code>#bones=</code></li>
+<li><code>#bindPose=</code></li>
+</ul>
+</section>
+<section id="modelanimpose--modelanimposeptr" class="level3">
+<h3>ModelAnimPose &amp; ModelAnimPosePtr</h3>
+<p>Cannot be created with <code>.new</code>.</p>
+<p>ModelAnimPose &amp; ModelAnimPosePtr only exist to make the "array of
+arrays of Transform" possible:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>model_anim<span class="at">.keyframePoses</span><span class="kw">[</span>keyframe<span class="kw">][</span>pose<span class="kw">]</span></span></code></pre></div>
+<p>For now, they are read only (you can index into the data returned
+from <code>LoadModelAnimations</code>).</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

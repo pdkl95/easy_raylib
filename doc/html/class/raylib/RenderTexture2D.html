@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RenderTexture2D (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="rendertexture2d-raylib" class="level1">
+<h1>RenderTexture2D (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#rendertexture2dinitialize_params"><code>initialize_params</code></a>,
+<a href="#rendertexture2dload"><code>load</code></a>, <a
+href="#rendertexture2dnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#depth"><code>depth</code></a>, <a
+href="#depth_equals"><code>depth=</code></a>, <a
+href="#id"><code>id</code></a>, <a
+href="#id_equals"><code>id=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#texture"><code>texture</code></a>, <a
+href="#texture_equals"><code>texture=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rendertexture2dinitialize_params" class="level3">
+<h3><code>RenderTexture2D.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:id, :texture, :depth]</code></p>
+</section>
+<section id="rendertexture2dload" class="level3">
+<h3><code>RenderTexture2D.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.load</span>(width, height)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#loadrendertexture"><code>LoadRenderTexture(width, height)</code></a></p>
+<p>Load texture for rendering (framebuffer)</p>
+</section>
+<section id="rendertexture2dnew" class="level3">
+<h3><code>RenderTexture2D.new</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.new</span>()</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.new</span>(id, texture, depth)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.new</span>(<span class="kw">[</span>id, texture, depth<span class="kw">]</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">RenderTexture2D</span><span class="at">.new</span>(<span class="wa">id:</span> <span class="op">...</span>, <span class="wa">texture:</span> <span class="op">...</span>, <span class="wa">depth:</span> <span class="op">...</span>)</span></code></pre></div>
+<p>Create a new <code>RenderTexture2D</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.copy</span>( other_object_with_RenderTexture2D_getters )</span></code></pre></div>
+<p>Calls <code>#id</code>, <code>#texture</code>, <code>#depth</code> on
+the given object and writes the returned values to the corresponding
+attribute on self.</p>
+</section>
+<section id="depth" class="level3">
+<h3><code>#depth</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.depth</span></span></code></pre></div>
+<p>Get field <code>depth</code> of
+<code>struct RenderTexture2D</code></p>
+<p>Depth buffer attachment texture</p>
+</section>
+<section id="depth_equals" class="level3">
+<h3><code>#depth=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.depth</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>depth</code> of <code>struct RenderTexture2D</code>
+to <code>new_value</code></p>
+<p>Depth buffer attachment texture</p>
+</section>
+<section id="id" class="level3">
+<h3><code>#id</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.id</span></span></code></pre></div>
+<p>Get field <code>id</code> of <code>struct RenderTexture2D</code></p>
+<p>OpenGL framebuffer object id</p>
+</section>
+<section id="id_equals" class="level3">
+<h3><code>#id=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.id</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>id</code> of <code>struct RenderTexture2D</code> to
+<code>new_value</code></p>
+<p>OpenGL framebuffer object id</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="texture" class="level3">
+<h3><code>#texture</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.texture</span></span></code></pre></div>
+<p>Get field <code>texture</code> of
+<code>struct RenderTexture2D</code></p>
+<p>Color buffer attachment texture</p>
+</section>
+<section id="texture_equals" class="level3">
+<h3><code>#texture=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.texture</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>texture</code> of <code>struct RenderTexture2D</code>
+to <code>new_value</code></p>
+<p>Color buffer attachment texture</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#unloadrendertexture"><code>UnloadRenderTexture(target)</code></a></p>
+<p>Unload render texture from GPU memory (VRAM)</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>rendertexture2d<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#isrendertexturevalid"><code>IsRenderTextureValid(target)</code></a></p>
+<p>Check if render texture is valid (loaded in GPU)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

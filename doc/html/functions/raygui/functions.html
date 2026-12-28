@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raygui Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raygui-functions" class="level1">
+<h1>raygui Functions</h1>
+<section id="functions" class="level2">
+<h2>functions</h2>
+<section id="guienable" class="level3">
+<h3><code>GuiEnable</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiEnable</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiEnable<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Enable gui controls (global state)</p>
+</section>
+<section id="guidisable" class="level3">
+<h3><code>GuiDisable</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiDisable</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiDisable<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Disable gui controls (global state)</p>
+</section>
+<section id="guilock" class="level3">
+<h3><code>GuiLock</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiLock</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiLock<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Lock gui controls (global state)</p>
+</section>
+<section id="guiunlock" class="level3">
+<h3><code>GuiUnlock</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiUnlock</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiUnlock<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Unlock gui controls (global state)</p>
+</section>
+<section id="guiislocked" class="level3">
+<h3><code>GuiIsLocked</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiIsLocked</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> GuiIsLocked<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if gui is locked (global state)</p>
+</section>
+<section id="guisetalpha" class="level3">
+<h3><code>GuiSetAlpha</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetAlpha</span>(alpha)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetAlpha<span class="op">(</span><span class="dt">float</span> alpha<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set gui controls alpha (global state), alpha goes from 0.0f to
+1.0f</p>
+</section>
+<section id="guisetstate" class="level3">
+<h3><code>GuiSetState</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetState</span>(state)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetState<span class="op">(</span><span class="dt">int</span> state<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set gui state (global state)</p>
+</section>
+<section id="guigetstate" class="level3">
+<h3><code>GuiGetState</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiGetState</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GuiGetState<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gui state (global state)</p>
+</section>
+<section id="guisetfont" class="level3">
+<h3><code>GuiSetFont</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetFont</span>(font)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetFont<span class="op">(</span>Font font<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set gui custom font (global state)</p>
+</section>
+<section id="guigetfont" class="level3">
+<h3><code>GuiGetFont</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiGetFont</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>Font GuiGetFont<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gui custom font (global state)</p>
+</section>
+<section id="guisetstyle" class="level3">
+<h3><code>GuiSetStyle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetStyle</span>(control, property, value)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetStyle<span class="op">(</span><span class="dt">int</span> control<span class="op">,</span> <span class="dt">int</span> property<span class="op">,</span> <span class="dt">int</span> value<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set one style property</p>
+</section>
+<section id="guigetstyle" class="level3">
+<h3><code>GuiGetStyle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiGetStyle</span>(control, property)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GuiGetStyle<span class="op">(</span><span class="dt">int</span> control<span class="op">,</span> <span class="dt">int</span> property<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get one style property</p>
+</section>
+<section id="guiloadstyle" class="level3">
+<h3><code>GuiLoadStyle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiLoadStyle</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiLoadStyle<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load style file over global style variable (.rgs)</p>
+</section>
+<section id="guiloadstyledefault" class="level3">
+<h3><code>GuiLoadStyleDefault</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiLoadStyleDefault</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiLoadStyleDefault<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Load style default over global style</p>
+</section>
+<section id="guienabletooltip" class="level3">
+<h3><code>GuiEnableTooltip</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiEnableTooltip</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiEnableTooltip<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Enable gui tooltips (global state)</p>
+</section>
+<section id="guidisabletooltip" class="level3">
+<h3><code>GuiDisableTooltip</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiDisableTooltip</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiDisableTooltip<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Disable gui tooltips (global state)</p>
+</section>
+<section id="guisettooltip" class="level3">
+<h3><code>GuiSetTooltip</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetTooltip</span>(tooltip)</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetTooltip<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> tooltip<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set tooltip string</p>
+</section>
+<section id="guiicontext" class="level3">
+<h3><code>GuiIconText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiIconText</span>(iconId, text)</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GuiIconText<span class="op">(</span><span class="dt">int</span> iconId<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> text<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get text with icon id prepended (if supported)</p>
+</section>
+<section id="guiseticonscale" class="level3">
+<h3><code>GuiSetIconScale</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiSetIconScale</span>(scale)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiSetIconScale<span class="op">(</span><span class="dt">int</span> scale<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set default icon drawing size</p>
+</section>
+<section id="guigeticons" class="level3">
+<h3><code>GuiGetIcons</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiGetIcons</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> <span class="op">*</span> GuiGetIcons<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get raygui icons data pointer</p>
+</section>
+<section id="guiloadicons" class="level3">
+<h3><code>GuiLoadIcons</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiLoadIcons</span>(fileName, loadIconsName)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="dt">char</span> <span class="op">**</span> GuiLoadIcons<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">bool</span> loadIconsName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load raygui icons file (.rgi) into internal icons data</p>
+</section>
+<section id="guidrawicon" class="level3">
+<h3><code>GuiDrawIcon</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiDrawIcon</span>(iconId, posX, posY, pixelSize, color)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> GuiDrawIcon<span class="op">(</span><span class="dt">int</span> iconId<span class="op">,</span> <span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> <span class="dt">int</span> pixelSize<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw icon using pixel size at specified position</p>
+</section>
+<section id="guigettextwidth" class="level3">
+<h3><code>GuiGetTextWidth</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GuiGetTextWidth</span>(text)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GuiGetTextWidth<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> text<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get text width considering gui style and icon size (if required)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

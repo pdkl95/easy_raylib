@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raymath Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raymath-functions" class="level1">
+<h1>raymath Functions</h1>
+<section id="quaternion" class="level2">
+<h2>Quaternion</h2>
+<section id="quaternionadd" class="level3">
+<h3><code>QuaternionAdd</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionAdd</span>(q1, q2)</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionAdd<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Add two quaternions</p>
+</section>
+<section id="quaternionaddvalue" class="level3">
+<h3><code>QuaternionAddValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionAddValue</span>(q, add)</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionAddValue<span class="op">(</span>Quaternion q<span class="op">,</span> <span class="dt">float</span> add<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Add quaternion and float value</p>
+</section>
+<section id="quaternionsubtract" class="level3">
+<h3><code>QuaternionSubtract</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionSubtract</span>(q1, q2)</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionSubtract<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Subtract two quaternions</p>
+</section>
+<section id="quaternionsubtractvalue" class="level3">
+<h3><code>QuaternionSubtractValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionSubtractValue</span>(q, <span class="fu">sub</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionSubtractValue<span class="op">(</span>Quaternion q<span class="op">,</span> <span class="dt">float</span> sub<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Subtract quaternion and float value</p>
+</section>
+<section id="quaternionidentity" class="level3">
+<h3><code>QuaternionIdentity</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionIdentity</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionIdentity<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get identity quaternion</p>
+</section>
+<section id="quaternionlength" class="level3">
+<h3><code>QuaternionLength</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionLength</span>(q)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> QuaternionLength<span class="op">(</span>Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Computes the length of a quaternion</p>
+</section>
+<section id="quaternionnormalize" class="level3">
+<h3><code>QuaternionNormalize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionNormalize</span>(q)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionNormalize<span class="op">(</span>Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Normalize provided quaternion</p>
+</section>
+<section id="quaternioninvert" class="level3">
+<h3><code>QuaternionInvert</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionInvert</span>(q)</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionInvert<span class="op">(</span>Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Invert provided quaternion</p>
+</section>
+<section id="quaternionmultiply" class="level3">
+<h3><code>QuaternionMultiply</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionMultiply</span>(q1, q2)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionMultiply<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate two quaternion multiplication</p>
+</section>
+<section id="quaternionscale" class="level3">
+<h3><code>QuaternionScale</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionScale</span>(q, mul)</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionScale<span class="op">(</span>Quaternion q<span class="op">,</span> <span class="dt">float</span> mul<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Scale quaternion by float value</p>
+</section>
+<section id="quaterniondivide" class="level3">
+<h3><code>QuaternionDivide</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionDivide</span>(q1, q2)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionDivide<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Divide two quaternions</p>
+</section>
+<section id="quaternionlerp" class="level3">
+<h3><code>QuaternionLerp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionLerp</span>(q1, q2, amount)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionLerp<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">,</span> <span class="dt">float</span> amount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate linear interpolation between two quaternions</p>
+</section>
+<section id="quaternionnlerp" class="level3">
+<h3><code>QuaternionNlerp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionNlerp</span>(q1, q2, amount)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionNlerp<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">,</span> <span class="dt">float</span> amount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate slerp-optimized interpolation between two quaternions</p>
+</section>
+<section id="quaternionslerp" class="level3">
+<h3><code>QuaternionSlerp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionSlerp</span>(q1, q2, amount)</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionSlerp<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion q2<span class="op">,</span> <span class="dt">float</span> amount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculates spherical linear interpolation between two quaternions</p>
+</section>
+<section id="quaternioncubichermitespline" class="level3">
+<h3><code>QuaternionCubicHermiteSpline</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionCubicHermiteSpline</span>(q1, outTangent1, q2, inTangent2, t)</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionCubicHermiteSpline<span class="op">(</span>Quaternion q1<span class="op">,</span> Quaternion outTangent1<span class="op">,</span> Quaternion q2<span class="op">,</span> Quaternion inTangent2<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate quaternion cubic spline interpolation using Cubic Hermite
+Spline algorithm as described in the GLTF 2.0 specification: <a
+href="https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic">https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic</a></p>
+</section>
+<section id="quaternionfromvector3tovector3" class="level3">
+<h3><code>QuaternionFromVector3ToVector3</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionFromVector3ToVector3</span>(from, to)</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionFromVector3ToVector3<span class="op">(</span>Vector3 from<span class="op">,</span> Vector3 to<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate quaternion based on the rotation from one vector to
+another</p>
+</section>
+<section id="quaternionfrommatrix" class="level3">
+<h3><code>QuaternionFromMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionFromMatrix</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionFromMatrix<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get a quaternion for a given rotation matrix</p>
+</section>
+<section id="quaterniontomatrix" class="level3">
+<h3><code>QuaternionToMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionToMatrix</span>(q)</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>Matrix QuaternionToMatrix<span class="op">(</span>Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get a matrix for a given quaternion</p>
+</section>
+<section id="quaternionfromaxisangle" class="level3">
+<h3><code>QuaternionFromAxisAngle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionFromAxisAngle</span>(axis, angle)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionFromAxisAngle<span class="op">(</span>Vector3 axis<span class="op">,</span> <span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get rotation quaternion for an angle and axis<br>NOTE: Angle must be
+provided in radians</p>
+</section>
+<section id="quaterniontoaxisangle" class="level3">
+<h3><code>QuaternionToAxisAngle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionToAxisAngle</span>(q, outAxis, outAngle)</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> QuaternionToAxisAngle<span class="op">(</span>Quaternion q<span class="op">,</span> Vector3 <span class="op">*</span> outAxis<span class="op">,</span> <span class="dt">float</span> <span class="op">*</span> outAngle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>angle</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutablefloat">MutableFloat</a></li>
+</ul>
+<p>Get the rotation angle and axis for a given quaternion</p>
+</section>
+<section id="quaternionfromeuler" class="level3">
+<h3><code>QuaternionFromEuler</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionFromEuler</span>(pitch, yaw, roll)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionFromEuler<span class="op">(</span><span class="dt">float</span> pitch<span class="op">,</span> <span class="dt">float</span> yaw<span class="op">,</span> <span class="dt">float</span> roll<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the quaternion equivalent to Euler angles<br>NOTE: Rotation order
+is ZYX</p>
+</section>
+<section id="quaterniontoeuler" class="level3">
+<h3><code>QuaternionToEuler</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionToEuler</span>(q)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>Vector3 QuaternionToEuler<span class="op">(</span>Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the Euler angles equivalent to quaternion (roll, pitch,
+yaw)<br>NOTE: Angles are returned in a Vector3 struct in radians</p>
+</section>
+<section id="quaterniontransform" class="level3">
+<h3><code>QuaternionTransform</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionTransform</span>(q, mat)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>Quaternion QuaternionTransform<span class="op">(</span>Quaternion q<span class="op">,</span> Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Transform a quaternion given a transformation matrix</p>
+</section>
+<section id="quaternionequals" class="level3">
+<h3><code>QuaternionEquals</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">QuaternionEquals</span>(<span class="fu">p</span>, q)</span></code></pre></div>
+<div class="sourceCode" id="cb48"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> QuaternionEquals<span class="op">(</span>Quaternion p<span class="op">,</span> Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check whether two given quaternions are almost equal</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

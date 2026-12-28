@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Vector Swizzle</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="vector-swizzle" class="level1">
+<h1>Vector Swizzle</h1>
+<p>Inspired by <a
+href="https://wikis.khronos.org/opengl/Data_Type_(GLSL)#Swizzling">swizzling
+in GLSL</a>, swizzling is optionally available for the classes
+<code>Vector2</code>, <code>Vector3</code>, and
+<code>Vector4</code>.</p>
+<section id="enabling-swizzle" class="level2">
+<h2>Enabling Swizzle</h2>
+<p>This is an optional feature that must be requested by requiring
+<code>raylib/swizzle</code>:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">require</span> <span class="vs">&#39;raylib/swizzle&#39;</span></span></code></pre></div>
+</section>
+<section id="usage" class="level2">
+<h2>Usage</h2>
+<p>Any <code>Vector{2,3,4}</code> object can use (<code>x</code>,
+<code>y</code>, <code>z</code>, <code>w</code>) in groups of length 1-4
+as a reader, similar to GLSL.</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dt">Vector4</span><span class="at">.new</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>,<span class="dv">4</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector4 x=1.0 y=2.0 z=3.0 w=4.0&gt;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>v<span class="at">.xxx</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector3 x=1.0 y=1.0 z=1.0&gt;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>v<span class="at">.xy</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector2 x=1.0 y=2.0&gt;</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>v<span class="at">.yx</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector2 x=2.0 y=1.0&gt;</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>v<span class="at">.wzyx</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector4 x=4.0 y=3.0 z=2.0 w=1.0&gt;</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>v<span class="at">.yzyz</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector4 x=2.0 y=3.0 z=2.0 w=3.0&gt;</span></span></code></pre></div>
+</section>
+<section id="implementation" class="level2">
+<h2>Implementation</h2>
+<p>Swizzling is implemented in pure ruby using
+<code>#method_missing</code>, which defines the swizzled method on first
+use. The generated method calls <code>.new</code> with the results of
+calling the basic <code>#x</code>, <code>#y</code>, <em>etc</em> reader
+methods on the receiving object.</p>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

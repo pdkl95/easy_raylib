@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raymath Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raymath-functions" class="level1">
+<h1>raymath Functions</h1>
+<section id="matrix" class="level2">
+<h2>Matrix</h2>
+<section id="matrixdeterminant" class="level3">
+<h3><code>MatrixDeterminant</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixDeterminant</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> MatrixDeterminant<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute matrix determinant</p>
+</section>
+<section id="matrixtrace" class="level3">
+<h3><code>MatrixTrace</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixTrace</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> MatrixTrace<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the trace of the matrix (sum of the values along the
+diagonal)</p>
+</section>
+<section id="matrixtranspose" class="level3">
+<h3><code>MatrixTranspose</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixTranspose</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixTranspose<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Transposes provided matrix</p>
+</section>
+<section id="matrixinvert" class="level3">
+<h3><code>MatrixInvert</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixInvert</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixInvert<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Invert provided matrix</p>
+</section>
+<section id="matrixidentity" class="level3">
+<h3><code>MatrixIdentity</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixIdentity</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixIdentity<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get identity matrix</p>
+</section>
+<section id="matrixadd" class="level3">
+<h3><code>MatrixAdd</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixAdd</span>(left, right)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixAdd<span class="op">(</span>Matrix left<span class="op">,</span> Matrix right<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Add two matrices</p>
+</section>
+<section id="matrixsubtract" class="level3">
+<h3><code>MatrixSubtract</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixSubtract</span>(left, right)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixSubtract<span class="op">(</span>Matrix left<span class="op">,</span> Matrix right<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Subtract two matrices (left - right)</p>
+</section>
+<section id="matrixmultiply" class="level3">
+<h3><code>MatrixMultiply</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixMultiply</span>(left, right)</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixMultiply<span class="op">(</span>Matrix left<span class="op">,</span> Matrix right<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get two matrix multiplication<br>NOTE: When multiplying matrices...
+the order matters!</p>
+</section>
+<section id="matrixmultiplyvalue" class="level3">
+<h3><code>MatrixMultiplyValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixMultiplyValue</span>(left, value)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixMultiplyValue<span class="op">(</span>Matrix left<span class="op">,</span> <span class="dt">float</span> value<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Multiply matrix components by value</p>
+</section>
+<section id="matrixtranslate" class="level3">
+<h3><code>MatrixTranslate</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixTranslate</span>(x, y, z)</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixTranslate<span class="op">(</span><span class="dt">float</span> x<span class="op">,</span> <span class="dt">float</span> y<span class="op">,</span> <span class="dt">float</span> z<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get translation matrix</p>
+</section>
+<section id="matrixrotate" class="level3">
+<h3><code>MatrixRotate</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotate</span>(axis, angle)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotate<span class="op">(</span>Vector3 axis<span class="op">,</span> <span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Create rotation matrix from axis and angle<br>NOTE: Angle should be
+provided in radians</p>
+</section>
+<section id="matrixrotatex" class="level3">
+<h3><code>MatrixRotateX</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotateX</span>(angle)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotateX<span class="op">(</span><span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get x-rotation matrix<br>NOTE: Angle must be provided in radians</p>
+</section>
+<section id="matrixrotatey" class="level3">
+<h3><code>MatrixRotateY</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotateY</span>(angle)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotateY<span class="op">(</span><span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get y-rotation matrix<br>NOTE: Angle must be provided in radians</p>
+</section>
+<section id="matrixrotatez" class="level3">
+<h3><code>MatrixRotateZ</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotateZ</span>(angle)</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotateZ<span class="op">(</span><span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get z-rotation matrix<br>NOTE: Angle must be provided in radians</p>
+</section>
+<section id="matrixrotatexyz" class="level3">
+<h3><code>MatrixRotateXYZ</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotateXYZ</span>(angle)</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotateXYZ<span class="op">(</span>Vector3 angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get xyz-rotation matrix<br>NOTE: Angle must be provided in
+radians</p>
+</section>
+<section id="matrixrotatezyx" class="level3">
+<h3><code>MatrixRotateZYX</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixRotateZYX</span>(angle)</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixRotateZYX<span class="op">(</span>Vector3 angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get zyx-rotation matrix<br>NOTE: Angle must be provided in
+radians</p>
+</section>
+<section id="matrixscale" class="level3">
+<h3><code>MatrixScale</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixScale</span>(x, y, z)</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixScale<span class="op">(</span><span class="dt">float</span> x<span class="op">,</span> <span class="dt">float</span> y<span class="op">,</span> <span class="dt">float</span> z<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get scaling matrix</p>
+</section>
+<section id="matrixfrustum" class="level3">
+<h3><code>MatrixFrustum</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixFrustum</span>(left, right, bottom, top, nearPlane, farPlane)</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixFrustum<span class="op">(</span><span class="dt">double</span> left<span class="op">,</span> <span class="dt">double</span> right<span class="op">,</span> <span class="dt">double</span> bottom<span class="op">,</span> <span class="dt">double</span> top<span class="op">,</span> <span class="dt">double</span> nearPlane<span class="op">,</span> <span class="dt">double</span> farPlane<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get perspective projection matrix</p>
+</section>
+<section id="matrixperspective" class="level3">
+<h3><code>MatrixPerspective</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixPerspective</span>(fovY, aspect, nearPlane, farPlane)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixPerspective<span class="op">(</span><span class="dt">double</span> fovY<span class="op">,</span> <span class="dt">double</span> aspect<span class="op">,</span> <span class="dt">double</span> nearPlane<span class="op">,</span> <span class="dt">double</span> farPlane<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get perspective projection matrix<br>NOTE: Fovy angle must be
+provided in radians</p>
+</section>
+<section id="matrixortho" class="level3">
+<h3><code>MatrixOrtho</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixOrtho</span>(left, right, bottom, top, nearPlane, farPlane)</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixOrtho<span class="op">(</span><span class="dt">double</span> left<span class="op">,</span> <span class="dt">double</span> right<span class="op">,</span> <span class="dt">double</span> bottom<span class="op">,</span> <span class="dt">double</span> top<span class="op">,</span> <span class="dt">double</span> nearPlane<span class="op">,</span> <span class="dt">double</span> farPlane<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get orthographic projection matrix</p>
+</section>
+<section id="matrixlookat" class="level3">
+<h3><code>MatrixLookAt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixLookAt</span>(eye, target, up)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixLookAt<span class="op">(</span>Vector3 eye<span class="op">,</span> Vector3 target<span class="op">,</span> Vector3 up<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get camera look-at matrix (view matrix)</p>
+</section>
+<section id="matrixtofloatv" class="level3">
+<h3><code>MatrixToFloatV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixToFloatV</span>(mat)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>float16 MatrixToFloatV<span class="op">(</span>Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get float array of matrix data</p>
+</section>
+<section id="matrixcompose" class="level3">
+<h3><code>MatrixCompose</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixCompose</span>(translation, rotation, scale)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>Matrix MatrixCompose<span class="op">(</span>Vector3 translation<span class="op">,</span> Quaternion rotation<span class="op">,</span> Vector3 scale<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compose a transformation matrix from rotational, translational and
+scaling components</p>
+</section>
+<section id="matrixdecompose" class="level3">
+<h3><code>MatrixDecompose</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixDecompose</span>(mat, translation, rotation, scale)</span></code></pre></div>
+<div class="sourceCode" id="cb48"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> MatrixDecompose<span class="op">(</span>Matrix mat<span class="op">,</span> Vector3 <span class="op">*</span> translation<span class="op">,</span> Quaternion <span class="op">*</span> rotation<span class="op">,</span> Vector3 <span class="op">*</span> scale<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Decompose a transformation matrix into its rotational, translational
+and scaling components and remove shear<br>TODO: WARNING: Following
+raymath convention and make the function self-contained</p>
+</section>
+<section id="matrixequals" class="level3">
+<h3><code>MatrixEquals</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MatrixEquals</span>(<span class="fu">p</span>, q)</span></code></pre></div>
+<div class="sourceCode" id="cb50"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> MatrixEquals<span class="op">(</span>Matrix p<span class="op">,</span> Matrix q<span class="op">);</span></span></code></pre></div>
+</div>
+
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>The Pass-by-Reference Problem</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="the-pass-by-reference-problem" class="level1">
+<h1>The Pass-by-Reference Problem</h1>
+<section id="the-problem" class="level2">
+<h2>The Problem</h2>
+<p>Ruby is a pass-by-value language. More specifically, it is
+pass-by-<code>VALUE</code>, where the <code>VALUE</code> being passed is
+usually a pointer (reference) to a ruby object. This means that while
+changes to the passed variable (a pointer) itself do not affect the
+caller's variable, the object itself <em>can</em> be modified.
+Effectively, a ruby function call</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">def</span> foo(bar)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dt">Quux</span><span class="at">.new</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>foo(x)</span></code></pre></div>
+<p>is very similar to the standard pass-by-reference in C</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> foo<span class="op">(</span><span class="kw">struct</span> Quux <span class="op">*</span>bar<span class="op">)</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="op">{</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>main<span class="op">()</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="op">{</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">struct</span> Quux x<span class="op">;</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>    foo<span class="op">(&amp;</span>x<span class="op">);</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>If this was always true, there wouldn't be a problem...</p>
+<section id="sometimes-a-value-is-not-a-pointer" class="level3">
+<h3>Sometimes A <code>VALUE</code> Is Not A Pointer</h3>
+<p>Sometimes a <code>VALUE</code> is an immediate value. In particular,
+these values are immediate in a <code>VALUE</code>:</p>
+<ul>
+<li><code>nil</code></li>
+<li><code>true</code></li>
+<li><code>false</code></li>
+<li>Fixnum values (roughly Integers that are not a Bignum)</li>
+</ul>
+<p>In addition, while they are not exactly immediate values, for our
+purposes they act like one:</p>
+<ul>
+<li>Float values</li>
+</ul>
+<p>These all act like value-objects, so functions only see a
+<em>copy</em> of the value, as you would expect in a pass-by-value
+language.</p>
+</section>
+<section id="raylib-uses-pass-by-reference-ints" class="level3">
+<h3>raylib Uses Pass-By-Reference Ints</h3>
+<div class="sourceCode" id="cb3"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Image LoadImageAnim<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span>fileName<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span>frames<span class="op">);</span></span></code></pre></div>
+<p><code>frames</code> will be set to the number of frames loaded (an
+"out" parameter). Ruby doesn't directly support this style of integer
+pass-by-reference, the various workarounds have problems.</p>
+</section>
+</section>
+<section id="workarounds" class="level2">
+<h2>Workarounds</h2>
+<section id="move-it-into-a-return-value" class="level3">
+<h3>Move it into a return value</h3>
+<p>Change this raylib API call on the ruby side to return a 2-element
+ruby array</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>imgobj, frames <span class="op">=</span> <span class="dt">LoadImageAnim</span>(animFileName)</span></code></pre></div>
+<p>or a hash</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>ret <span class="op">=</span> <span class="dt">LoadImageAnim</span>(animFileName)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># ret == { Image: imgobj, frames: 37 }</span></span></code></pre></div>
+<p>Both of these require changes to the raylib API, requiring an extra
+(probably short-lived) object that cannot be reused.</p>
+</section>
+<section id="pack-the-value-into-the-returned-object" class="level3">
+<h3>Pack The Value Into The Returned Object</h3>
+<p>This would require making a lot of ImagePlusFrameCount style derivved
+types. Each function that uses this style of "out" parameter probably
+requires its own special type. This is is a lot of work, and a lot of
+added complexity. Even worse, it would lead to having an Image-like
+object that only sometimes has an extra field.</p>
+</section>
+<section id="pass-an-object-instead-of-a-value-type" class="level3">
+<h3>Pass An <code>Object</code> Instead Of a Value Type</h3>
+<div class="note">
+<div class="title">
+<p>Note</p>
+</div>
+<p>This is what was implemented.</p>
+</div>
+<p>Instead of passing a Integer (Fixnum) direct, pass an object that
+holds a fixnum. This is the MutableType family of classes:</p>
+<ul>
+<li><code>MutableInteger</code></li>
+<li><code>MutableFloat</code></li>
+<li><code>MutableBool</code></li>
+</ul>
+<p>These all derive from SimpleDelegator and pass most of the
+Integer/Float/TrueClass/FalseClass value they hold. The only
+monkeypatching this gem does is to add a simple way to convert regular
+ruby values into their Mutable form</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">TrueClass</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> to_mut</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Raylib</span><span class="op">::</span><span class="dt">MutableBool</span><span class="kw">[</span><span class="dv">self</span><span class="kw">]</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">FalseClass</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> to_mut</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Raylib</span><span class="op">::</span><span class="dt">MutableBool</span><span class="kw">[</span><span class="dv">self</span><span class="kw">]</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">Integer</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> to_mut</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Raylib</span><span class="op">::</span><span class="dt">MutableInteger</span><span class="kw">[</span><span class="dv">self</span><span class="kw">]</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">Float</span></span>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> to_mut</span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Raylib</span><span class="op">::</span><span class="dt">MutableFloat</span><span class="kw">[</span><span class="dv">self</span><span class="kw">]</span></span>
+<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb6-23"><a href="#cb6-23" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span></code></pre></div>
+<section id="mutableinteger" class="level4">
+<h4>MutableInteger</h4>
+<p>The above example becomes:</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>frames <span class="op">=</span> <span class="dv">0</span><span class="at">.to_mut</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>imgobj <span class="op">=</span> <span class="dt">LoadImageAnim</span>(animFileName, frames)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># frames now has the value 37, and becomes</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co"># a regular Integer with frames.to_i</span></span></code></pre></div>
+<p>The mutable type needs to be saved to an accessible location
+<em>before</em> passing it as an "out" variable or the result will be
+saved to an object that is immediatly lost (and possibly GC'd).</p>
+<p>The initial value of 0 doesn't matter in this case, but is passed
+into the function (raygui does this a lot).</p>
+<p>The resulting MutableInteger should act just like a regular integer.
+If, for some reason, it becomes a problem, call <code>#to_i</code> to
+access the actual wrapped Integer.</p>
+</section>
+<section id="mutablefloat" class="level4">
+<h4>MutableFloat</h4>
+<p>Floats work identically to Integers:</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># in GUI setup</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>slidervalue <span class="op">=</span> <span class="fl">2.5</span><span class="at">.to_mut</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co"># later, when drawing the GUI</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="dt">GuiSlider</span>(sliderBounds, <span class="st">&quot;foo&quot;</span>, <span class="st">&quot;bar&quot;</span>, slidervalue, <span class="fl">0.0</span>, <span class="fl">100.0</span>)</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">puts</span> <span class="st">&quot;Slider is now %3.1f%%&quot;</span> <span class="op">%</span> slidervalue</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span></code></pre></div>
+<p>Use <code>#to_f</code> to access the wrapped Float.</p>
+<p><em>Note:</em> The <code>if</code> in the example assumes</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">EasyRaylib</span><span class="op">::</span><span class="dt">Options</span><span class="at">.transform_int_0_return_into_false</span> <span class="op">==</span> <span class="dv">true</span></span></code></pre></div>
+</section>
+<section id="mutablebool" class="level4">
+<h4>MutableBool</h4>
+<p>This exists primarly for use with <code>GuiCheckBox()</code> and
+<code>GuiToggle()</code></p>
+<div class="important">
+<div class="title">
+<p>Important</p>
+</div>
+<p>While MutableInteger and MutableFloat act very similar to regular
+Integer and Float, due to ruby only considering <em>only</em>
+<code>nil</code> and <code>false</code> to be falsy, an <em>object</em>
+like a MutableBool will <em>always</em> be seem as <code>true</code> in
+a boolean test! <br><br> Use MutableInteger#to_bool (or other provided
+query method) to get the actual basic (TrueClass/FalseClass)
+<code>true</code> or <code>false</code> value.</p>
+</div>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># in GUI setup</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>drawFoo <span class="op">=</span> <span class="dv">false</span><span class="at">.to_mut</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="co"># later, when its time to draw Foo</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> drawFoo<span class="at">.to_bool</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>  <span class="co"># ...draw stuff...</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="co"># even later, when drawing the GUI</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a><span class="dt">GuiCheckBox</span>(drawFooCheckbox_rec, <span class="st">&quot;Draw Foo?&quot;</span>, drawFoo)</span></code></pre></div>
+</section>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

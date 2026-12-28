@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RLVertexBuffer (rlgl)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="rlvertexbuffer-rlgl" class="level1">
+<h1>RLVertexBuffer (rlgl)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#rlvertexbuffernew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#colors"><code>colors</code></a>, <a
+href="#colors_equals"><code>colors=</code></a>, <a
+href="#elementcount"><code>elementCount</code></a>, <a
+href="#elementcount_equals"><code>elementCount=</code></a>, <a
+href="#indices"><code>indices</code></a>, <a
+href="#indices_equals"><code>indices=</code></a>, <a
+href="#normals"><code>normals</code></a>, <a
+href="#normals_equals"><code>normals=</code></a>, <a
+href="#texcoords"><code>texcoords</code></a>, <a
+href="#texcoords_equals"><code>texcoords=</code></a>, <a
+href="#vaoid"><code>vaoId</code></a>, <a
+href="#vaoid_equals"><code>vaoId=</code></a>, <a
+href="#vboid"><code>vboId</code></a>, <a
+href="#vboid_equals"><code>vboId=</code></a>, <a
+href="#vertices"><code>vertices</code></a>, <a
+href="#vertices_equals"><code>vertices=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rlvertexbuffernew" class="level3">
+<h3><code>RLVertexBuffer.new</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RLVertexBuffer</span><span class="at">.new</span>()</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">RLVertexBuffer</span><span class="at">.new</span>(elementCount, vertices, texcoords, normals, colors, indices, vaoId, vboId)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">RLVertexBuffer</span><span class="at">.new</span>(<span class="kw">[</span>elementCount, vertices, texcoords, normals, colors, indices, vaoId, vboId<span class="kw">]</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="dt">RLVertexBuffer</span><span class="at">.new</span>(<span class="wa">elementCount:</span> <span class="dt">Integer</span>, <span class="wa">vertices:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">texcoords:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">normals:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">colors:</span> <span class="dt">Integer0to255</span><span class="kw">[]</span>, <span class="wa">indices:</span> <span class="dt">UnsignedInteger</span><span class="kw">[]</span>, <span class="wa">vaoId:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">vboId:</span> <span class="dt">UnsignedInteger</span><span class="kw">[</span><span class="dv">5</span><span class="kw">]</span>)</span></code></pre></div>
+<p>Create a new <code>RLVertexBuffer</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="colors" class="level3">
+<h3><code>#colors</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.colors</span></span></code></pre></div>
+<p>Get field <code>colors</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Vertex colors (RGBA - 4 components per vertex) (shader-location =
+3)</p>
+</section>
+<section id="colors_equals" class="level3">
+<h3><code>#colors=</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.colors</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>colors</code> of <code>struct RLVertexBuffer</code>
+to <code>new_value</code></p>
+<p>Vertex colors (RGBA - 4 components per vertex) (shader-location =
+3)</p>
+</section>
+<section id="elementcount" class="level3">
+<h3><code>#elementCount</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.elementCount</span></span></code></pre></div>
+<p>Get field <code>elementCount</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Number of elements in the buffer (QUADS)</p>
+</section>
+<section id="elementcount_equals" class="level3">
+<h3><code>#elementCount=</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.elementCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>elementCount</code> of
+<code>struct RLVertexBuffer</code> to <code>new_value</code></p>
+<p>Number of elements in the buffer (QUADS)</p>
+</section>
+<section id="indices" class="level3">
+<h3><code>#indices</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.indices</span></span></code></pre></div>
+<p>Get field <code>indices</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Vertex indices (in case vertex data comes indexed) (6 indices per
+quad)</p>
+</section>
+<section id="indices_equals" class="level3">
+<h3><code>#indices=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.indices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>indices</code> of <code>struct RLVertexBuffer</code>
+to <code>new_value</code></p>
+<p>Vertex indices (in case vertex data comes indexed) (6 indices per
+quad)</p>
+</section>
+<section id="normals" class="level3">
+<h3><code>#normals</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.normals</span></span></code></pre></div>
+<p>Get field <code>normals</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Vertex normal (XYZ - 3 components per vertex) (shader-location =
+2)</p>
+</section>
+<section id="normals_equals" class="level3">
+<h3><code>#normals=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.normals</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>normals</code> of <code>struct RLVertexBuffer</code>
+to <code>new_value</code></p>
+<p>Vertex normal (XYZ - 3 components per vertex) (shader-location =
+2)</p>
+</section>
+<section id="texcoords" class="level3">
+<h3><code>#texcoords</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.texcoords</span></span></code></pre></div>
+<p>Get field <code>texcoords</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Vertex texture coordinates (UV - 2 components per vertex)
+(shader-location = 1)</p>
+</section>
+<section id="texcoords_equals" class="level3">
+<h3><code>#texcoords=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.texcoords</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>texcoords</code> of
+<code>struct RLVertexBuffer</code> to <code>new_value</code></p>
+<p>Vertex texture coordinates (UV - 2 components per vertex)
+(shader-location = 1)</p>
+</section>
+<section id="vaoid" class="level3">
+<h3><code>#vaoId</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vaoId</span></span></code></pre></div>
+<p>Get field <code>vaoId</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>OpenGL Vertex Array Object id</p>
+</section>
+<section id="vaoid_equals" class="level3">
+<h3><code>#vaoId=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vaoId</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vaoId</code> of <code>struct RLVertexBuffer</code> to
+<code>new_value</code></p>
+<p>OpenGL Vertex Array Object id</p>
+</section>
+<section id="vboid" class="level3">
+<h3><code>#vboId</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vboId</span></span></code></pre></div>
+<p>Get field <code>vboId</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>OpenGL Vertex Buffer Objects id (5 types of vertex data)</p>
+</section>
+<section id="vboid_equals" class="level3">
+<h3><code>#vboId=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vboId</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vboId</code> of <code>struct RLVertexBuffer</code> to
+<code>new_value</code></p>
+<p>OpenGL Vertex Buffer Objects id (5 types of vertex data)</p>
+</section>
+<section id="vertices" class="level3">
+<h3><code>#vertices</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vertices</span></span></code></pre></div>
+<p>Get field <code>vertices</code> of
+<code>struct RLVertexBuffer</code></p>
+<p>Vertex position (XYZ - 3 components per vertex) (shader-location =
+0)</p>
+</section>
+<section id="vertices_equals" class="level3">
+<h3><code>#vertices=</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>rlvertexbuffer<span class="at">.vertices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertices</code> of <code>struct RLVertexBuffer</code>
+to <code>new_value</code></p>
+<p>Vertex position (XYZ - 3 components per vertex) (shader-location =
+0)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

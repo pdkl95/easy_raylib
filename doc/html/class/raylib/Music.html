@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Music (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="music-raylib" class="level1">
+<h1>Music (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#musicinitialize_params"><code>initialize_params</code></a>,
+<a href="#musicload"><code>load</code></a>, <a
+href="#musicnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#framecount"><code>frameCount</code></a>, <a
+href="#framecount_equals"><code>frameCount=</code></a>, <a
+href="#get_time_length"><code>get_time_length</code></a>, <a
+href="#get_time_played"><code>get_time_played</code></a>, <a
+href="#looping"><code>looping</code></a>, <a
+href="#looping_equals"><code>looping=</code></a>, <a
+href="#pause"><code>pause</code></a>, <a
+href="#play"><code>play</code></a>, <a
+href="#playing_qmark"><code>playing?</code></a>, <a
+href="#resume"><code>resume</code></a>, <a
+href="#seek"><code>seek</code></a>, <a href="#set"><code>set</code></a>,
+<a href="#set_pan"><code>set_pan</code></a>, <a
+href="#set_pitch"><code>set_pitch</code></a>, <a
+href="#set_volume"><code>set_volume</code></a>, <a
+href="#stop"><code>stop</code></a>, <a
+href="#stream"><code>stream</code></a>, <a
+href="#stream_equals"><code>stream=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#update"><code>update</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="musicinitialize_params" class="level3">
+<h3><code>Music.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:stream, :frameCount, :looping]</code></p>
+</section>
+<section id="musicload" class="level3">
+<h3><code>Music.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#loadmusicstream"><code>LoadMusicStream(fileName)</code></a></p>
+<p>Load music stream from file</p>
+</section>
+<section id="musicnew" class="level3">
+<h3><code>Music.new</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.new</span>()</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.new</span>(stream, frameCount, looping)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.new</span>(<span class="kw">[</span>stream, frameCount, looping<span class="kw">]</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Music</span><span class="at">.new</span>(<span class="wa">stream:</span> <span class="dt">AudioStream</span>, <span class="wa">frameCount:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">looping:</span> bool)</span></code></pre></div>
+<p>Create a new <code>Music</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.copy</span>( other_object_with_Music_getters )</span></code></pre></div>
+<p>Calls <code>#stream</code>, <code>#frameCount</code>,
+<code>#looping</code> on the given object and writes the returned values
+to the corresponding attribute on self.</p>
+</section>
+<section id="framecount" class="level3">
+<h3><code>#frameCount</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.frameCount</span></span></code></pre></div>
+<p>Get field <code>frameCount</code> of <code>struct Music</code></p>
+<p>Total number of frames (considering channels)</p>
+</section>
+<section id="framecount_equals" class="level3">
+<h3><code>#frameCount=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.frameCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>frameCount</code> of <code>struct Music</code> to
+<code>new_value</code></p>
+<p>Total number of frames (considering channels)</p>
+</section>
+<section id="get_time_length" class="level3">
+<h3><code>#get_time_length</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.get_time_length</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#getmusictimelength"><code>GetMusicTimeLength(music)</code></a></p>
+<p>Get music time length (in seconds)</p>
+</section>
+<section id="get_time_played" class="level3">
+<h3><code>#get_time_played</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.get_time_played</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#getmusictimeplayed"><code>GetMusicTimePlayed(music)</code></a></p>
+<p>Get current music time played (in seconds)</p>
+</section>
+<section id="looping" class="level3">
+<h3><code>#looping</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.looping</span></span></code></pre></div>
+<p>Get field <code>looping</code> of <code>struct Music</code></p>
+<p>Music looping enable</p>
+</section>
+<section id="looping_equals" class="level3">
+<h3><code>#looping=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.looping</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>looping</code> of <code>struct Music</code> to
+<code>new_value</code></p>
+<p>Music looping enable</p>
+</section>
+<section id="pause" class="level3">
+<h3><code>#pause</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.pause</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#pausemusicstream"><code>PauseMusicStream(music)</code></a></p>
+<p>Pause music playing</p>
+</section>
+<section id="play" class="level3">
+<h3><code>#play</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.play</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#playmusicstream"><code>PlayMusicStream(music)</code></a></p>
+<p>Start music playing</p>
+</section>
+<section id="playing_qmark" class="level3">
+<h3><code>#playing?</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.playing?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#ismusicstreamplaying"><code>IsMusicStreamPlaying(music)</code></a></p>
+<p>Check if music is playing</p>
+</section>
+<section id="resume" class="level3">
+<h3><code>#resume</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.resume</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#resumemusicstream"><code>ResumeMusicStream(music)</code></a></p>
+<p>Resume playing paused music</p>
+</section>
+<section id="seek" class="level3">
+<h3><code>#seek</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.seek</span>(position)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#seekmusicstream"><code>SeekMusicStream(music, position)</code></a></p>
+<p>Seek music to a position (in seconds)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="set_pan" class="level3">
+<h3><code>#set_pan</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.set_pan</span>(pan)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setmusicpan"><code>SetMusicPan(music, pan)</code></a></p>
+<p>Set pan for music (-1.0 left, 0.0 center, 1.0 right)</p>
+</section>
+<section id="set_pitch" class="level3">
+<h3><code>#set_pitch</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.set_pitch</span>(pitch)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setmusicpitch"><code>SetMusicPitch(music, pitch)</code></a></p>
+<p>Set pitch for music (1.0 is base level)</p>
+</section>
+<section id="set_volume" class="level3">
+<h3><code>#set_volume</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.set_volume</span>(volume)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#setmusicvolume"><code>SetMusicVolume(music, volume)</code></a></p>
+<p>Set volume for music (1.0 is max level)</p>
+</section>
+<section id="stop" class="level3">
+<h3><code>#stop</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.stop</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#stopmusicstream"><code>StopMusicStream(music)</code></a></p>
+<p>Stop music playing</p>
+</section>
+<section id="stream" class="level3">
+<h3><code>#stream</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.stream</span></span></code></pre></div>
+<p>Get field <code>stream</code> of <code>struct Music</code></p>
+<p>Audio stream</p>
+</section>
+<section id="stream_equals" class="level3">
+<h3><code>#stream=</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.stream</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>stream</code> of <code>struct Music</code> to
+<code>new_value</code></p>
+<p>Audio stream</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#unloadmusicstream"><code>UnloadMusicStream(music)</code></a></p>
+<p>Unload music stream</p>
+</section>
+<section id="update" class="level3">
+<h3><code>#update</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.update</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#updatemusicstream"><code>UpdateMusicStream(music)</code></a></p>
+<p>Update buffers for music streaming</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>music<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#ismusicvalid"><code>IsMusicValid(music)</code></a></p>
+<p>Check if music stream is valid (context and buffers initialized)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

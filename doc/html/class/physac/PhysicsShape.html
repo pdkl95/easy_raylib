@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PhysicsShape (physac)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="physicsshape-physac" class="level1">
+<h1>PhysicsShape (physac)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#physicsshapeinitialize_params"><code>initialize_params</code></a>,
+<a href="#physicsshapenew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#body"><code>body</code></a>, <a
+href="#body_equals"><code>body=</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#radius"><code>radius</code></a>, <a
+href="#radius_equals"><code>radius=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#transform"><code>transform</code></a>, <a
+href="#transform_equals"><code>transform=</code></a>, <a
+href="#type"><code>type</code></a>, <a
+href="#type_equals"><code>type=</code></a>, <a
+href="#vertexdata"><code>vertexData</code></a>, <a
+href="#vertexdata_equals"><code>vertexData=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="physicsshapeinitialize_params" class="level3">
+<h3><code>PhysicsShape.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsShape</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:type, :body, :vertexData, :radius, :transform]</code></p>
+</section>
+<section id="physicsshapenew" class="level3">
+<h3><code>PhysicsShape.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsShape</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsShape</span><span class="at">.new</span>(type, body, vertexData, radius, transform)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsShape</span><span class="at">.new</span>(<span class="kw">[</span>type, body, vertexData, radius, transform<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">PhysicsShape</span><span class="at">.new</span>(<span class="wa">type:</span> <span class="dt">PhysicsShapeType</span>, <span class="wa">body:</span> <span class="dt">PhysicsBody</span>, <span class="wa">vertexData:</span> <span class="dt">PhysicsVertexData</span>, <span class="wa">radius:</span> <span class="dt">Float</span>, <span class="wa">transform:</span> <span class="dt">Matrix2x2</span>)</span></code></pre></div>
+<p>Create a new <code>PhysicsShape</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="body" class="level3">
+<h3><code>#body</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.body</span></span></code></pre></div>
+<p>Get field <code>body</code> of <code>struct PhysicsShape</code></p>
+<p>Shape physics body data pointer</p>
+</section>
+<section id="body_equals" class="level3">
+<h3><code>#body=</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.body</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>body</code> of <code>struct PhysicsShape</code> to
+<code>new_value</code></p>
+<p>Shape physics body data pointer</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.copy</span>( other_object_with_PhysicsShape_getters )</span></code></pre></div>
+<p>Calls <code>#type</code>, <code>#body</code>,
+<code>#vertexData</code>, <code>#radius</code>, <code>#transform</code>
+on the given object and writes the returned values to the corresponding
+attribute on self.</p>
+</section>
+<section id="radius" class="level3">
+<h3><code>#radius</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.radius</span></span></code></pre></div>
+<p>Get field <code>radius</code> of <code>struct PhysicsShape</code></p>
+<p>Shape radius (used for circle shapes)</p>
+</section>
+<section id="radius_equals" class="level3">
+<h3><code>#radius=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.radius</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>radius</code> of <code>struct PhysicsShape</code> to
+<code>new_value</code></p>
+<p>Shape radius (used for circle shapes)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="transform" class="level3">
+<h3><code>#transform</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.transform</span></span></code></pre></div>
+<p>Get field <code>transform</code> of
+<code>struct PhysicsShape</code></p>
+<p>Vertices transform matrix 2x2</p>
+</section>
+<section id="transform_equals" class="level3">
+<h3><code>#transform=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.transform</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>transform</code> of <code>struct PhysicsShape</code>
+to <code>new_value</code></p>
+<p>Vertices transform matrix 2x2</p>
+</section>
+<section id="type" class="level3">
+<h3><code>#type</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.type</span></span></code></pre></div>
+<p>Get field <code>type</code> of <code>struct PhysicsShape</code></p>
+<p>Shape type (circle or polygon)</p>
+</section>
+<section id="type_equals" class="level3">
+<h3><code>#type=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.type</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>type</code> of <code>struct PhysicsShape</code> to
+<code>new_value</code></p>
+<p>Shape type (circle or polygon)</p>
+</section>
+<section id="vertexdata" class="level3">
+<h3><code>#vertexData</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.vertexData</span></span></code></pre></div>
+<p>Get field <code>vertexData</code> of
+<code>struct PhysicsShape</code></p>
+<p>Shape vertices data (used for polygon shapes)</p>
+</section>
+<section id="vertexdata_equals" class="level3">
+<h3><code>#vertexData=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>physicsshape<span class="at">.vertexData</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexData</code> of <code>struct PhysicsShape</code>
+to <code>new_value</code></p>
+<p>Shape vertices data (used for polygon shapes)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

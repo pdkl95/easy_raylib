@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Quaternion (raymath)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="quaternion-raymath" class="level1">
+<h1>Quaternion (raymath)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#quaternionfrom_axis_angle"><code>from_axis_angle</code></a>, <a
+href="#quaternionfrom_euler"><code>from_euler</code></a>, <a
+href="#quaternionfrom_matrix"><code>from_matrix</code></a>, <a
+href="#quaternionfrom_vector3_to_vector3"><code>from_vector3_to_vector3</code></a>,
+<a href="#quaternionidentity"><code>identity</code></a>, <a
+href="#quaternioninitialize_params"><code>initialize_params</code></a>,
+<a href="#quaternionnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#op_star"><code>*</code></a>, <a
+href="#op_plus"><code>+</code></a>, <a
+href="#op_minus"><code>-</code></a>, <a
+href="#op_slash"><code>/</code></a>, <a
+href="#add"><code>add</code></a>, <a
+href="#add_bang"><code>add!</code></a>, <a
+href="#add_value"><code>add_value</code></a>, <a
+href="#add_value_bang"><code>add_value!</code></a>, <a
+href="#almost_equal_qmark"><code>almost_equal?</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#cubic_hermite_spline"><code>cubic_hermite_spline</code></a>, <a
+href="#divide"><code>divide</code></a>, <a
+href="#divide_bang"><code>divide!</code></a>, <a
+href="#invert"><code>invert</code></a>, <a
+href="#length"><code>length</code></a>, <a
+href="#lerp"><code>lerp</code></a>, <a
+href="#multiply"><code>multiply</code></a>, <a
+href="#multiply_bang"><code>multiply!</code></a>, <a
+href="#nlerp"><code>nlerp</code></a>, <a
+href="#normalize"><code>normalize</code></a>, <a
+href="#normalize_bang"><code>normalize!</code></a>, <a
+href="#scale"><code>scale</code></a>, <a
+href="#scale_bang"><code>scale!</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#slerp"><code>slerp</code></a>, <a
+href="#subtract"><code>subtract</code></a>, <a
+href="#subtract_bang"><code>subtract!</code></a>, <a
+href="#subtract_value"><code>subtract_value</code></a>, <a
+href="#subtract_value_bang"><code>subtract_value!</code></a>, <a
+href="#to_a"><code>to_a</code></a>, <a
+href="#to_euler"><code>to_euler</code></a>, <a
+href="#to_matrix"><code>to_matrix</code></a>, <a
+href="#to_raylib_carray"><code>to_raylib_carray</code></a>, <a
+href="#transform"><code>transform</code></a>, <a
+href="#w"><code>w</code></a>, <a href="#w_equals"><code>w=</code></a>,
+<a href="#x"><code>x</code></a>, <a
+href="#x_equals"><code>x=</code></a>, <a href="#y"><code>y</code></a>,
+<a href="#y_equals"><code>y=</code></a>, <a
+href="#z"><code>z</code></a>, <a
+href="#z_equals"><code>z=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="quaternionfrom_axis_angle" class="level3">
+<h3><code>Quaternion.from_axis_angle</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.from_axis_angle</span>(axis, angle)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionfromaxisangle"><code>QuaternionFromAxisAngle(axis, angle)</code></a></p>
+<p>Get rotation quaternion for an angle and axis<br>NOTE: Angle must be
+provided in radians</p>
+</section>
+<section id="quaternionfrom_euler" class="level3">
+<h3><code>Quaternion.from_euler</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.from_euler</span>(pitch, yaw, roll)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionfromeuler"><code>QuaternionFromEuler(pitch, yaw, roll)</code></a></p>
+<p>Get the quaternion equivalent to Euler angles<br>NOTE: Rotation order
+is ZYX</p>
+</section>
+<section id="quaternionfrom_matrix" class="level3">
+<h3><code>Quaternion.from_matrix</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.from_matrix</span>(mat)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionfrommatrix"><code>QuaternionFromMatrix(mat)</code></a></p>
+<p>Get a quaternion for a given rotation matrix</p>
+</section>
+<section id="quaternionfrom_vector3_to_vector3" class="level3">
+<h3><code>Quaternion.from_vector3_to_vector3</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.from_vector3_to_vector3</span>(from, to)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionfromvector3tovector3"><code>QuaternionFromVector3ToVector3(from, to)</code></a></p>
+<p>Calculate quaternion based on the rotation from one vector to
+another</p>
+</section>
+<section id="quaternionidentity" class="level3">
+<h3><code>Quaternion.identity</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.identity</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionidentity"><code>QuaternionIdentity()</code></a></p>
+<p>Get identity quaternion</p>
+</section>
+<section id="quaternioninitialize_params" class="level3">
+<h3><code>Quaternion.initialize_params</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:x, :y, :z, :w]</code></p>
+</section>
+<section id="quaternionnew" class="level3">
+<h3><code>Quaternion.new</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.new</span>()</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.new</span>(x, y, z, w)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.new</span>(<span class="kw">[</span>x, y, z, w<span class="kw">]</span>)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Quaternion</span><span class="at">.new</span>(<span class="wa">x:</span> <span class="dt">Float</span>, <span class="wa">y:</span> <span class="dt">Float</span>, <span class="wa">z:</span> <span class="dt">Float</span>, <span class="wa">w:</span> <span class="dt">Float</span>)</span></code></pre></div>
+<p>Create a new <code>Quaternion</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="op_star" class="level3">
+<h3><code>#*</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> quaternion <span class="op">*</span> other</span></code></pre></div>
+<p>Calls <a href="#multiply"><code>#multiply</code></a> when called with
+an object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>, <code>#z</code>, <code>#w</code>.</p>
+<p>Calls <a href="#scale"><code>#scale</code></a> when called with a
+<code>Float</code>.</p>
+</section>
+<section id="op_plus" class="level3">
+<h3><code>#+</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> quaternion <span class="op">+</span> other</span></code></pre></div>
+<p>Calls <a href="#add"><code>#add</code></a> when called with an object
+that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>, <code>#z</code>, <code>#w</code>.</p>
+<p>Calls <a href="#add_value"><code>#add_value</code></a> when called
+with a <code>Float</code>.</p>
+</section>
+<section id="op_minus" class="level3">
+<h3><code>#-</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> quaternion <span class="op">-</span> other</span></code></pre></div>
+<p>Calls <a href="#subtract"><code>#subtract</code></a> when called with
+an object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>, <code>#z</code>, <code>#w</code>.</p>
+<p>Calls <a href="#subtract_value"><code>#subtract_value</code></a> when
+called with a <code>Float</code>.</p>
+</section>
+<section id="op_slash" class="level3">
+<h3><code>#/</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> quaternion <span class="op">/</span> other</span></code></pre></div>
+<p>Calls <a href="#divide"><code>#divide</code></a> when called with an
+object that <code>respond_to?</code> the methods <code>#x</code>,
+<code>#y</code>, <code>#z</code>, <code>#w</code>.</p>
+<p>Calls <a href="#scale"><code>#scale</code></a> with the value
+<code>1.0 / other</code> when called with a <code>Float</code>.</p>
+</section>
+<section id="add" class="level3">
+<h3><code>#add</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.add</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionadd"><code>QuaternionAdd(q1, q2)</code></a></p>
+<p>Add two quaternions</p>
+</section>
+<section id="add_bang" class="level3">
+<h3><code>#add!</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.add!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionadd"><code>QuaternionAdd(q1, q2)</code></a></p>
+<p>Add two quaternions</p>
+</section>
+<section id="add_value" class="level3">
+<h3><code>#add_value</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.add_value</span>(add)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionaddvalue"><code>QuaternionAddValue(q, add)</code></a></p>
+<p>Add quaternion and float value</p>
+</section>
+<section id="add_value_bang" class="level3">
+<h3><code>#add_value!</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.add_value!</span>(add)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionaddvalue"><code>QuaternionAddValue(q, add)</code></a></p>
+<p>Add quaternion and float value</p>
+</section>
+<section id="almost_equal_qmark" class="level3">
+<h3><code>#almost_equal?</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.almost_equal?</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionequals"><code>QuaternionEquals(p, q)</code></a></p>
+<p>Check whether two given quaternions are almost equal</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.copy</span>( other_object_with_Quaternion_getters )</span></code></pre></div>
+<p>Calls <code>#x</code>, <code>#y</code>, <code>#z</code>,
+<code>#w</code> on the given object and writes the returned values to
+the corresponding attribute on self.</p>
+</section>
+<section id="cubic_hermite_spline" class="level3">
+<h3><code>#cubic_hermite_spline</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.cubic_hermite_spline</span>(outTangent1, q2, inTangent2, t)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternioncubichermitespline"><code>QuaternionCubicHermiteSpline(q1, outTangent1, q2, inTangent2, t)</code></a></p>
+<p>Calculate quaternion cubic spline interpolation using Cubic Hermite
+Spline algorithm as described in the GLTF 2.0 specification: <a
+href="https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic">https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic</a></p>
+</section>
+<section id="divide" class="level3">
+<h3><code>#divide</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.divide</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaterniondivide"><code>QuaternionDivide(q1, q2)</code></a></p>
+<p>Divide two quaternions</p>
+</section>
+<section id="divide_bang" class="level3">
+<h3><code>#divide!</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.divide!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaterniondivide"><code>QuaternionDivide(q1, q2)</code></a></p>
+<p>Divide two quaternions</p>
+</section>
+<section id="invert" class="level3">
+<h3><code>#invert</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.invert</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternioninvert"><code>QuaternionInvert(q)</code></a></p>
+<p>Invert provided quaternion</p>
+</section>
+<section id="length" class="level3">
+<h3><code>#length</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.length</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionlength"><code>QuaternionLength(q)</code></a></p>
+<p>Computes the length of a quaternion</p>
+</section>
+<section id="lerp" class="level3">
+<h3><code>#lerp</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.lerp</span>(other, amount)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionlerp"><code>QuaternionLerp(q1, q2, amount)</code></a></p>
+<p>Calculate linear interpolation between two quaternions</p>
+</section>
+<section id="multiply" class="level3">
+<h3><code>#multiply</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.multiply</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionmultiply"><code>QuaternionMultiply(q1, q2)</code></a></p>
+<p>Calculate two quaternion multiplication</p>
+</section>
+<section id="multiply_bang" class="level3">
+<h3><code>#multiply!</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.multiply!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionmultiply"><code>QuaternionMultiply(q1, q2)</code></a></p>
+<p>Calculate two quaternion multiplication</p>
+</section>
+<section id="nlerp" class="level3">
+<h3><code>#nlerp</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.nlerp</span>(other, amount)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionnlerp"><code>QuaternionNlerp(q1, q2, amount)</code></a></p>
+<p>Calculate slerp-optimized interpolation between two quaternions</p>
+</section>
+<section id="normalize" class="level3">
+<h3><code>#normalize</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.normalize</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionnormalize"><code>QuaternionNormalize(q)</code></a></p>
+<p>Normalize provided quaternion</p>
+</section>
+<section id="normalize_bang" class="level3">
+<h3><code>#normalize!</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.normalize!</span></span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionnormalize"><code>QuaternionNormalize(q)</code></a></p>
+<p>Normalize provided quaternion</p>
+</section>
+<section id="scale" class="level3">
+<h3><code>#scale</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.scale</span>(scalar)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionscale"><code>QuaternionScale(q, mul)</code></a></p>
+<p>Scale quaternion by float value</p>
+</section>
+<section id="scale_bang" class="level3">
+<h3><code>#scale!</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.scale!</span>(scalar)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionscale"><code>QuaternionScale(q, mul)</code></a></p>
+<p>Scale quaternion by float value</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="slerp" class="level3">
+<h3><code>#slerp</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.slerp</span>(other, amount)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionslerp"><code>QuaternionSlerp(q1, q2, amount)</code></a></p>
+<p>Calculates spherical linear interpolation between two quaternions</p>
+</section>
+<section id="subtract" class="level3">
+<h3><code>#subtract</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.subtract</span>(other)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionsubtract"><code>QuaternionSubtract(q1, q2)</code></a></p>
+<p>Subtract two quaternions</p>
+</section>
+<section id="subtract_bang" class="level3">
+<h3><code>#subtract!</code></h3>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.subtract!</span>(other)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionsubtract"><code>QuaternionSubtract(q1, q2)</code></a></p>
+<p>Subtract two quaternions</p>
+</section>
+<section id="subtract_value" class="level3">
+<h3><code>#subtract_value</code></h3>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.subtract_value</span>(<span class="fu">sub</span>)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionsubtractvalue"><code>QuaternionSubtractValue(q, sub)</code></a></p>
+<p>Subtract quaternion and float value</p>
+</section>
+<section id="subtract_value_bang" class="level3">
+<h3><code>#subtract_value!</code></h3>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.subtract_value!</span>(<span class="fu">sub</span>)</span></code></pre></div>
+<ul>
+<li>Modifies self</li>
+</ul>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaternionsubtractvalue"><code>QuaternionSubtractValue(q, sub)</code></a></p>
+<p>Subtract quaternion and float value</p>
+</section>
+<section id="to_a" class="level3">
+<h3><code>#to_a</code></h3>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.to_a</span></span></code></pre></div>
+<p>Returns <code>[x, y, z, w]</code></p>
+</section>
+<section id="to_ary" class="level3">
+<h3><code>#to_ary</code></h3>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.to_ary</span></span></code></pre></div>
+<p>Alias for <a href="#to_a"><code>to_a</code></a></p>
+</section>
+<section id="to_euler" class="level3">
+<h3><code>#to_euler</code></h3>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.to_euler</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaterniontoeuler"><code>QuaternionToEuler(q)</code></a></p>
+<p>Get the Euler angles equivalent to quaternion (roll, pitch,
+yaw)<br>NOTE: Angles are returned in a Vector3 struct in radians</p>
+</section>
+<section id="to_matrix" class="level3">
+<h3><code>#to_matrix</code></h3>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.to_matrix</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaterniontomatrix"><code>QuaternionToMatrix(q)</code></a></p>
+<p>Get a matrix for a given quaternion</p>
+</section>
+<section id="to_raylib_carray" class="level3">
+<h3><code>#to_raylib_carray</code></h3>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.to_raylib_carray</span></span></code></pre></div>
+<p>Returns a <code>Raylib::CArray::Float</code> of size 4 based on
+<code>#to_a</code>.</p>
+</section>
+<section id="transform" class="level3">
+<h3><code>#transform</code></h3>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.transform</span>(mat)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raymath/Quaternion.html#quaterniontransform"><code>QuaternionTransform(q, mat)</code></a></p>
+<p>Transform a quaternion given a transformation matrix</p>
+</section>
+<section id="w" class="level3">
+<h3><code>#w</code></h3>
+<div class="sourceCode" id="cb44"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.w</span></span></code></pre></div>
+<p>Get field <code>w</code> of <code>struct Quaternion</code></p>
+</section>
+<section id="w_equals" class="level3">
+<h3><code>#w=</code></h3>
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.w</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>w</code> of <code>struct Quaternion</code> to
+<code>new_value</code></p>
+</section>
+<section id="x" class="level3">
+<h3><code>#x</code></h3>
+<div class="sourceCode" id="cb46"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.x</span></span></code></pre></div>
+<p>Get field <code>x</code> of <code>struct Quaternion</code></p>
+</section>
+<section id="x_equals" class="level3">
+<h3><code>#x=</code></h3>
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.x</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>x</code> of <code>struct Quaternion</code> to
+<code>new_value</code></p>
+</section>
+<section id="y" class="level3">
+<h3><code>#y</code></h3>
+<div class="sourceCode" id="cb48"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.y</span></span></code></pre></div>
+<p>Get field <code>y</code> of <code>struct Quaternion</code></p>
+</section>
+<section id="y_equals" class="level3">
+<h3><code>#y=</code></h3>
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.y</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>y</code> of <code>struct Quaternion</code> to
+<code>new_value</code></p>
+</section>
+<section id="z" class="level3">
+<h3><code>#z</code></h3>
+<div class="sourceCode" id="cb50"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.z</span></span></code></pre></div>
+<p>Get field <code>z</code> of <code>struct Quaternion</code></p>
+</section>
+<section id="z_equals" class="level3">
+<h3><code>#z=</code></h3>
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>quaternion<span class="at">.z</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>z</code> of <code>struct Quaternion</code> to
+<code>new_value</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

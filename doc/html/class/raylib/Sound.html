@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sound (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="sound-raylib" class="level1">
+<h1>Sound (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#soundinitialize_params"><code>initialize_params</code></a>,
+<a href="#soundload"><code>load</code></a>, <a
+href="#soundload_alias"><code>load_alias</code></a>, <a
+href="#soundload_from_wave"><code>load_from_wave</code></a>, <a
+href="#soundnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#framecount"><code>frameCount</code></a>, <a
+href="#framecount_equals"><code>frameCount=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#stream"><code>stream</code></a>, <a
+href="#stream_equals"><code>stream=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="soundinitialize_params" class="level3">
+<h3><code>Sound.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:stream, :frameCount]</code></p>
+</section>
+<section id="soundload" class="level3">
+<h3><code>Sound.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#loadsound"><code>LoadSound(fileName)</code></a></p>
+<p>Load sound from file</p>
+</section>
+<section id="soundload_alias" class="level3">
+<h3><code>Sound.load_alias</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.load_alias</span>(other_sound)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#loadsoundalias"><code>LoadSoundAlias(source)</code></a></p>
+<p>Load sound alias, new sound that shares the same sample data as the
+source sound, does not own the sound data</p>
+</section>
+<section id="soundload_from_wave" class="level3">
+<h3><code>Sound.load_from_wave</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.load_from_wave</span>(wave)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#loadsoundfromwave"><code>LoadSoundFromWave(wave)</code></a></p>
+<p>Load sound from wave data</p>
+</section>
+<section id="soundnew" class="level3">
+<h3><code>Sound.new</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.new</span>()</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.new</span>(stream, frameCount)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.new</span>(<span class="kw">[</span>stream, frameCount<span class="kw">]</span>)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Sound</span><span class="at">.new</span>(<span class="wa">stream:</span> <span class="dt">AudioStream</span>, <span class="wa">frameCount:</span> <span class="dt">UnsignedInteger</span>)</span></code></pre></div>
+<p>Create a new <code>Sound</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.copy</span>( other_object_with_Sound_getters )</span></code></pre></div>
+<p>Calls <code>#stream</code>, <code>#frameCount</code> on the given
+object and writes the returned values to the corresponding attribute on
+self.</p>
+</section>
+<section id="framecount" class="level3">
+<h3><code>#frameCount</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.frameCount</span></span></code></pre></div>
+<p>Get field <code>frameCount</code> of <code>struct Sound</code></p>
+<p>Total number of frames (considering channels)</p>
+</section>
+<section id="framecount_equals" class="level3">
+<h3><code>#frameCount=</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.frameCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>frameCount</code> of <code>struct Sound</code> to
+<code>new_value</code></p>
+<p>Total number of frames (considering channels)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="stream" class="level3">
+<h3><code>#stream</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.stream</span></span></code></pre></div>
+<p>Get field <code>stream</code> of <code>struct Sound</code></p>
+<p>Audio stream</p>
+</section>
+<section id="stream_equals" class="level3">
+<h3><code>#stream=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.stream</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>stream</code> of <code>struct Sound</code> to
+<code>new_value</code></p>
+<p>Audio stream</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#unloadsound"><code>UnloadSound(sound)</code></a></p>
+<p>Unload sound</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>sound<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/raudio.html#issoundvalid"><code>IsSoundValid(sound)</code></a></p>
+<p>Check if sound is valid (data loaded and buffers initialized)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

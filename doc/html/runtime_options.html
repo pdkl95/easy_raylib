@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Runtime Options</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="runtime-options" class="level1">
+<h1>Runtime Options</h1>
+<p>These options can be freely modified at runtime.</p>
+<section id="easyrayliboptions" class="level2">
+<h2><code>EasyRaylib::Options</code></h2>
+<section id="warn_using_noop_unload" class="level3">
+<h3><code>warn_using_noop_unload</code></h3>
+<p>When an API call ("<code>LoadFoo()</code>") allocates memory, that
+memory is immediately freed by calling the <code>UnloadFoo()</code>
+function after copying the data into e.g. a ruby array. Tracking the
+buffer would be far more complicated with little benefit.</p>
+<p>A consequence of this is that most of the <code>UnloadFoo()</code>
+functions that are just wrappers around a call to <code>free()</code>
+are now NOOPs when called from ruby.</p>
+<p>(This option only affects printing of the warning message; no other
+behavior is affected)</p>
+<p><span class="default"><span class="hdr">DEFAULT</span><span
+class="sep">:</span><span class="val">false</span></span></p>
+<section id="when-easyrayliboptionswarn_using_noop_unload--true"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.warn_using_noop_unload == true</code></h4>
+<p>A warning message is printed whenever one of these NOOP functions is
+called.</p>
+</section>
+<section id="when-easyrayliboptionswarn_using_noop_unload--false"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.warn_using_noop_unload == false</code></h4>
+<p>These functions will remain a silent NOOP.</p>
+</section>
+</section>
+<section id="warn_lost_output_without_mutable_type" class="level3">
+<h3><code>warn_lost_output_without_mutable_type</code></h3>
+<p>Some functions return information using C-style pass-by-reference,
+which is incompatible with ruby's value types. The workaround is
+wrapping the value types into an object wrapper (The
+<code>Raylib::Mutable*</code> classes). However, the original value
+types can still be used as an <em>input</em> parameter; the output value
+is skipped.</p>
+<p>(This option only affects printing of the warning message; no other
+behavior is affected)</p>
+<p><span class="default"><span class="hdr">DEFAULT</span><span
+class="sep">:</span><span class="val">false</span></span></p>
+<section
+id="when-easyrayliboptionswarn_lost_output_without_mutable_type--true"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.warn_lost_output_without_mutable_type == true</code></h4>
+<p>A warning message will be printed whenever an output value would be
+lost because a passed function parameter was a plain value type instead
+of a Mutable wrapper object.</p>
+</section>
+<section
+id="when-easyrayliboptionswarn_lost_output_without_mutable_type--false"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.warn_lost_output_without_mutable_type == false</code></h4>
+<p>When this option is false, the output value will be dropped
+silenty.</p>
+</section>
+</section>
+<section id="transform_int_0_return_into_false" class="level3">
+<h3><code>transform_int_0_return_into_false</code></h3>
+<p>Some functions (e.g. raygui controls) return a boolean status, or use
+the similar pattern of returning one of a handful of pre-defined status
+state, such as <code>[-1=ERROR, 0=VALID_FALSE, 1=VALID_TRUE]</code>. In
+traditional C this was implemenmted as returning an int. Unfortunately,
+returning any int - even 0 - is truthy in ruby, which only considers
+<code>nil</code> and <code>false</code> to be falsy..</p>
+<p><span class="default"><span class="hdr">DEFAULT</span><span
+class="sep">:</span><span class="val">true</span></span></p>
+<section
+id="when-easyrayliboptionstransform_int_0_return_into_false--true"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.transform_int_0_return_into_false == true</code></h4>
+<p>ONLY functions that return 0 as boolean are changed such their
+<code>0</code>:<code>Integer</code> return value is transformed into
+<code>false</code>:<code>FalseClass</code>, which makes direct use in
+"if" statements work properly:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>do_something() <span class="cf">if</span> <span class="dt">GuiButton</span>(<span class="op">...</span>)</span></code></pre></div>
+</section>
+<section
+id="when-easyrayliboptionstransform_int_0_return_into_false--false"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.transform_int_0_return_into_false == false</code></h4>
+<p>Functions that return 0 or 1 as a boolean simply return the int
+unchanged.</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>do_something() <span class="cf">if</span> <span class="dt">GuiButton</span>(<span class="op">...</span>) <span class="op">!=</span> <span class="dv">0</span></span></code></pre></div>
+</section>
+</section>
+<section id="carray_inspect_preview_length" class="level3">
+<h3><code>carray_inspect_preview_length</code></h3>
+<p>Number of array elements to show in the string returned from
+<code>CArray#inspect</code>.</p>
+<p><span class="default"><span class="hdr">DEFAULT</span><span
+class="sep">:</span><span class="val">4</span></span></p>
+<section id="when-easyrayliboptionscarray_inspect_preview_length--0"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.carray_inspect_preview_length &lt; 0</code></h4>
+<p>Disable length limit - the entire CArray will be shown.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">EasyRaylib</span><span class="op">::</span><span class="dt">Options</span><span class="at">.carray_inspect_preview_length</span> <span class="op">=</span> <span class="op">-</span><span class="dv">1</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create</span>(<span class="dv">5</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=5 flags=DATA_VALID,FREE_DATA [0.0, 0.0, 0.0, 0.0, 0.0]&gt;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create</span>(<span class="dv">8</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=8 flags=DATA_VALID,FREE_DATA [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]&gt;</span></span></code></pre></div>
+</section>
+<section id="when-easyrayliboptionscarray_inspect_preview_length--0-1"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.carray_inspect_preview_length == 0</code></h4>
+<p>Disables showing the contents of the CArray.</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">EasyRaylib</span><span class="op">::</span><span class="dt">Options</span><span class="at">.carray_inspect_preview_length</span> <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create</span>(<span class="dv">5</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=5 flags=DATA_VALID,FREE_DATA&gt;</span></span></code></pre></div>
+</section>
+<section id="when-easyrayliboptionscarray_inspect_preview_length--0-2"
+class="level4">
+<h4><span class="optwhen">When</span>
+<code>EasyRaylib::Options.carray_inspect_preview_length &gt; 0</code></h4>
+<p>Limit the array element preview to that many items.</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">EasyRaylib</span><span class="op">::</span><span class="dt">Options</span><span class="at">.carray_inspect_preview_length</span> <span class="op">=</span> <span class="dv">4</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create</span>(<span class="dv">4</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=4 flags=DATA_VALID,FREE_DATA [0.0, 0.0, 0.0, 0.0]&gt;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create</span>(<span class="dv">5</span>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=5 flags=DATA_VALID,FREE_DATA [0.0, 0.0, 0.0, 0.0, ...]&gt;</span></span></code></pre></div>
+</section>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

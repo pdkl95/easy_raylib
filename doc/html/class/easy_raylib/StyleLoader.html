@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>StyleLoader (easy_raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="styleloader-easy_raylib" class="level1">
+<h1>StyleLoader (easy_raylib)</h1>
+<p>Load <code>.rgs</code> style files.</p>
+<p><code>StyleLoader</code> is not automatically loaded. Use this
+<code>require</code> Before using it.</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">require</span> <span class="vs">&#39;easy_raylib/style_loader&#39;</span></span></code></pre></div>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#styleloadercurrentstyle"><code>currentStyle</code></a>, <a
+href="#styleloaderdefault_style"><code>default_style</code></a>, <a
+href="#styleloaderload_rgs"><code>load_rgs</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#load_bang"><code>load!</code></a>, <a
+href="#name"><code>name</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="styleloadercurrentstyle" class="level3">
+<h3><code>StyleLoader.currentStyle</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">StyleLoader</span><span class="at">.currentStyle</span></span></code></pre></div>
+<p>Returns the most recently loaded style.</p>
+</section>
+<section id="styleloaderdefault_style" class="level3">
+<h3><code>StyleLoader.default_style</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">StyleLoader</span><span class="at">.default_style</span></span></code></pre></div>
+<p>Returns a <code>StyleLoader</code> that loads the raygui default
+style.</p>
+</section>
+<section id="styleloaderload_rgs" class="level3">
+<h3><code>StyleLoader.load_rgs</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">StyleLoader</span><span class="at">.load_rgs</span>(path, name)</span></code></pre></div>
+<p>Returns a <code>StyleLoader</code> with the given <code>name</code>
+that loads the <code>.rgs</code> file at <code>path</code>.</p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="load_bang" class="level3">
+<h3><code>#load!</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>styleloader<span class="at">.load!</span></span></code></pre></div>
+<p>Loads the style. Sets <a
+href="#styleloadercurrentstyle"><code>EasyRylib.currentStyle</code></a>
+to this style after loading.</p>
+</section>
+<section id="name" class="level3">
+<h3><code>#name</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>styleloader<span class="at">.name</span></span></code></pre></div>
+<p>Returns the name of the style.</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AutomationEvent (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="automationevent-raylib" class="level1">
+<h1>AutomationEvent (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#automationeventinitialize_params"><code>initialize_params</code></a>,
+<a href="#automationeventnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#frame"><code>frame</code></a>, <a
+href="#frame_equals"><code>frame=</code></a>, <a
+href="#params"><code>params</code></a>, <a
+href="#params_equals"><code>params=</code></a>, <a
+href="#set"><code>set</code></a>, <a href="#type"><code>type</code></a>,
+<a href="#type_equals"><code>type=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="automationeventinitialize_params" class="level3">
+<h3><code>AutomationEvent.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AutomationEvent</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:frame, :type, :params]</code></p>
+</section>
+<section id="automationeventnew" class="level3">
+<h3><code>AutomationEvent.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">AutomationEvent</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">AutomationEvent</span><span class="at">.new</span>(frame, type, params)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">AutomationEvent</span><span class="at">.new</span>(<span class="kw">[</span>frame, type, params<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">AutomationEvent</span><span class="at">.new</span>(<span class="wa">frame:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">type:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">params:</span> <span class="dt">Integer</span><span class="kw">[</span><span class="dv">4</span><span class="kw">]</span>)</span></code></pre></div>
+<p>Create a new <code>AutomationEvent</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.copy</span>( other_object_with_AutomationEvent_getters )</span></code></pre></div>
+<p>Calls <code>#frame</code>, <code>#type</code>, <code>#params</code>
+on the given object and writes the returned values to the corresponding
+attribute on self.</p>
+</section>
+<section id="frame" class="level3">
+<h3><code>#frame</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.frame</span></span></code></pre></div>
+<p>Get field <code>frame</code> of
+<code>struct AutomationEvent</code></p>
+<p>Event frame</p>
+</section>
+<section id="frame_equals" class="level3">
+<h3><code>#frame=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.frame</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>frame</code> of <code>struct AutomationEvent</code>
+to <code>new_value</code></p>
+<p>Event frame</p>
+</section>
+<section id="params" class="level3">
+<h3><code>#params</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.params</span></span></code></pre></div>
+<p>Get field <code>params</code> of
+<code>struct AutomationEvent</code></p>
+<p>Event parameters (if required)</p>
+</section>
+<section id="params_equals" class="level3">
+<h3><code>#params=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.params</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>params</code> of <code>struct AutomationEvent</code>
+to <code>new_value</code></p>
+<p>Event parameters (if required)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="type" class="level3">
+<h3><code>#type</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.type</span></span></code></pre></div>
+<p>Get field <code>type</code> of
+<code>struct AutomationEvent</code></p>
+<p>Event type (AutomationEventType)</p>
+</section>
+<section id="type_equals" class="level3">
+<h3><code>#type=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>automationevent<span class="at">.type</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>type</code> of <code>struct AutomationEvent</code> to
+<code>new_value</code></p>
+<p>Event type (AutomationEventType)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>C Arrays</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="c-arrays" class="level1">
+<h1>C Arrays</h1>
+<section id="why-is-this-necessary" class="level2">
+<h2>Why Is This Necessary</h2>
+<p>Many raylib api functions and structs involve C-style arrays</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">typedef</span> <span class="kw">struct</span> Font <span class="op">{</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">/* ... */</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    Rectangle <span class="op">*</span>recs<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    GlyphInfo <span class="op">*</span>glyphs<span class="op">;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="op">}</span> Font<span class="op">;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">/* &#39;codepoints&#39; is expecting an int-array; specifically it is</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">   expecting a pointer to a memory region that extends to at least</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">   (codepoints + (sizeof(int) * codepointCount), formatted as</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">   a contiguous sequence of codepointCount int valuess. */</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a> <span class="dt">void</span> DrawTextCodepoints<span class="op">(</span>Font font<span class="op">,</span> <span class="dt">const</span> <span class="dt">int</span> <span class="op">*</span>codepoints<span class="op">,</span> <span class="dt">int</span> codepointCount<span class="op">,</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>                         Vector2 position<span class="op">,</span> <span class="dt">float</span> fontSize<span class="op">,</span> <span class="dt">float</span> spacing<span class="op">,</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>                         Color tint<span class="op">);</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">/* same thing, but this time our array items are sizeof(Matrix) */</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawMeshInstanced<span class="op">(</span>Mesh mesh<span class="op">,</span> Material material<span class="op">,</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>                       <span class="dt">const</span> Matrix <span class="op">*</span>transforms<span class="op">,</span> <span class="dt">int</span> instances<span class="op">);</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="co">/* returns an allocated memory region</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">   (sizeof(ModelAnimation) * animCount) bytes long. */</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>ModelAnimation <span class="op">*</span>LoadModelAnimations<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span>fileName<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span>animCount<span class="op">);</span></span></code></pre></div>
+<p>This requires translation from standard ruby type (Array is always an
+array of <code>VALUE</code>s, regardless of the actual type those
+<code>VALUE</code>s.</p>
+</section>
+<section id="raylibcarray" class="level2">
+<h2>Raylib::CArray</h2>
+<p>To assist in handling C-style arrays, this gem implements
+<code>Raylib::CArray</code>, a typed array wrapper class that hold
+arrays items with a known number of items that are all a specified type.
+Do not use <code>Raylib::CArray</code> drectly. Instead, use the defined
+type CArray classes:</p>
+<section id="carray-types" class="level3">
+<h3>CArray Types</h3>
+<ul>
+<li><code>Raylib::CArray::AutomationEvent</code></li>
+<li><code>Raylib::CArray::BoneInfo</code></li>
+<li><code>Raylib::CArray::Color</code></li>
+<li><code>Raylib::CArray::Float</code></li>
+<li><code>Raylib::CArray::GlyphInfo</code></li>
+<li><code>Raylib::CArray::Image</code></li>
+<li><code>Raylib::CArray::Int</code></li>
+<li><code>Raylib::CArray::Material</code></li>
+<li><code>Raylib::CArray::MaterialMap</code></li>
+<li><code>Raylib::CArray::Matrix</code></li>
+<li><code>Raylib::CArray::Mesh</code></li>
+<li><code>Raylib::CArray::ModelAnimation</code></li>
+<li><code>Raylib::CArray::Quaternion</code></li>
+<li><code>Raylib::CArray::Rectangle</code></li>
+<li><code>Raylib::CArray::Short</code></li>
+<li><code>Raylib::CArray::Transform</code></li>
+<li><code>Raylib::CArray::UnsignedChar</code></li>
+<li><code>Raylib::CArray::UnsignedInt</code></li>
+<li><code>Raylib::CArray::UnsignedShort</code></li>
+<li><code>Raylib::CArray::Vector2</code></li>
+<li><code>Raylib::CArray::Vector3</code></li>
+<li><code>Raylib::CArray::Vector4</code></li>
+<li><code>Raylib::CArray::Void</code></li>
+<li><code>Raylib::CArray::RLDrawCall</code></li>
+<li><code>Raylib::CArray::RLVertexBuffer</code></li>
+</ul>
+</section>
+</section>
+<section id="creating-a-carray" class="level2">
+<h2>Creating a CArray</h2>
+<section id="carraytypecreate_with_lengthlength" class="level3">
+<h3><code>CArray::&lt;type&gt;.create_with_length(length)</code></h3>
+<p>Creates an <em>uninitialized</em> CArray <code>length</code> items in
+length. You are responsible for initializing the individual items in the
+array.</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create_with_length</span>(<span class="dv">4</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=4 flags=DATA_VALID,FREE_DATA [0.0, 0.0, 0.0, 0.0]&gt;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>carray<span class="kw">[</span><span class="dv">0</span><span class="kw">]</span> <span class="op">=</span> <span class="fl">1.0</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>carray<span class="kw">[</span><span class="dv">1</span><span class="kw">]</span> <span class="op">=</span> <span class="fl">2.0</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>carray<span class="kw">[</span><span class="dv">2</span><span class="kw">]</span> <span class="op">=</span> <span class="fl">3.0</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>carray<span class="kw">[</span><span class="dv">3</span><span class="kw">]</span> <span class="op">=</span> <span class="fl">4.0</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>carray</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=4 flags=DATA_VALID,FREE_DATA [1.0, 2.0, 3.0, 4.0]&gt;</span></span></code></pre></div>
+<p>If a block is passed, each item and its index will be yielded. The
+block should return the yeilded object (or any object of the same
+class), which will be copieds into the CArray.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Vector2</span><span class="at">.create_with_length</span>(<span class="dv">4</span>) <span class="cf">do</span> <span class="op">|</span>vec,i<span class="op">|</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  vec<span class="at">.x</span> <span class="op">=</span> i</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  vec<span class="at">.y</span> <span class="op">=</span> i <span class="op">*</span> <span class="dv">2</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  vec</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>carray<span class="at">.map</span>(<span class="op">&amp;</span><span class="wa">:to_a</span>)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">#  [[0.0, 0.0], [1.0, 2.0], [2.0, 4.0], [3.0, 6.0]]</span></span></code></pre></div>
+</section>
+<section id="carraytypecreate_from_binary_stringstring" class="level3">
+<h3><code>CArray::&lt;type&gt;.create_from_binary_string(string)</code></h3>
+<p>Creates a CArray that is, in memory, an exact copy of the given
+binary string. The string <em>must</em> be an integer multiple of the
+size of one element. The element size for each type of CArray is
+available in
+<code>Raylib::CArray::&lt;type&gt;::ELEMENT_SIZE</code>.</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="op">::</span><span class="cn">ELEMENT_SIZE</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">#  4</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>float_array <span class="op">=</span> <span class="kw">[</span><span class="fl">1.0</span>, <span class="fl">2.0</span>, <span class="fl">3.0</span>, <span class="fl">4.0</span><span class="kw">]</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>float_data <span class="op">=</span> float_array<span class="at">.pack</span>(<span class="vs">&#39;f*&#39;</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">#  &quot;\x00\x00\x80?\x00\x00\x00@\x00\x00@@\x00\x00\x80@&quot;</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>float_array<span class="at">.length</span> <span class="op">*</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="op">::</span><span class="cn">ELEMENT_SIZE</span> <span class="op">==</span> float_data<span class="at">.bytesize</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">#  true</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create_from_binary_string</span>(b<span class="at">.binary_string</span>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=4 flags=DATA_VALID,FREE_DATA [1.0, 2.0, 3.0, 4.0]&gt;</span></span></code></pre></div>
+<p>Any raylib struct object can be passed, which will be interpreted as
+a binary string. This is a side effect of functions being able to
+extract <a href="data_pointers.html#any-raylib-struct">pointers to
+raylib structs</a>. In this example,
+<code>.create_from_binary_string</code> gets a <code>void</code> pointer
+to the underlying <code>struct Vector4</code> directly.</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>vec4 <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">Vector4</span><span class="at">.new</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>,<span class="dv">4</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::Vector4 x=1.0 y=2.0 z=3.0 w=4.0&gt;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Float</span><span class="at">.create_from_binary_string</span>(vec4)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Float count=4 flags=DATA_VALID,FREE_DATA [1.0, 2.0, 3.0, 4.0]&gt;</span></span></code></pre></div>
+<p>A block can be passed, see <a
+href="#carraytypecreate_with_lengthlength"><code>create_with_length</code></a>.</p>
+</section>
+<section id="carraytypecreate_from_arrayarray" class="level3">
+<h3><code>CArray::&lt;type&gt;.create_from_array(array)</code></h3>
+<p>Creates a CArray with the same length as the given Array, and the
+contents copied from the given Array's items. All of the items in the
+Array should be of the same type as the CArray being created.</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>ruby_array <span class="op">=</span> <span class="kw">[</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>, <span class="dv">4</span><span class="kw">]</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> <span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Int</span><span class="at">.create_from_array</span>(ruby_array)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Int count=4 flags=DATA_VALID,FREE_DATA [1, 2, 3, 4]&gt;</span></span></code></pre></div>
+<p>A block can be passed, see <a
+href="#carraytypecreate_with_lengthlength"><code>create_with_length</code></a>.</p>
+</section>
+<section id="carraytypecreate" class="level3">
+<h3><code>CArray::&lt;type&gt;.create</code></h3>
+<p>Convenience method that dispatches to <code>.create_*</code> based on
+the type of the object:</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="cf">case</span> arg</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="cf">when</span> <span class="dt">Array</span>  <span class="cf">then</span> create_from_array(arg)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="cf">when</span> <span class="dt">String</span> <span class="cf">then</span> create_from_binary_string(arg)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="cf">else</span>             create_with_length(arg)</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span></code></pre></div>
+<p>A block can be passed, see <a
+href="#carraytypecreate_with_lengthlength"><code>create_with_length</code></a>.</p>
+</section>
+<section id="arrayto_raylib_carray" class="level3">
+<h3><code>Array#to_raylib_carray</code></h3>
+<p>Calling <code>#to_raylib_carray</code> on an Array will return a
+CArray with the same contents as the original Array. The CArray subclass
+is inferred from the class of the first element of the array. The
+mapping is available in <code>Raylib::CArray::CLASS_MAP</code>.</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>ruby_array <span class="op">=</span> <span class="kw">[</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>, <span class="dv">4</span><span class="kw">]</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>carray <span class="op">=</span> ruby_array<span class="at">.to_raylib_carray</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  #&lt;Raylib::CArray::Int count=4 flags=DATA_VALID,FREE_DATA [1, 2, 3, 4]&gt;</span></span></code></pre></div>
+<p>This is equivalent to</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="op">::</span><span class="dt">CArray</span><span class="op">::</span><span class="dt">Int</span><span class="at">.create_from_array</span>(ruby_array)</span></code></pre></div>
+<section id="carrayclass_map" class="level4">
+<h4><code>CArray::CLASS_MAP</code></h4>
+<table>
+<thead>
+<tr>
+<th>Item Class</th>
+<th>Created CArray Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Integer</code></td>
+<td><code>CArray::Int</code></td>
+</tr>
+<tr>
+<td><code>Float</code></td>
+<td><code>CArray::Float</code></td>
+</tr>
+<tr>
+<td><code>Rectangle</code></td>
+<td><code>CArray::Rectangle</code></td>
+</tr>
+<tr>
+<td><code>Vector2</code></td>
+<td><code>CArray::Vector2</code></td>
+</tr>
+<tr>
+<td><code>Vector3</code></td>
+<td><code>CArray::Vector3</code></td>
+</tr>
+<tr>
+<td><code>Vector4</code></td>
+<td><code>CArray::Vector4</code></td>
+</tr>
+<tr>
+<td><code>Matrix</code></td>
+<td><code>CArray::Matrix</code></td>
+</tr>
+<tr>
+<td><code>Quaternion</code></td>
+<td><code>CArray::Quaternion</code></td>
+</tr>
+<tr>
+<td><code>Color</code></td>
+<td><code>CArray::Color</code></td>
+</tr>
+<tr>
+<td><code>Image</code></td>
+<td><code>CArray::Image</code></td>
+</tr>
+<tr>
+<td><code>GlyphInfo</code></td>
+<td><code>CArray::GlyphInfo</code></td>
+</tr>
+<tr>
+<td><code>BoneInfo</code></td>
+<td><code>CArray::BoneInfo</code></td>
+</tr>
+<tr>
+<td><code>Mesh</code></td>
+<td><code>CArray::Mesh</code></td>
+</tr>
+<tr>
+<td><code>Material</code></td>
+<td><code>CArray::Material</code></td>
+</tr>
+<tr>
+<td><code>MaterialMap</code></td>
+<td><code>CArray::MaterialMap</code></td>
+</tr>
+<tr>
+<td><code>ModelAnimation</code></td>
+<td><code>CArray::ModelAnimation</code></td>
+</tr>
+<tr>
+<td><code>Transform</code></td>
+<td><code>CArray::Transform</code></td>
+</tr>
+<tr>
+<td><code>AutomationEvent</code></td>
+<td><code>CArray::AutomationEvent</code></td>
+</tr>
+<tr>
+<td><code>RLVertexBuffer</code></td>
+<td><code>CArray::RLVertexBuffer</code></td>
+</tr>
+<tr>
+<td><code>RLDrawCall</code></td>
+<td><code>CArray::RLDrawCall</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="automatic-array-conversion" class="level3">
+<h3>Automatic Array Conversion</h3>
+<p>Some functions require a CArray, but will automatically call
+<code>#to_raylib_carray</code> on the received object if then called
+with anything other than a CArray.</p>
+<div class="note">
+<div class="title">
+<p>Note</p>
+</div>
+<p>Currently the only class extended with <code>#to_raylib_carray</code>
+is <code>Array</code>.</p>
+</div>
+<p>When these functions receive an object that is <em>not</em> a CArray
+and does <em>not</em> <code>respond_to? :to_raylib_carray</code>, an
+<code>Raylib::ExpectedCArrayError</code> exception will be raised.</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

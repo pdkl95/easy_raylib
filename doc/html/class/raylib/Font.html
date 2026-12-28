@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Font (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="font-raylib" class="level1">
+<h1>Font (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#fontinitialize_params"><code>initialize_params</code></a>,
+<a href="#fontload"><code>load</code></a>, <a
+href="#fontload_from_image"><code>load_from_image</code></a>, <a
+href="#fontnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#basesize"><code>baseSize</code></a>, <a
+href="#basesize_equals"><code>baseSize=</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#get_glyph_atlas_rec"><code>get_glyph_atlas_rec</code></a>, <a
+href="#get_glyph_index"><code>get_glyph_index</code></a>, <a
+href="#get_glyph_info"><code>get_glyph_info</code></a>, <a
+href="#glyphcount"><code>glyphCount</code></a>, <a
+href="#glyphcount_equals"><code>glyphCount=</code></a>, <a
+href="#glyphpadding"><code>glyphPadding</code></a>, <a
+href="#glyphpadding_equals"><code>glyphPadding=</code></a>, <a
+href="#glyphs"><code>glyphs</code></a>, <a
+href="#glyphs_equals"><code>glyphs=</code></a>, <a
+href="#measure_text"><code>measure_text</code></a>, <a
+href="#recs"><code>recs</code></a>, <a
+href="#recs_equals"><code>recs=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#texture"><code>texture</code></a>, <a
+href="#texture_equals"><code>texture=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="fontinitialize_params" class="level3">
+<h3><code>Font.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:baseSize, :glyphCount, :glyphPadding, :texture, :recs, :glyphs]</code></p>
+</section>
+<section id="fontload" class="level3">
+<h3><code>Font.load</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.load</span>(filename)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#loadfont"><code>LoadFont(fileName)</code></a></p>
+<p>Load font from file into GPU memory (VRAM)</p>
+</section>
+<section id="fontload_from_image" class="level3">
+<h3><code>Font.load_from_image</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.load_from_image</span>(image, key, firstChar)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#loadfontfromimage"><code>LoadFontFromImage(image, key, firstChar)</code></a></p>
+<p>Load font from Image (XNA style)</p>
+</section>
+<section id="fontnew" class="level3">
+<h3><code>Font.new</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.new</span>()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.new</span>(baseSize, glyphCount, glyphPadding, texture, recs, glyphs)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.new</span>(<span class="kw">[</span>baseSize, glyphCount, glyphPadding, texture, recs, glyphs<span class="kw">]</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Font</span><span class="at">.new</span>(<span class="wa">baseSize:</span> <span class="dt">Integer</span>, <span class="wa">glyphCount:</span> <span class="dt">Integer</span>, <span class="wa">glyphPadding:</span> <span class="dt">Integer</span>, <span class="wa">texture:</span> <span class="dt">Texture2D</span>, <span class="wa">recs:</span> <span class="dt">Rectangle</span><span class="kw">[]</span>, <span class="wa">glyphs:</span> <span class="dt">GlyphInfo</span><span class="kw">[]</span>)</span></code></pre></div>
+<p>Create a new <code>Font</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="basesize" class="level3">
+<h3><code>#baseSize</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.baseSize</span></span></code></pre></div>
+<p>Get field <code>baseSize</code> of <code>struct Font</code></p>
+<p>Base size (default chars height)</p>
+</section>
+<section id="basesize_equals" class="level3">
+<h3><code>#baseSize=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.baseSize</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>baseSize</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Base size (default chars height)</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.copy</span>( other_object_with_Font_getters )</span></code></pre></div>
+<p>Calls <code>#baseSize</code>, <code>#glyphCount</code>,
+<code>#glyphPadding</code>, <code>#texture</code>, <code>#recs</code>,
+<code>#glyphs</code> on the given object and writes the returned values
+to the corresponding attribute on self.</p>
+</section>
+<section id="get_glyph_atlas_rec" class="level3">
+<h3><code>#get_glyph_atlas_rec</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.get_glyph_atlas_rec</span>(codepoint)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#getglyphatlasrec"><code>GetGlyphAtlasRec(font, codepoint)</code></a></p>
+<p>Get glyph rectangle in font atlas for a codepoint (unicode
+character), fallback to '?' if not found</p>
+</section>
+<section id="get_glyph_index" class="level3">
+<h3><code>#get_glyph_index</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.get_glyph_index</span>(codepoint)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#getglyphindex"><code>GetGlyphIndex(font, codepoint)</code></a></p>
+<p>Get glyph index position in font for a codepoint (unicode character),
+fallback to '?' if not found</p>
+</section>
+<section id="get_glyph_info" class="level3">
+<h3><code>#get_glyph_info</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.get_glyph_info</span>(codepoint)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#getglyphinfo"><code>GetGlyphInfo(font, codepoint)</code></a></p>
+<p>Get glyph font info data for a codepoint (unicode character),
+fallback to '?' if not found</p>
+</section>
+<section id="glyphcount" class="level3">
+<h3><code>#glyphCount</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphCount</span></span></code></pre></div>
+<p>Get field <code>glyphCount</code> of <code>struct Font</code></p>
+<p>Number of glyph characters</p>
+</section>
+<section id="glyphcount_equals" class="level3">
+<h3><code>#glyphCount=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>glyphCount</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Number of glyph characters</p>
+</section>
+<section id="glyphpadding" class="level3">
+<h3><code>#glyphPadding</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphPadding</span></span></code></pre></div>
+<p>Get field <code>glyphPadding</code> of <code>struct Font</code></p>
+<p>Padding around the glyph characters</p>
+</section>
+<section id="glyphpadding_equals" class="level3">
+<h3><code>#glyphPadding=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphPadding</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>glyphPadding</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Padding around the glyph characters</p>
+</section>
+<section id="glyphs" class="level3">
+<h3><code>#glyphs</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphs</span></span></code></pre></div>
+<p>Get field <code>glyphs</code> of <code>struct Font</code></p>
+<p>Glyphs info data</p>
+</section>
+<section id="glyphs_equals" class="level3">
+<h3><code>#glyphs=</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.glyphs</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>glyphs</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Glyphs info data</p>
+</section>
+<section id="measure_text" class="level3">
+<h3><code>#measure_text</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.measure_text</span>(text, fontSize, spacing)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#measuretextex"><code>MeasureTextEx(font, text, fontSize, spacing)</code></a></p>
+<p>Measure string size for Font</p>
+</section>
+<section id="recs" class="level3">
+<h3><code>#recs</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.recs</span></span></code></pre></div>
+<p>Get field <code>recs</code> of <code>struct Font</code></p>
+<p>Rectangles in texture for the glyphs</p>
+</section>
+<section id="recs_equals" class="level3">
+<h3><code>#recs=</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.recs</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>recs</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Rectangles in texture for the glyphs</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="texture" class="level3">
+<h3><code>#texture</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.texture</span></span></code></pre></div>
+<p>Get field <code>texture</code> of <code>struct Font</code></p>
+<p>Texture atlas containing the glyphs</p>
+</section>
+<section id="texture_equals" class="level3">
+<h3><code>#texture=</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.texture</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>texture</code> of <code>struct Font</code> to
+<code>new_value</code></p>
+<p>Texture atlas containing the glyphs</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#unloadfont"><code>UnloadFont(font)</code></a></p>
+<p>Unload font from GPU memory (VRAM)</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>font<span class="at">.valid?</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtext.html#isfontvalid"><code>IsFontValid(font)</code></a></p>
+<p>Check if font is valid (font data loaded, WARNING: GPU texture not
+checked)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

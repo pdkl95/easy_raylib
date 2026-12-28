@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Data Pointer</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="data-pointer" class="level1">
+<h1>Data Pointer</h1>
+<p>Some functions in raylib accept a pointer to a block of data. For
+example, "data" in <code>CompressData()</code>:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span>CompressData<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span>data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span>compDataSize<span class="op">);</span></span></code></pre></div>
+<p>easy_raylib accepts several different data types from which a pointer
+can be extracted.</p>
+<section id="types-usable-as-data-pointers" class="level2">
+<h2>Types Usable As Data Pointers</h2>
+<section id="string" class="level3">
+<h3>String</h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>pngdata <span class="op">=</span> <span class="dt">File</span><span class="at">.read</span>(<span class="st">&quot;foo.png&quot;</span>)  <span class="co"># or from some other source</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>image <span class="op">=</span> <span class="dt">LoadImageFromMemory</span>(<span class="st">&quot;.png&quot;</span>, pngdata, pngdata<span class="at">.bytesize</span>)</span></code></pre></div>
+</section>
+<section id="carray" class="level3">
+<h3>CArray</h3>
+<p>A <a href="c_arrays.html">CArray</a> already is a C-style packed
+array. Passing a CArray to any function requiring a data pointer will
+pass a pointer to the underlying data.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>arr <span class="op">=</span> <span class="dt">CArray</span><span class="op">::</span><span class="dt">Vector2</span><span class="at">.create</span>(<span class="dv">64</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>comp_arr <span class="op">=</span> <span class="dt">CompressData</span>(arr, arr<span class="at">.bytesize</span>, <span class="dv">nil</span>)</span></code></pre></div>
+<p><code>CArray#slice</code> can be used to get a direct pointer to a
+later element of the array:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>arr_segment <span class="op">=</span> arr<span class="at">.slice</span>(<span class="dv">10</span>, <span class="dv">20</span>)  <span class="co"># arr[10] -&gt; arr[29]</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>comp_arr <span class="op">=</span> <span class="dt">CompressData</span>(arr_segment, arr_segment<span class="at">.bytesize</span>, <span class="dv">nil</span>)</span></code></pre></div>
+</section>
+<section id="any-raylib-struct" class="level3">
+<h3>Any Raylib Struct</h3>
+<p>Passing any raylib struct to a function requiring a dats pointer
+passes a pointer to the struct.</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dt">Vector4</span><span class="at">.new</span>(<span class="fl">1.1</span>, <span class="fl">2.2</span>, <span class="fl">3.3</span>, <span class="fl">4.4</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>sha1 <span class="op">=</span> <span class="dt">ComputeSHA1</span>(v, v<span class="at">.bytesize</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">p</span> sha1   <span class="co"># -&gt;  &quot;J\x96E\x13p\xCE&gt;\x15\nPe\xFDa\xAD\xB4\xC5[bt\xE5&quot;</span></span></code></pre></div>
+<div class="note">
+<div class="title">
+<p>Note</p>
+</div>
+<p>All raylib objects support `#bytesize``, which returns the size of
+the struct in bytes.</p>
+</div>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

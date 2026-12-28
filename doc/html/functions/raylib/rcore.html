@@ -1,0 +1,2692 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raylib Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raylib-functions" class="level1">
+<h1>raylib Functions</h1>
+<section id="rcore" class="level2">
+<h2>rcore</h2>
+<section id="initwindow" class="level3">
+<h3><code>InitWindow</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">InitWindow</span>(width, height, title)</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> InitWindow<span class="op">(</span><span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> title<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Initialize window and OpenGL context</p>
+</section>
+<section id="closewindow" class="level3">
+<h3><code>CloseWindow</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CloseWindow</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CloseWindow<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Close window and unload OpenGL context</p>
+</section>
+<section id="windowshouldclose" class="level3">
+<h3><code>WindowShouldClose</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">WindowShouldClose</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> WindowShouldClose<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if application should close (KEY_ESCAPE pressed or windows
+close icon clicked)</p>
+</section>
+<section id="iswindowready" class="level3">
+<h3><code>IsWindowReady</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowReady</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowReady<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window has been initialized successfully</p>
+</section>
+<section id="iswindowfullscreen" class="level3">
+<h3><code>IsWindowFullscreen</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowFullscreen</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowFullscreen<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window is currently fullscreen</p>
+</section>
+<section id="iswindowhidden" class="level3">
+<h3><code>IsWindowHidden</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowHidden</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowHidden<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window is currently hidden</p>
+</section>
+<section id="iswindowminimized" class="level3">
+<h3><code>IsWindowMinimized</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowMinimized</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowMinimized<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window is currently minimized</p>
+</section>
+<section id="iswindowmaximized" class="level3">
+<h3><code>IsWindowMaximized</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowMaximized</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowMaximized<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window is currently maximized</p>
+</section>
+<section id="iswindowfocused" class="level3">
+<h3><code>IsWindowFocused</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowFocused</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowFocused<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window is currently focused</p>
+</section>
+<section id="iswindowresized" class="level3">
+<h3><code>IsWindowResized</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowResized</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowResized<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if window has been resized last frame</p>
+</section>
+<section id="iswindowstate" class="level3">
+<h3><code>IsWindowState</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsWindowState</span>(flag)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsWindowState<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> flag<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if one specific window flag is enabled</p>
+</section>
+<section id="setwindowstate" class="level3">
+<h3><code>SetWindowState</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowState</span>(flags)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowState<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> flags<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window configuration state using flags</p>
+</section>
+<section id="clearwindowstate" class="level3">
+<h3><code>ClearWindowState</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ClearWindowState</span>(flags)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> ClearWindowState<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> flags<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Clear window configuration state flags</p>
+</section>
+<section id="togglefullscreen" class="level3">
+<h3><code>ToggleFullscreen</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ToggleFullscreen</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> ToggleFullscreen<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Toggle window state: fullscreen/windowed, resizes monitor to match
+window resolution</p>
+</section>
+<section id="toggleborderlesswindowed" class="level3">
+<h3><code>ToggleBorderlessWindowed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ToggleBorderlessWindowed</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> ToggleBorderlessWindowed<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Toggle window state: borderless windowed, resizes window to match
+monitor resolution</p>
+</section>
+<section id="maximizewindow" class="level3">
+<h3><code>MaximizeWindow</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MaximizeWindow</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> MaximizeWindow<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Set window state: maximized, if resizable</p>
+</section>
+<section id="minimizewindow" class="level3">
+<h3><code>MinimizeWindow</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MinimizeWindow</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> MinimizeWindow<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Set window state: minimized, if resizable</p>
+</section>
+<section id="restorewindow" class="level3">
+<h3><code>RestoreWindow</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">RestoreWindow</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> RestoreWindow<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Restore window from being minimized/maximized</p>
+</section>
+<section id="setwindowicon" class="level3">
+<h3><code>SetWindowIcon</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowIcon</span>(image)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowIcon<span class="op">(</span>Image image<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set icon for window (single image, RGBA 32bit)</p>
+</section>
+<section id="setwindowicons" class="level3">
+<h3><code>SetWindowIcons</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowIcons</span>(images, count)</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowIcons<span class="op">(</span>Image <span class="op">*</span> images<span class="op">,</span> <span class="dt">int</span> count<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>images</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>images</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Set icon for window (multiple images, RGBA 32bit)</p>
+</section>
+<section id="setwindowtitle" class="level3">
+<h3><code>SetWindowTitle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowTitle</span>(title)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowTitle<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> title<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set title for window</p>
+</section>
+<section id="setwindowposition" class="level3">
+<h3><code>SetWindowPosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowPosition</span>(x, y)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowPosition<span class="op">(</span><span class="dt">int</span> x<span class="op">,</span> <span class="dt">int</span> y<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window position on screen</p>
+</section>
+<section id="setwindowmonitor" class="level3">
+<h3><code>SetWindowMonitor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowMonitor</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowMonitor<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set monitor for the current window</p>
+</section>
+<section id="setwindowminsize" class="level3">
+<h3><code>SetWindowMinSize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowMinSize</span>(width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb48"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowMinSize<span class="op">(</span><span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window minimum dimensions (for FLAG_WINDOW_RESIZABLE)</p>
+</section>
+<section id="setwindowmaxsize" class="level3">
+<h3><code>SetWindowMaxSize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowMaxSize</span>(width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb50"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowMaxSize<span class="op">(</span><span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window maximum dimensions (for FLAG_WINDOW_RESIZABLE)</p>
+</section>
+<section id="setwindowsize" class="level3">
+<h3><code>SetWindowSize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowSize</span>(width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb52"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowSize<span class="op">(</span><span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window dimensions</p>
+</section>
+<section id="setwindowopacity" class="level3">
+<h3><code>SetWindowOpacity</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowOpacity</span>(opacity)</span></code></pre></div>
+<div class="sourceCode" id="cb54"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowOpacity<span class="op">(</span><span class="dt">float</span> opacity<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set window opacity [0.0f..1.0f]</p>
+</section>
+<section id="setwindowfocused" class="level3">
+<h3><code>SetWindowFocused</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetWindowFocused</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb56"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetWindowFocused<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Set window focused</p>
+</section>
+<section id="getscreenwidth" class="level3">
+<h3><code>GetScreenWidth</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb57"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetScreenWidth</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb58"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetScreenWidth<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current screen width</p>
+</section>
+<section id="getscreenheight" class="level3">
+<h3><code>GetScreenHeight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb59"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetScreenHeight</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb60"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetScreenHeight<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current screen height</p>
+</section>
+<section id="getrenderwidth" class="level3">
+<h3><code>GetRenderWidth</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb61"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetRenderWidth</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb62"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetRenderWidth<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current render width (it considers HiDPI)</p>
+</section>
+<section id="getrenderheight" class="level3">
+<h3><code>GetRenderHeight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb63"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetRenderHeight</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb64"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetRenderHeight<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current render height (it considers HiDPI)</p>
+</section>
+<section id="getmonitorcount" class="level3">
+<h3><code>GetMonitorCount</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb65"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorCount</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb66"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorCount<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get number of connected monitors</p>
+</section>
+<section id="getcurrentmonitor" class="level3">
+<h3><code>GetCurrentMonitor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb67"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCurrentMonitor</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb68"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetCurrentMonitor<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current monitor where window is placed</p>
+</section>
+<section id="getmonitorposition" class="level3">
+<h3><code>GetMonitorPosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb69"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorPosition</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb70"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetMonitorPosition<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor position</p>
+</section>
+<section id="getmonitorwidth" class="level3">
+<h3><code>GetMonitorWidth</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb71"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorWidth</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb72"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorWidth<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor width (current video mode used by monitor)</p>
+</section>
+<section id="getmonitorheight" class="level3">
+<h3><code>GetMonitorHeight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb73"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorHeight</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb74"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorHeight<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor height (current video mode used by monitor)</p>
+</section>
+<section id="getmonitorphysicalwidth" class="level3">
+<h3><code>GetMonitorPhysicalWidth</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb75"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorPhysicalWidth</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb76"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorPhysicalWidth<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor physical width in millimetres</p>
+</section>
+<section id="getmonitorphysicalheight" class="level3">
+<h3><code>GetMonitorPhysicalHeight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb77"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorPhysicalHeight</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb78"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorPhysicalHeight<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor physical height in millimetres</p>
+</section>
+<section id="getmonitorrefreshrate" class="level3">
+<h3><code>GetMonitorRefreshRate</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb79"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorRefreshRate</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb80"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMonitorRefreshRate<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get specified monitor refresh rate</p>
+</section>
+<section id="getwindowposition" class="level3">
+<h3><code>GetWindowPosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb81"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWindowPosition</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb82"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetWindowPosition<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get window position XY on monitor</p>
+</section>
+<section id="getwindowscaledpi" class="level3">
+<h3><code>GetWindowScaleDPI</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb83"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWindowScaleDPI</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb84"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetWindowScaleDPI<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get window scale DPI factor</p>
+</section>
+<section id="getmonitorname" class="level3">
+<h3><code>GetMonitorName</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb85"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb85-1"><a href="#cb85-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMonitorName</span>(monitor)</span></code></pre></div>
+<div class="sourceCode" id="cb86"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetMonitorName<span class="op">(</span><span class="dt">int</span> monitor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the human-readable, UTF-8 encoded name of the specified
+monitor</p>
+</section>
+<section id="setclipboardtext" class="level3">
+<h3><code>SetClipboardText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb87"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetClipboardText</span>(text)</span></code></pre></div>
+<div class="sourceCode" id="cb88"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetClipboardText<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> text<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set clipboard text content</p>
+</section>
+<section id="getclipboardtext" class="level3">
+<h3><code>GetClipboardText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb89"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetClipboardText</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb90"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetClipboardText<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get clipboard text content</p>
+</section>
+<section id="getclipboardimage" class="level3">
+<h3><code>GetClipboardImage</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb91"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb91-1"><a href="#cb91-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetClipboardImage</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb92"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a>Image GetClipboardImage<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get clipboard image content</p>
+</section>
+<section id="enableeventwaiting" class="level3">
+<h3><code>EnableEventWaiting</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb93"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EnableEventWaiting</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb94"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EnableEventWaiting<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Enable waiting for events on EndDrawing(), no automatic event
+polling</p>
+</section>
+<section id="disableeventwaiting" class="level3">
+<h3><code>DisableEventWaiting</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb95"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DisableEventWaiting</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb96"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DisableEventWaiting<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Disable waiting for events on EndDrawing(), automatic events
+polling</p>
+</section>
+<section id="showcursor" class="level3">
+<h3><code>ShowCursor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb97"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ShowCursor</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb98"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> ShowCursor<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Show cursor</p>
+</section>
+<section id="hidecursor" class="level3">
+<h3><code>HideCursor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb99"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">HideCursor</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb100"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb100-1"><a href="#cb100-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> HideCursor<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Hide cursor</p>
+</section>
+<section id="iscursorhidden" class="level3">
+<h3><code>IsCursorHidden</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb101"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsCursorHidden</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb102"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsCursorHidden<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if cursor is not visible</p>
+</section>
+<section id="enablecursor" class="level3">
+<h3><code>EnableCursor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb103"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EnableCursor</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb104"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EnableCursor<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Enable cursor (unlock cursor)</p>
+</section>
+<section id="disablecursor" class="level3">
+<h3><code>DisableCursor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb105"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DisableCursor</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb106"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb106-1"><a href="#cb106-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DisableCursor<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Disable cursor (lock cursor)</p>
+</section>
+<section id="iscursoronscreen" class="level3">
+<h3><code>IsCursorOnScreen</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb107"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsCursorOnScreen</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb108"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsCursorOnScreen<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if cursor is on the screen</p>
+</section>
+<section id="clearbackground" class="level3">
+<h3><code>ClearBackground</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb109"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb109-1"><a href="#cb109-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ClearBackground</span>(color)</span></code></pre></div>
+<div class="sourceCode" id="cb110"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> ClearBackground<span class="op">(</span>Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Clear background (framebuffer) to color</p>
+</section>
+<section id="begindrawing" class="level3">
+<h3><code>BeginDrawing</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb111"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginDrawing</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb112"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginDrawing<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Begin canvas (framebuffer) drawing</p>
+</section>
+<section id="enddrawing" class="level3">
+<h3><code>EndDrawing</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb113"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndDrawing</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb114"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb114-1"><a href="#cb114-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndDrawing<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End canvas (framebuffer) drawing and swap buffers (double
+buffering)</p>
+</section>
+<section id="beginmode2d" class="level3">
+<h3><code>BeginMode2D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb115"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb115-1"><a href="#cb115-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginMode2D</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb116"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb116-1"><a href="#cb116-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginMode2D<span class="op">(</span>Camera2D camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin 2D mode with custom camera (2D)</p>
+</section>
+<section id="endmode2d" class="level3">
+<h3><code>EndMode2D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb117"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb117-1"><a href="#cb117-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndMode2D</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb118"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndMode2D<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End 2D mode with custom camera</p>
+</section>
+<section id="beginmode3d" class="level3">
+<h3><code>BeginMode3D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb119"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb119-1"><a href="#cb119-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginMode3D</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb120"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginMode3D<span class="op">(</span>Camera3D camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin 3D mode with custom camera (3D)</p>
+</section>
+<section id="endmode3d" class="level3">
+<h3><code>EndMode3D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb121"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb121-1"><a href="#cb121-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndMode3D</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb122"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndMode3D<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End 3D mode and returns to default 2D orthographic mode</p>
+</section>
+<section id="begintexturemode" class="level3">
+<h3><code>BeginTextureMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb123"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb123-1"><a href="#cb123-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginTextureMode</span>(target)</span></code></pre></div>
+<div class="sourceCode" id="cb124"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginTextureMode<span class="op">(</span>RenderTexture2D target<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin drawing to render texture</p>
+</section>
+<section id="endtexturemode" class="level3">
+<h3><code>EndTextureMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb125"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb125-1"><a href="#cb125-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndTextureMode</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb126"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb126-1"><a href="#cb126-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndTextureMode<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End drawing to render texture</p>
+</section>
+<section id="beginshadermode" class="level3">
+<h3><code>BeginShaderMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb127"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb127-1"><a href="#cb127-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginShaderMode</span>(shader)</span></code></pre></div>
+<div class="sourceCode" id="cb128"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb128-1"><a href="#cb128-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginShaderMode<span class="op">(</span>Shader shader<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin custom shader drawing</p>
+</section>
+<section id="endshadermode" class="level3">
+<h3><code>EndShaderMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb129"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb129-1"><a href="#cb129-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndShaderMode</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb130"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb130-1"><a href="#cb130-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndShaderMode<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End custom shader drawing (use default shader)</p>
+</section>
+<section id="beginblendmode" class="level3">
+<h3><code>BeginBlendMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb131"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb131-1"><a href="#cb131-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginBlendMode</span>(mode)</span></code></pre></div>
+<div class="sourceCode" id="cb132"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb132-1"><a href="#cb132-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginBlendMode<span class="op">(</span><span class="dt">int</span> mode<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin blending mode (alpha, additive, multiplied, subtract,
+custom)</p>
+</section>
+<section id="endblendmode" class="level3">
+<h3><code>EndBlendMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb133"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb133-1"><a href="#cb133-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndBlendMode</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb134"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb134-1"><a href="#cb134-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndBlendMode<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End blending mode (reset to default: alpha blending)</p>
+</section>
+<section id="beginscissormode" class="level3">
+<h3><code>BeginScissorMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb135"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb135-1"><a href="#cb135-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginScissorMode</span>(x, y, width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb136"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb136-1"><a href="#cb136-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginScissorMode<span class="op">(</span><span class="dt">int</span> x<span class="op">,</span> <span class="dt">int</span> y<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin scissor mode (define screen area for following drawing)</p>
+</section>
+<section id="endscissormode" class="level3">
+<h3><code>EndScissorMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb137"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb137-1"><a href="#cb137-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndScissorMode</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb138"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb138-1"><a href="#cb138-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndScissorMode<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End scissor mode</p>
+</section>
+<section id="beginvrstereomode" class="level3">
+<h3><code>BeginVrStereoMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb139"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb139-1"><a href="#cb139-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">BeginVrStereoMode</span>(config)</span></code></pre></div>
+<div class="sourceCode" id="cb140"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb140-1"><a href="#cb140-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> BeginVrStereoMode<span class="op">(</span>VrStereoConfig config<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Begin stereo rendering (requires VR simulator)</p>
+</section>
+<section id="endvrstereomode" class="level3">
+<h3><code>EndVrStereoMode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb141"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb141-1"><a href="#cb141-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EndVrStereoMode</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb142"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb142-1"><a href="#cb142-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EndVrStereoMode<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>End stereo rendering (requires VR simulator)</p>
+</section>
+<section id="loadvrstereoconfig" class="level3">
+<h3><code>LoadVrStereoConfig</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb143"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb143-1"><a href="#cb143-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadVrStereoConfig</span>(device)</span></code></pre></div>
+<div class="sourceCode" id="cb144"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb144-1"><a href="#cb144-1" aria-hidden="true" tabindex="-1"></a>VrStereoConfig LoadVrStereoConfig<span class="op">(</span>VrDeviceInfo device<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load VR stereo config for VR simulator device parameters</p>
+</section>
+<section id="unloadvrstereoconfig" class="level3">
+<h3><code>UnloadVrStereoConfig</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb145"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb145-1"><a href="#cb145-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadVrStereoConfig</span>(config)</span></code></pre></div>
+<div class="sourceCode" id="cb146"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb146-1"><a href="#cb146-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadVrStereoConfig<span class="op">(</span>VrStereoConfig config<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload VR stereo config</p>
+</section>
+<section id="loadshader" class="level3">
+<h3><code>LoadShader</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb147"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb147-1"><a href="#cb147-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadShader</span>(vsFileName, fsFileName)</span></code></pre></div>
+<div class="sourceCode" id="cb148"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb148-1"><a href="#cb148-1" aria-hidden="true" tabindex="-1"></a>Shader LoadShader<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> vsFileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fsFileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load shader from files and bind default locations</p>
+</section>
+<section id="loadshaderfrommemory" class="level3">
+<h3><code>LoadShaderFromMemory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb149"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb149-1"><a href="#cb149-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadShaderFromMemory</span>(vsCode, fsCode)</span></code></pre></div>
+<div class="sourceCode" id="cb150"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb150-1"><a href="#cb150-1" aria-hidden="true" tabindex="-1"></a>Shader LoadShaderFromMemory<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> vsCode<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fsCode<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load shader from code strings and bind default locations</p>
+</section>
+<section id="isshadervalid" class="level3">
+<h3><code>IsShaderValid</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb151"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb151-1"><a href="#cb151-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsShaderValid</span>(shader)</span></code></pre></div>
+<div class="sourceCode" id="cb152"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb152-1"><a href="#cb152-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsShaderValid<span class="op">(</span>Shader shader<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if shader is valid (loaded on GPU)</p>
+</section>
+<section id="getshaderlocation" class="level3">
+<h3><code>GetShaderLocation</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb153"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb153-1"><a href="#cb153-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetShaderLocation</span>(shader, uniformName)</span></code></pre></div>
+<div class="sourceCode" id="cb154"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb154-1"><a href="#cb154-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetShaderLocation<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> uniformName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get shader uniform location</p>
+</section>
+<section id="getshaderlocationattrib" class="level3">
+<h3><code>GetShaderLocationAttrib</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb155"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb155-1"><a href="#cb155-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetShaderLocationAttrib</span>(shader, attribName)</span></code></pre></div>
+<div class="sourceCode" id="cb156"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb156-1"><a href="#cb156-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetShaderLocationAttrib<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> attribName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get shader attribute location</p>
+</section>
+<section id="setshadervalue" class="level3">
+<h3><code>SetShaderValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb157"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb157-1"><a href="#cb157-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetShaderValue</span>(shader, locIndex, value, uniformType)</span></code></pre></div>
+<div class="sourceCode" id="cb158"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb158-1"><a href="#cb158-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetShaderValue<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">int</span> locIndex<span class="op">,</span> <span class="dt">const</span> <span class="dt">void</span> <span class="op">*</span> value<span class="op">,</span> <span class="dt">int</span> uniformType<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set shader uniform value</p>
+</section>
+<section id="setshadervaluev" class="level3">
+<h3><code>SetShaderValueV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb159"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb159-1"><a href="#cb159-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetShaderValueV</span>(shader, locIndex, value, uniformType, count)</span></code></pre></div>
+<div class="sourceCode" id="cb160"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb160-1"><a href="#cb160-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetShaderValueV<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">int</span> locIndex<span class="op">,</span> <span class="dt">const</span> <span class="dt">void</span> <span class="op">*</span> value<span class="op">,</span> <span class="dt">int</span> uniformType<span class="op">,</span> <span class="dt">int</span> count<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>value</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>value</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Set shader uniform value vector</p>
+</section>
+<section id="setshadervaluematrix" class="level3">
+<h3><code>SetShaderValueMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb161"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb161-1"><a href="#cb161-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetShaderValueMatrix</span>(shader, locIndex, mat)</span></code></pre></div>
+<div class="sourceCode" id="cb162"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb162-1"><a href="#cb162-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetShaderValueMatrix<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">int</span> locIndex<span class="op">,</span> Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set shader uniform value (matrix 4x4)</p>
+</section>
+<section id="setshadervaluetexture" class="level3">
+<h3><code>SetShaderValueTexture</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb163"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb163-1"><a href="#cb163-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetShaderValueTexture</span>(shader, locIndex, texture)</span></code></pre></div>
+<div class="sourceCode" id="cb164"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb164-1"><a href="#cb164-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetShaderValueTexture<span class="op">(</span>Shader shader<span class="op">,</span> <span class="dt">int</span> locIndex<span class="op">,</span> Texture2D texture<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set shader uniform value and bind the texture (sampler2d)</p>
+</section>
+<section id="unloadshader" class="level3">
+<h3><code>UnloadShader</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb165"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb165-1"><a href="#cb165-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadShader</span>(shader)</span></code></pre></div>
+<div class="sourceCode" id="cb166"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb166-1"><a href="#cb166-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadShader<span class="op">(</span>Shader shader<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload shader from GPU memory (VRAM)</p>
+</section>
+<section id="getscreentoworldray" class="level3">
+<h3><code>GetScreenToWorldRay</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb167"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb167-1"><a href="#cb167-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetScreenToWorldRay</span>(position, camera)</span></code></pre></div>
+<div class="sourceCode" id="cb168"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb168-1"><a href="#cb168-1" aria-hidden="true" tabindex="-1"></a>Ray GetScreenToWorldRay<span class="op">(</span>Vector2 position<span class="op">,</span> Camera camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get a ray trace from screen position (i.e mouse)</p>
+</section>
+<section id="getscreentoworldrayex" class="level3">
+<h3><code>GetScreenToWorldRayEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb169"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb169-1"><a href="#cb169-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetScreenToWorldRayEx</span>(position, camera, width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb170"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb170-1"><a href="#cb170-1" aria-hidden="true" tabindex="-1"></a>Ray GetScreenToWorldRayEx<span class="op">(</span>Vector2 position<span class="op">,</span> Camera camera<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get a ray trace from screen position (i.e mouse) in a viewport</p>
+</section>
+<section id="getworldtoscreen" class="level3">
+<h3><code>GetWorldToScreen</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb171"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb171-1"><a href="#cb171-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWorldToScreen</span>(position, camera)</span></code></pre></div>
+<div class="sourceCode" id="cb172"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb172-1"><a href="#cb172-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetWorldToScreen<span class="op">(</span>Vector3 position<span class="op">,</span> Camera camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get screen space position for a 3d world space position</p>
+</section>
+<section id="getworldtoscreenex" class="level3">
+<h3><code>GetWorldToScreenEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb173"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb173-1"><a href="#cb173-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWorldToScreenEx</span>(position, camera, width, height)</span></code></pre></div>
+<div class="sourceCode" id="cb174"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb174-1"><a href="#cb174-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetWorldToScreenEx<span class="op">(</span>Vector3 position<span class="op">,</span> Camera camera<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get sized screen space position for a 3d world space position</p>
+</section>
+<section id="getworldtoscreen2d" class="level3">
+<h3><code>GetWorldToScreen2D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb175"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb175-1"><a href="#cb175-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWorldToScreen2D</span>(position, camera)</span></code></pre></div>
+<div class="sourceCode" id="cb176"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb176-1"><a href="#cb176-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetWorldToScreen2D<span class="op">(</span>Vector2 position<span class="op">,</span> Camera2D camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get screen space position for a 2d camera world space position</p>
+</section>
+<section id="getscreentoworld2d" class="level3">
+<h3><code>GetScreenToWorld2D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb177"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb177-1"><a href="#cb177-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetScreenToWorld2D</span>(position, camera)</span></code></pre></div>
+<div class="sourceCode" id="cb178"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb178-1"><a href="#cb178-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetScreenToWorld2D<span class="op">(</span>Vector2 position<span class="op">,</span> Camera2D camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get world space position for a 2d camera screen space position</p>
+</section>
+<section id="getcameramatrix" class="level3">
+<h3><code>GetCameraMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb179"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb179-1"><a href="#cb179-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraMatrix</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb180"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb180-1"><a href="#cb180-1" aria-hidden="true" tabindex="-1"></a>Matrix GetCameraMatrix<span class="op">(</span>Camera camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get camera transform matrix (view matrix)</p>
+</section>
+<section id="getcameramatrix2d" class="level3">
+<h3><code>GetCameraMatrix2D</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb181"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb181-1"><a href="#cb181-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraMatrix2D</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb182"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb182-1"><a href="#cb182-1" aria-hidden="true" tabindex="-1"></a>Matrix GetCameraMatrix2D<span class="op">(</span>Camera2D camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get camera 2d transform matrix</p>
+</section>
+<section id="settargetfps" class="level3">
+<h3><code>SetTargetFPS</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb183"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb183-1"><a href="#cb183-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetTargetFPS</span>(fps)</span></code></pre></div>
+<div class="sourceCode" id="cb184"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb184-1"><a href="#cb184-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetTargetFPS<span class="op">(</span><span class="dt">int</span> fps<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set target FPS (maximum)</p>
+</section>
+<section id="getframetime" class="level3">
+<h3><code>GetFrameTime</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb185"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb185-1"><a href="#cb185-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFrameTime</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb186"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb186-1"><a href="#cb186-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetFrameTime<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get time in seconds for last frame drawn (delta time)</p>
+</section>
+<section id="gettime" class="level3">
+<h3><code>GetTime</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb187"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb187-1"><a href="#cb187-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTime</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb188"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb188-1"><a href="#cb188-1" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> GetTime<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get elapsed time in seconds since InitWindow()</p>
+</section>
+<section id="getfps" class="level3">
+<h3><code>GetFPS</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb189"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb189-1"><a href="#cb189-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFPS</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb190"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb190-1"><a href="#cb190-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetFPS<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current FPS</p>
+</section>
+<section id="swapscreenbuffer" class="level3">
+<h3><code>SwapScreenBuffer</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb191"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb191-1"><a href="#cb191-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SwapScreenBuffer</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb192"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb192-1"><a href="#cb192-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SwapScreenBuffer<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Swap back buffer with front buffer (screen drawing)</p>
+</section>
+<section id="pollinputevents" class="level3">
+<h3><code>PollInputEvents</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb193"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb193-1"><a href="#cb193-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">PollInputEvents</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb194"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb194-1"><a href="#cb194-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> PollInputEvents<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Register all input events</p>
+</section>
+<section id="waittime" class="level3">
+<h3><code>WaitTime</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb195"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb195-1"><a href="#cb195-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">WaitTime</span>(seconds)</span></code></pre></div>
+<div class="sourceCode" id="cb196"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb196-1"><a href="#cb196-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> WaitTime<span class="op">(</span><span class="dt">double</span> seconds<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Wait for some time (halt program execution)</p>
+</section>
+<section id="setrandomseed" class="level3">
+<h3><code>SetRandomSeed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb197"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb197-1"><a href="#cb197-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetRandomSeed</span>(seed)</span></code></pre></div>
+<div class="sourceCode" id="cb198"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb198-1"><a href="#cb198-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetRandomSeed<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> seed<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set the seed for the random number generator</p>
+</section>
+<section id="getrandomvalue" class="level3">
+<h3><code>GetRandomValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb199"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb199-1"><a href="#cb199-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetRandomValue</span>(min, max)</span></code></pre></div>
+<div class="sourceCode" id="cb200"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb200-1"><a href="#cb200-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetRandomValue<span class="op">(</span><span class="dt">int</span> min<span class="op">,</span> <span class="dt">int</span> max<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get a random value between min and max (both included)</p>
+</section>
+<section id="loadrandomsequence" class="level3">
+<h3><code>LoadRandomSequence</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb201"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb201-1"><a href="#cb201-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadRandomSequence</span>(count, min, max)</span></code></pre></div>
+<div class="sourceCode" id="cb202"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb202-1"><a href="#cb202-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> <span class="op">*</span> LoadRandomSequence<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> count<span class="op">,</span> <span class="dt">int</span> min<span class="op">,</span> <span class="dt">int</span> max<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load random values sequence, no values repeated</p>
+</section>
+<section id="unloadrandomsequence" class="level3">
+<h3><code>UnloadRandomSequence</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb203"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb203-1"><a href="#cb203-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadRandomSequence</span>(sequence)</span></code></pre></div>
+<div class="sourceCode" id="cb204"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb204-1"><a href="#cb204-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadRandomSequence<span class="op">(</span><span class="dt">int</span> <span class="op">*</span> sequence<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload random values sequence</p>
+</section>
+<section id="takescreenshot" class="level3">
+<h3><code>TakeScreenshot</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb205"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb205-1"><a href="#cb205-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">TakeScreenshot</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb206"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb206-1"><a href="#cb206-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> TakeScreenshot<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Takes a screenshot of current screen (filename extension defines
+format)</p>
+</section>
+<section id="setconfigflags" class="level3">
+<h3><code>SetConfigFlags</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb207"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb207-1"><a href="#cb207-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetConfigFlags</span>(flags)</span></code></pre></div>
+<div class="sourceCode" id="cb208"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb208-1"><a href="#cb208-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetConfigFlags<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> flags<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set init configuration flags (view FLAGS)</p>
+</section>
+<section id="openurl" class="level3">
+<h3><code>OpenURL</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb209"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb209-1"><a href="#cb209-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">OpenURL</span>(url)</span></code></pre></div>
+<div class="sourceCode" id="cb210"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb210-1"><a href="#cb210-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> OpenURL<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> url<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Open URL with default system browser (if available)</p>
+</section>
+<section id="settraceloglevel" class="level3">
+<h3><code>SetTraceLogLevel</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb211"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb211-1"><a href="#cb211-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetTraceLogLevel</span>(logLevel)</span></code></pre></div>
+<div class="sourceCode" id="cb212"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb212-1"><a href="#cb212-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetTraceLogLevel<span class="op">(</span><span class="dt">int</span> logLevel<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set the current threshold (minimum) log level</p>
+</section>
+<section id="loadfiledata" class="level3">
+<h3><code>LoadFileData</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb213"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb213-1"><a href="#cb213-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadFileData</span>(fileName, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb214"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb214-1"><a href="#cb214-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> LoadFileData<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>dataSize</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Load file data as byte array (read)</p>
+</section>
+<section id="unloadfiledata" class="level3">
+<h3><code>UnloadFileData</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb215"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb215-1"><a href="#cb215-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadFileData</span>(data)</span></code></pre></div>
+<div class="sourceCode" id="cb216"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb216-1"><a href="#cb216-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadFileData<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload file data allocated by LoadFileData()</p>
+</section>
+<section id="savefiledata" class="level3">
+<h3><code>SaveFileData</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb217"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb217-1"><a href="#cb217-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SaveFileData</span>(fileName, data, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb218"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb218-1"><a href="#cb218-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> SaveFileData<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">void</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Save data to file from byte array (write), returns true on
+success</p>
+</section>
+<section id="loadfiletext" class="level3">
+<h3><code>LoadFileText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb219"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb219-1"><a href="#cb219-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadFileText</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb220"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb220-1"><a href="#cb220-1" aria-hidden="true" tabindex="-1"></a><span class="dt">char</span> <span class="op">*</span> LoadFileText<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load text data from file (read), returns a '\0' terminated string</p>
+</section>
+<section id="unloadfiletext" class="level3">
+<h3><code>UnloadFileText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb221"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb221-1"><a href="#cb221-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadFileText</span>(text)</span></code></pre></div>
+<div class="sourceCode" id="cb222"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb222-1"><a href="#cb222-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadFileText<span class="op">(</span><span class="dt">char</span> <span class="op">*</span> text<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload file text data allocated by LoadFileText()</p>
+</section>
+<section id="savefiletext" class="level3">
+<h3><code>SaveFileText</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb223"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb223-1"><a href="#cb223-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SaveFileText</span>(fileName, text)</span></code></pre></div>
+<div class="sourceCode" id="cb224"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb224-1"><a href="#cb224-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> SaveFileText<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> text<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Save text data to file (write), string must be '\0' terminated,
+returns true on success</p>
+</section>
+<section id="exportdataascode" class="level3">
+<h3><code>ExportDataAsCode</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb225"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb225-1"><a href="#cb225-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ExportDataAsCode</span>(data, dataSize, fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb226"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb226-1"><a href="#cb226-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> ExportDataAsCode<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Export data to code (.h), returns true on success</p>
+</section>
+<section id="filerename" class="level3">
+<h3><code>FileRename</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb227"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb227-1"><a href="#cb227-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileRename</span>(fileName, fileRename)</span></code></pre></div>
+<div class="sourceCode" id="cb228"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb228-1"><a href="#cb228-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileRename<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileRename<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Rename file (if exists), returns 0 on success</p>
+</section>
+<section id="fileremove" class="level3">
+<h3><code>FileRemove</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb229"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb229-1"><a href="#cb229-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileRemove</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb230"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb230-1"><a href="#cb230-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileRemove<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Remove file (if exists), returns 0 on success</p>
+</section>
+<section id="filecopy" class="level3">
+<h3><code>FileCopy</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb231"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb231-1"><a href="#cb231-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileCopy</span>(srcPath, dstPath)</span></code></pre></div>
+<div class="sourceCode" id="cb232"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb232-1"><a href="#cb232-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileCopy<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> srcPath<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dstPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Copy file from one path to another, dstPath created if it doesn't
+exist, returns 0 on success</p>
+</section>
+<section id="filemove" class="level3">
+<h3><code>FileMove</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb233"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb233-1"><a href="#cb233-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileMove</span>(srcPath, dstPath)</span></code></pre></div>
+<div class="sourceCode" id="cb234"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb234-1"><a href="#cb234-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileMove<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> srcPath<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dstPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Move file from one directory to another, dstPath created if it
+doesn't exist, returns 0 on success</p>
+</section>
+<section id="filetextreplace" class="level3">
+<h3><code>FileTextReplace</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb235"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb235-1"><a href="#cb235-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileTextReplace</span>(fileName, search, replacement)</span></code></pre></div>
+<div class="sourceCode" id="cb236"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb236-1"><a href="#cb236-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileTextReplace<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> search<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> replacement<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Replace text in an existing file, returns 0 on success</p>
+</section>
+<section id="filetextfindindex" class="level3">
+<h3><code>FileTextFindIndex</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb237"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb237-1"><a href="#cb237-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileTextFindIndex</span>(fileName, search)</span></code></pre></div>
+<div class="sourceCode" id="cb238"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb238-1"><a href="#cb238-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> FileTextFindIndex<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> search<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Find text in existing file, returns -1 if index not found or index
+otherwise</p>
+</section>
+<section id="fileexists" class="level3">
+<h3><code>FileExists</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb239"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb239-1"><a href="#cb239-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">FileExists</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb240"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb240-1"><a href="#cb240-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> FileExists<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if file exists</p>
+</section>
+<section id="directoryexists" class="level3">
+<h3><code>DirectoryExists</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb241"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb241-1"><a href="#cb241-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DirectoryExists</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb242"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb242-1"><a href="#cb242-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> DirectoryExists<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if directory path exists</p>
+</section>
+<section id="isfileextension" class="level3">
+<h3><code>IsFileExtension</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb243"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb243-1"><a href="#cb243-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsFileExtension</span>(fileName, ext)</span></code></pre></div>
+<div class="sourceCode" id="cb244"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb244-1"><a href="#cb244-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsFileExtension<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> ext<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check file extension (recommended include point: .png, .wav)</p>
+</section>
+<section id="isfilehidden" class="level3">
+<h3><code>IsFileHidden</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb245"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb245-1"><a href="#cb245-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsFileHidden</span>(filePath)</span></code></pre></div>
+<div class="sourceCode" id="cb246"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb246-1"><a href="#cb246-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsFileHidden<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filePath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if file path (file or directory) is hidden by OS</p>
+</section>
+<section id="getfilelength" class="level3">
+<h3><code>GetFileLength</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb247"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb247-1"><a href="#cb247-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFileLength</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb248"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb248-1"><a href="#cb248-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetFileLength<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get file length in bytes (NOTE: GetFileSize() conflicts with
+windows.h)</p>
+</section>
+<section id="getfilemodtime" class="level3">
+<h3><code>GetFileModTime</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb249"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb249-1"><a href="#cb249-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFileModTime</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb250"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb250-1"><a href="#cb250-1" aria-hidden="true" tabindex="-1"></a><span class="dt">long</span> GetFileModTime<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get file modification time (last write time)</p>
+</section>
+<section id="getfileextension" class="level3">
+<h3><code>GetFileExtension</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb251"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb251-1"><a href="#cb251-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFileExtension</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb252"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb252-1"><a href="#cb252-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetFileExtension<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get pointer to extension for a filename string (includes dot:
+'.png')</p>
+</section>
+<section id="getfilename" class="level3">
+<h3><code>GetFileName</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb253"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb253-1"><a href="#cb253-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFileName</span>(filePath)</span></code></pre></div>
+<div class="sourceCode" id="cb254"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb254-1"><a href="#cb254-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetFileName<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filePath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get pointer to filename for a path string</p>
+</section>
+<section id="getfilenamewithoutext" class="level3">
+<h3><code>GetFileNameWithoutExt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb255"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb255-1"><a href="#cb255-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetFileNameWithoutExt</span>(filePath)</span></code></pre></div>
+<div class="sourceCode" id="cb256"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb256-1"><a href="#cb256-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetFileNameWithoutExt<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filePath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get filename string without extension (uses static string)</p>
+</section>
+<section id="getdirectorypath" class="level3">
+<h3><code>GetDirectoryPath</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb257"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb257-1"><a href="#cb257-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetDirectoryPath</span>(filePath)</span></code></pre></div>
+<div class="sourceCode" id="cb258"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb258-1"><a href="#cb258-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetDirectoryPath<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filePath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get full path for a provided fileName with path (uses static
+string)</p>
+</section>
+<section id="getprevdirectorypath" class="level3">
+<h3><code>GetPrevDirectoryPath</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb259"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb259-1"><a href="#cb259-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetPrevDirectoryPath</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb260"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb260-1"><a href="#cb260-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetPrevDirectoryPath<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get previous directory path for a provided path (uses static
+string)</p>
+</section>
+<section id="getworkingdirectory" class="level3">
+<h3><code>GetWorkingDirectory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb261"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb261-1"><a href="#cb261-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetWorkingDirectory</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb262"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb262-1"><a href="#cb262-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetWorkingDirectory<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get current working directory (uses static string)</p>
+</section>
+<section id="getapplicationdirectory" class="level3">
+<h3><code>GetApplicationDirectory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb263"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb263-1"><a href="#cb263-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetApplicationDirectory</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb264"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb264-1"><a href="#cb264-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetApplicationDirectory<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get the directory of the running application (uses static string)</p>
+</section>
+<section id="makedirectory" class="level3">
+<h3><code>MakeDirectory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb265"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb265-1"><a href="#cb265-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">MakeDirectory</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb266"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb266-1"><a href="#cb266-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> MakeDirectory<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Create directories (including full path requested), returns 0 on
+success</p>
+</section>
+<section id="changedirectory" class="level3">
+<h3><code>ChangeDirectory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb267"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb267-1"><a href="#cb267-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ChangeDirectory</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb268"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb268-1"><a href="#cb268-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> ChangeDirectory<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Change working directory, returns 0 on success</p>
+</section>
+<section id="ispathfile" class="level3">
+<h3><code>IsPathFile</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb269"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb269-1"><a href="#cb269-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsPathFile</span>(path)</span></code></pre></div>
+<div class="sourceCode" id="cb270"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb270-1"><a href="#cb270-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsPathFile<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> path<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if provided path points to a file</p>
+</section>
+<section id="ispathdirectory" class="level3">
+<h3><code>IsPathDirectory</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb271"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb271-1"><a href="#cb271-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsPathDirectory</span>(path)</span></code></pre></div>
+<div class="sourceCode" id="cb272"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb272-1"><a href="#cb272-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsPathDirectory<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> path<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if provided path points to a directory</p>
+</section>
+<section id="ispathabsolute" class="level3">
+<h3><code>IsPathAbsolute</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb273"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb273-1"><a href="#cb273-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsPathAbsolute</span>(path)</span></code></pre></div>
+<div class="sourceCode" id="cb274"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb274-1"><a href="#cb274-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsPathAbsolute<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> path<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if provided path is an absolute path</p>
+</section>
+<section id="isfilenamevalid" class="level3">
+<h3><code>IsFileNameValid</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb275"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb275-1"><a href="#cb275-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsFileNameValid</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb276"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb276-1"><a href="#cb276-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsFileNameValid<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if fileName is valid for the platform/OS</p>
+</section>
+<section id="loaddirectoryfiles" class="level3">
+<h3><code>LoadDirectoryFiles</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb277"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb277-1"><a href="#cb277-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadDirectoryFiles</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb278"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb278-1"><a href="#cb278-1" aria-hidden="true" tabindex="-1"></a>FilePathList LoadDirectoryFiles<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load directory filepaths, files and directories, no subdirs scan</p>
+</section>
+<section id="loaddirectoryfilesex" class="level3">
+<h3><code>LoadDirectoryFilesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb279"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb279-1"><a href="#cb279-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadDirectoryFilesEx</span>(basePath, filter, scanSubdirs)</span></code></pre></div>
+<div class="sourceCode" id="cb280"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb280-1"><a href="#cb280-1" aria-hidden="true" tabindex="-1"></a>FilePathList LoadDirectoryFilesEx<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> basePath<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filter<span class="op">,</span> <span class="dt">bool</span> scanSubdirs<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load directory filepaths with extension filtering and subdir scan;
+some filters available: '<em>.</em>','FILES*','DIRS*'</p>
+</section>
+<section id="unloaddirectoryfiles" class="level3">
+<h3><code>UnloadDirectoryFiles</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb281"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb281-1"><a href="#cb281-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadDirectoryFiles</span>(files)</span></code></pre></div>
+<div class="sourceCode" id="cb282"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb282-1"><a href="#cb282-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadDirectoryFiles<span class="op">(</span>FilePathList files<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload filepaths</p>
+</section>
+<section id="isfiledropped" class="level3">
+<h3><code>IsFileDropped</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb283"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb283-1"><a href="#cb283-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsFileDropped</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb284"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb284-1"><a href="#cb284-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsFileDropped<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Check if file has been dropped into window</p>
+</section>
+<section id="loaddroppedfiles" class="level3">
+<h3><code>LoadDroppedFiles</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb285"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb285-1"><a href="#cb285-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadDroppedFiles</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb286"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb286-1"><a href="#cb286-1" aria-hidden="true" tabindex="-1"></a>FilePathList LoadDroppedFiles<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Load dropped filepaths</p>
+</section>
+<section id="unloaddroppedfiles" class="level3">
+<h3><code>UnloadDroppedFiles</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb287"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb287-1"><a href="#cb287-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadDroppedFiles</span>(files)</span></code></pre></div>
+<div class="sourceCode" id="cb288"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb288-1"><a href="#cb288-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadDroppedFiles<span class="op">(</span>FilePathList files<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload dropped filepaths</p>
+</section>
+<section id="getdirectoryfilecount" class="level3">
+<h3><code>GetDirectoryFileCount</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb289"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb289-1"><a href="#cb289-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetDirectoryFileCount</span>(dirPath)</span></code></pre></div>
+<div class="sourceCode" id="cb290"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb290-1"><a href="#cb290-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> GetDirectoryFileCount<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> dirPath<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the file count in a directory</p>
+</section>
+<section id="getdirectoryfilecountex" class="level3">
+<h3><code>GetDirectoryFileCountEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb291"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb291-1"><a href="#cb291-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetDirectoryFileCountEx</span>(basePath, filter, scanSubdirs)</span></code></pre></div>
+<div class="sourceCode" id="cb292"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb292-1"><a href="#cb292-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> GetDirectoryFileCountEx<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> basePath<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> filter<span class="op">,</span> <span class="dt">bool</span> scanSubdirs<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get the file count in a directory with extension filtering and
+recursive directory scan. Use 'DIR' in the filter string to include
+directories in the result</p>
+</section>
+<section id="compressdata" class="level3">
+<h3><code>CompressData</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb293"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb293-1"><a href="#cb293-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CompressData</span>(data, dataSize, compDataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb294"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb294-1"><a href="#cb294-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> CompressData<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span> compDataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>compDataSize</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Compress data (DEFLATE algorithm), memory must be MemFree()</p>
+</section>
+<section id="decompressdata" class="level3">
+<h3><code>DecompressData</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb295"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb295-1"><a href="#cb295-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DecompressData</span>(compData, compDataSize, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb296"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb296-1"><a href="#cb296-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> DecompressData<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> compData<span class="op">,</span> <span class="dt">int</span> compDataSize<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>dataSize</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Decompress data (DEFLATE algorithm), memory must be MemFree()</p>
+</section>
+<section id="encodedatabase64" class="level3">
+<h3><code>EncodeDataBase64</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb297"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb297-1"><a href="#cb297-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">EncodeDataBase64</span>(data, dataSize, outputSize)</span></code></pre></div>
+<div class="sourceCode" id="cb298"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb298-1"><a href="#cb298-1" aria-hidden="true" tabindex="-1"></a><span class="dt">char</span> <span class="op">*</span> EncodeDataBase64<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span> outputSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>outputSize</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Encode data to Base64 string (includes NULL terminator), memory must
+be MemFree()</p>
+</section>
+<section id="decodedatabase64" class="level3">
+<h3><code>DecodeDataBase64</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb299"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb299-1"><a href="#cb299-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DecodeDataBase64</span>(text, outputSize)</span></code></pre></div>
+<div class="sourceCode" id="cb300"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb300-1"><a href="#cb300-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> DecodeDataBase64<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> text<span class="op">,</span> <span class="dt">int</span> <span class="op">*</span> outputSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>outputSize</code> should be a <a
+href="../../the_pass_by_reference_problem.html#mutableinteger">MutableInteger</a></li>
+</ul>
+<p>Decode Base64 string (expected NULL terminated), memory must be
+MemFree()</p>
+</section>
+<section id="computecrc32" class="level3">
+<h3><code>ComputeCRC32</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb301"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb301-1"><a href="#cb301-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ComputeCRC32</span>(data, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb302"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb302-1"><a href="#cb302-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> ComputeCRC32<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute CRC32 hash code</p>
+</section>
+<section id="computemd5" class="level3">
+<h3><code>ComputeMD5</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb303"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb303-1"><a href="#cb303-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ComputeMD5</span>(data, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb304"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb304-1"><a href="#cb304-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> <span class="op">*</span> ComputeMD5<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute MD5 hash code, returns static int[4] (16 bytes)</p>
+</section>
+<section id="computesha1" class="level3">
+<h3><code>ComputeSHA1</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb305"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb305-1"><a href="#cb305-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ComputeSHA1</span>(data, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb306"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb306-1"><a href="#cb306-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> <span class="op">*</span> ComputeSHA1<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute SHA1 hash code, returns static int[5] (20 bytes)</p>
+</section>
+<section id="computesha256" class="level3">
+<h3><code>ComputeSHA256</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb307"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb307-1"><a href="#cb307-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ComputeSHA256</span>(data, dataSize)</span></code></pre></div>
+<div class="sourceCode" id="cb308"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb308-1"><a href="#cb308-1" aria-hidden="true" tabindex="-1"></a><span class="dt">unsigned</span> <span class="dt">int</span> <span class="op">*</span> ComputeSHA256<span class="op">(</span><span class="dt">const</span> <span class="dt">unsigned</span> <span class="dt">char</span> <span class="op">*</span> data<span class="op">,</span> <span class="dt">int</span> dataSize<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute SHA256 hash code, returns static int[8] (32 bytes)</p>
+</section>
+<section id="loadautomationeventlist" class="level3">
+<h3><code>LoadAutomationEventList</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb309"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb309-1"><a href="#cb309-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">LoadAutomationEventList</span>(fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb310"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb310-1"><a href="#cb310-1" aria-hidden="true" tabindex="-1"></a>AutomationEventList LoadAutomationEventList<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Load automation events list from file, NULL for empty list, capacity
+= MAX_AUTOMATION_EVENTS</p>
+</section>
+<section id="unloadautomationeventlist" class="level3">
+<h3><code>UnloadAutomationEventList</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb311"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb311-1"><a href="#cb311-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UnloadAutomationEventList</span>(list)</span></code></pre></div>
+<div class="sourceCode" id="cb312"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb312-1"><a href="#cb312-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UnloadAutomationEventList<span class="op">(</span>AutomationEventList list<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Unload automation events list from file</p>
+</section>
+<section id="exportautomationeventlist" class="level3">
+<h3><code>ExportAutomationEventList</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb313"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb313-1"><a href="#cb313-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">ExportAutomationEventList</span>(list, fileName)</span></code></pre></div>
+<div class="sourceCode" id="cb314"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb314-1"><a href="#cb314-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> ExportAutomationEventList<span class="op">(</span>AutomationEventList list<span class="op">,</span> <span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> fileName<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Export automation events list as text file</p>
+</section>
+<section id="setautomationeventlist" class="level3">
+<h3><code>SetAutomationEventList</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb315"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb315-1"><a href="#cb315-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetAutomationEventList</span>(list)</span></code></pre></div>
+<div class="sourceCode" id="cb316"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb316-1"><a href="#cb316-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetAutomationEventList<span class="op">(</span>AutomationEventList <span class="op">*</span> list<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set automation event list to record to</p>
+</section>
+<section id="setautomationeventbaseframe" class="level3">
+<h3><code>SetAutomationEventBaseFrame</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb317"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb317-1"><a href="#cb317-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetAutomationEventBaseFrame</span>(frame)</span></code></pre></div>
+<div class="sourceCode" id="cb318"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb318-1"><a href="#cb318-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetAutomationEventBaseFrame<span class="op">(</span><span class="dt">int</span> frame<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set automation event internal base frame to start recording</p>
+</section>
+<section id="startautomationeventrecording" class="level3">
+<h3><code>StartAutomationEventRecording</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb319"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb319-1"><a href="#cb319-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">StartAutomationEventRecording</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb320"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb320-1"><a href="#cb320-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> StartAutomationEventRecording<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Start recording automation events (AutomationEventList must be
+set)</p>
+</section>
+<section id="stopautomationeventrecording" class="level3">
+<h3><code>StopAutomationEventRecording</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb321"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb321-1"><a href="#cb321-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">StopAutomationEventRecording</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb322"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb322-1"><a href="#cb322-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> StopAutomationEventRecording<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Stop recording automation events</p>
+</section>
+<section id="playautomationevent" class="level3">
+<h3><code>PlayAutomationEvent</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb323"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb323-1"><a href="#cb323-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">PlayAutomationEvent</span>(event)</span></code></pre></div>
+<div class="sourceCode" id="cb324"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb324-1"><a href="#cb324-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> PlayAutomationEvent<span class="op">(</span>AutomationEvent event<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Play a recorded automation event</p>
+</section>
+<section id="iskeypressed" class="level3">
+<h3><code>IsKeyPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb325"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb325-1"><a href="#cb325-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyPressed</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb326"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb326-1"><a href="#cb326-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyPressed<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been pressed once</p>
+</section>
+<section id="iskeypressedrepeat" class="level3">
+<h3><code>IsKeyPressedRepeat</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb327"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb327-1"><a href="#cb327-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyPressedRepeat</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb328"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb328-1"><a href="#cb328-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyPressedRepeat<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been pressed again</p>
+</section>
+<section id="iskeydown" class="level3">
+<h3><code>IsKeyDown</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb329"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb329-1"><a href="#cb329-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyDown</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb330"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb330-1"><a href="#cb330-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyDown<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key is being pressed</p>
+</section>
+<section id="iskeyreleased" class="level3">
+<h3><code>IsKeyReleased</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb331"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb331-1"><a href="#cb331-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyReleased</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb332"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb332-1"><a href="#cb332-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyReleased<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been released once</p>
+</section>
+<section id="iskeyup" class="level3">
+<h3><code>IsKeyUp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb333"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb333-1"><a href="#cb333-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyUp</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb334"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb334-1"><a href="#cb334-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyUp<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key is NOT being pressed</p>
+</section>
+<section id="iskeypressedint" class="level3">
+<h3><code>IsKeyPressedInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb335"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb335-1"><a href="#cb335-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyPressedInt</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb336"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb336-1"><a href="#cb336-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsKeyPressedInt<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been pressed once (returns an int instead of
+bool)</p>
+</section>
+<section id="iskeydownint" class="level3">
+<h3><code>IsKeyDownInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb337"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb337-1"><a href="#cb337-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyDownInt</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb338"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb338-1"><a href="#cb338-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsKeyDownInt<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key is being pressed (returns an int instead of bool)</p>
+</section>
+<section id="iskeyreleasedint" class="level3">
+<h3><code>IsKeyReleasedInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb339"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb339-1"><a href="#cb339-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyReleasedInt</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb340"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb340-1"><a href="#cb340-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsKeyReleasedInt<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been released once (returns an int instead of
+bool)</p>
+</section>
+<section id="iskeyupint" class="level3">
+<h3><code>IsKeyUpInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb341"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb341-1"><a href="#cb341-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyUpInt</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb342"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb342-1"><a href="#cb342-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsKeyUpInt<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key is NOT being pressed (returns an int instead of
+bool)</p>
+</section>
+<section id="iskeypressedrepeat-1" class="level3">
+<h3><code>IsKeyPressedRepeat</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb343"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb343-1"><a href="#cb343-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsKeyPressedRepeat</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb344"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb344-1"><a href="#cb344-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsKeyPressedRepeat<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if key has been pressed again</p>
+</section>
+<section id="getkeypressed" class="level3">
+<h3><code>GetKeyPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb345"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb345-1"><a href="#cb345-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetKeyPressed</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb346"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb346-1"><a href="#cb346-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetKeyPressed<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get key pressed (keycode), call it multiple times for keys queued,
+returns 0 when the queue is empty</p>
+</section>
+<section id="getcharpressed" class="level3">
+<h3><code>GetCharPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb347"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb347-1"><a href="#cb347-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCharPressed</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb348"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb348-1"><a href="#cb348-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetCharPressed<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get char pressed (unicode), call it multiple times for chars queued,
+returns 0 when the queue is empty</p>
+</section>
+<section id="getkeyname" class="level3">
+<h3><code>GetKeyName</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb349"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb349-1"><a href="#cb349-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetKeyName</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb350"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb350-1"><a href="#cb350-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetKeyName<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get name of a QWERTY key on the current keyboard layout (eg returns
+string 'q' for KEY_A on an AZERTY keyboard)</p>
+</section>
+<section id="setexitkey" class="level3">
+<h3><code>SetExitKey</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb351"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb351-1"><a href="#cb351-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetExitKey</span>(key)</span></code></pre></div>
+<div class="sourceCode" id="cb352"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb352-1"><a href="#cb352-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetExitKey<span class="op">(</span><span class="dt">int</span> key<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set a custom key to exit program (default is ESC)</p>
+</section>
+<section id="isgamepadavailable" class="level3">
+<h3><code>IsGamepadAvailable</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb353"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb353-1"><a href="#cb353-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGamepadAvailable</span>(gamepad)</span></code></pre></div>
+<div class="sourceCode" id="cb354"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb354-1"><a href="#cb354-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGamepadAvailable<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gamepad is available</p>
+</section>
+<section id="getgamepadname" class="level3">
+<h3><code>GetGamepadName</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb355"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb355-1"><a href="#cb355-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGamepadName</span>(gamepad)</span></code></pre></div>
+<div class="sourceCode" id="cb356"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb356-1"><a href="#cb356-1" aria-hidden="true" tabindex="-1"></a><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> GetGamepadName<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get gamepad internal name id</p>
+</section>
+<section id="isgamepadbuttonpressed" class="level3">
+<h3><code>IsGamepadButtonPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb357"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb357-1"><a href="#cb357-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGamepadButtonPressed</span>(gamepad, button)</span></code></pre></div>
+<div class="sourceCode" id="cb358"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb358-1"><a href="#cb358-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGamepadButtonPressed<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gamepad button has been pressed once</p>
+</section>
+<section id="isgamepadbuttondown" class="level3">
+<h3><code>IsGamepadButtonDown</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb359"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb359-1"><a href="#cb359-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGamepadButtonDown</span>(gamepad, button)</span></code></pre></div>
+<div class="sourceCode" id="cb360"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb360-1"><a href="#cb360-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGamepadButtonDown<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gamepad button is being pressed</p>
+</section>
+<section id="isgamepadbuttonreleased" class="level3">
+<h3><code>IsGamepadButtonReleased</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb361"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb361-1"><a href="#cb361-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGamepadButtonReleased</span>(gamepad, button)</span></code></pre></div>
+<div class="sourceCode" id="cb362"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb362-1"><a href="#cb362-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGamepadButtonReleased<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gamepad button has been released once</p>
+</section>
+<section id="isgamepadbuttonup" class="level3">
+<h3><code>IsGamepadButtonUp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb363"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb363-1"><a href="#cb363-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGamepadButtonUp</span>(gamepad, button)</span></code></pre></div>
+<div class="sourceCode" id="cb364"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb364-1"><a href="#cb364-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGamepadButtonUp<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gamepad button is NOT being pressed</p>
+</section>
+<section id="getgamepadbuttonpressed" class="level3">
+<h3><code>GetGamepadButtonPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb365"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb365-1"><a href="#cb365-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGamepadButtonPressed</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb366"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb366-1"><a href="#cb366-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetGamepadButtonPressed<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get the last gamepad button pressed</p>
+</section>
+<section id="getgamepadaxiscount" class="level3">
+<h3><code>GetGamepadAxisCount</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb367"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb367-1"><a href="#cb367-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGamepadAxisCount</span>(gamepad)</span></code></pre></div>
+<div class="sourceCode" id="cb368"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb368-1"><a href="#cb368-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetGamepadAxisCount<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get axis count for a gamepad</p>
+</section>
+<section id="getgamepadaxismovement" class="level3">
+<h3><code>GetGamepadAxisMovement</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb369"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb369-1"><a href="#cb369-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGamepadAxisMovement</span>(gamepad, axis)</span></code></pre></div>
+<div class="sourceCode" id="cb370"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb370-1"><a href="#cb370-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetGamepadAxisMovement<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">int</span> axis<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get movement value for a gamepad axis</p>
+</section>
+<section id="setgamepadmappings" class="level3">
+<h3><code>SetGamepadMappings</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb371"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb371-1"><a href="#cb371-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetGamepadMappings</span>(mappings)</span></code></pre></div>
+<div class="sourceCode" id="cb372"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb372-1"><a href="#cb372-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> SetGamepadMappings<span class="op">(</span><span class="dt">const</span> <span class="dt">char</span> <span class="op">*</span> mappings<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set internal gamepad mappings (SDL_GameControllerDB)</p>
+</section>
+<section id="setgamepadvibration" class="level3">
+<h3><code>SetGamepadVibration</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb373"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb373-1"><a href="#cb373-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetGamepadVibration</span>(gamepad, leftMotor, rightMotor, duration)</span></code></pre></div>
+<div class="sourceCode" id="cb374"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb374-1"><a href="#cb374-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetGamepadVibration<span class="op">(</span><span class="dt">int</span> gamepad<span class="op">,</span> <span class="dt">float</span> leftMotor<span class="op">,</span> <span class="dt">float</span> rightMotor<span class="op">,</span> <span class="dt">float</span> duration<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set gamepad vibration for both motors (duration in seconds)</p>
+</section>
+<section id="ismousebuttonpressed" class="level3">
+<h3><code>IsMouseButtonPressed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb375"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb375-1"><a href="#cb375-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonPressed</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb376"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb376-1"><a href="#cb376-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsMouseButtonPressed<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button has been pressed once</p>
+</section>
+<section id="ismousebuttondown" class="level3">
+<h3><code>IsMouseButtonDown</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb377"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb377-1"><a href="#cb377-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonDown</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb378"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb378-1"><a href="#cb378-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsMouseButtonDown<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button is being pressed</p>
+</section>
+<section id="ismousebuttonreleased" class="level3">
+<h3><code>IsMouseButtonReleased</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb379"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb379-1"><a href="#cb379-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonReleased</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb380"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb380-1"><a href="#cb380-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsMouseButtonReleased<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button has been released once</p>
+</section>
+<section id="ismousebuttonup" class="level3">
+<h3><code>IsMouseButtonUp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb381"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb381-1"><a href="#cb381-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonUp</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb382"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb382-1"><a href="#cb382-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsMouseButtonUp<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button is NOT being pressed</p>
+</section>
+<section id="ismousebuttonpressedint" class="level3">
+<h3><code>IsMouseButtonPressedInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb383"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb383-1"><a href="#cb383-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonPressedInt</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb384"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb384-1"><a href="#cb384-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsMouseButtonPressedInt<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button has been pressed once (returns an int instead
+of bool)</p>
+</section>
+<section id="ismousebuttondownint" class="level3">
+<h3><code>IsMouseButtonDownInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb385"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb385-1"><a href="#cb385-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonDownInt</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb386"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb386-1"><a href="#cb386-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsMouseButtonDownInt<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button is being pressed (returns an int instead of
+bool)</p>
+</section>
+<section id="ismousebuttonreleasedint" class="level3">
+<h3><code>IsMouseButtonReleasedInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb387"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb387-1"><a href="#cb387-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonReleasedInt</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb388"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb388-1"><a href="#cb388-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsMouseButtonReleasedInt<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button has been released once (returns an int instead
+of bool)</p>
+</section>
+<section id="ismousebuttonupint" class="level3">
+<h3><code>IsMouseButtonUpInt</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb389"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb389-1"><a href="#cb389-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsMouseButtonUpInt</span>(button)</span></code></pre></div>
+<div class="sourceCode" id="cb390"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb390-1"><a href="#cb390-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> IsMouseButtonUpInt<span class="op">(</span><span class="dt">int</span> button<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if mouse button is NOT being pressed (returns an int instead of
+bool)</p>
+</section>
+<section id="getmousex" class="level3">
+<h3><code>GetMouseX</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb391"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb391-1"><a href="#cb391-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMouseX</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb392"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb392-1"><a href="#cb392-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMouseX<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse position X</p>
+</section>
+<section id="getmousey" class="level3">
+<h3><code>GetMouseY</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb393"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb393-1"><a href="#cb393-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMouseY</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb394"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb394-1"><a href="#cb394-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetMouseY<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse position Y</p>
+</section>
+<section id="getmouseposition" class="level3">
+<h3><code>GetMousePosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb395"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb395-1"><a href="#cb395-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMousePosition</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb396"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb396-1"><a href="#cb396-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetMousePosition<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse position XY</p>
+</section>
+<section id="getmousedelta" class="level3">
+<h3><code>GetMouseDelta</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb397"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb397-1"><a href="#cb397-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMouseDelta</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb398"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb398-1"><a href="#cb398-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetMouseDelta<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse delta between frames</p>
+</section>
+<section id="setmouseposition" class="level3">
+<h3><code>SetMousePosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb399"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb399-1"><a href="#cb399-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetMousePosition</span>(x, y)</span></code></pre></div>
+<div class="sourceCode" id="cb400"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb400-1"><a href="#cb400-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetMousePosition<span class="op">(</span><span class="dt">int</span> x<span class="op">,</span> <span class="dt">int</span> y<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set mouse position XY</p>
+</section>
+<section id="setmouseoffset" class="level3">
+<h3><code>SetMouseOffset</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb401"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb401-1"><a href="#cb401-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetMouseOffset</span>(offsetX, offsetY)</span></code></pre></div>
+<div class="sourceCode" id="cb402"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb402-1"><a href="#cb402-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetMouseOffset<span class="op">(</span><span class="dt">int</span> offsetX<span class="op">,</span> <span class="dt">int</span> offsetY<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set mouse offset</p>
+</section>
+<section id="setmousescale" class="level3">
+<h3><code>SetMouseScale</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb403"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb403-1"><a href="#cb403-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetMouseScale</span>(scaleX, scaleY)</span></code></pre></div>
+<div class="sourceCode" id="cb404"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb404-1"><a href="#cb404-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetMouseScale<span class="op">(</span><span class="dt">float</span> scaleX<span class="op">,</span> <span class="dt">float</span> scaleY<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set mouse scaling</p>
+</section>
+<section id="getmousewheelmove" class="level3">
+<h3><code>GetMouseWheelMove</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb405"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb405-1"><a href="#cb405-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMouseWheelMove</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb406"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb406-1"><a href="#cb406-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetMouseWheelMove<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse wheel movement for X or Y, whichever is larger</p>
+</section>
+<section id="getmousewheelmovev" class="level3">
+<h3><code>GetMouseWheelMoveV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb407"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb407-1"><a href="#cb407-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetMouseWheelMoveV</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb408"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb408-1"><a href="#cb408-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetMouseWheelMoveV<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get mouse wheel movement for both X and Y</p>
+</section>
+<section id="setmousecursor" class="level3">
+<h3><code>SetMouseCursor</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb409"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb409-1"><a href="#cb409-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetMouseCursor</span>(cursor)</span></code></pre></div>
+<div class="sourceCode" id="cb410"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb410-1"><a href="#cb410-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetMouseCursor<span class="op">(</span><span class="dt">int</span> cursor<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set mouse cursor</p>
+</section>
+<section id="gettouchx" class="level3">
+<h3><code>GetTouchX</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb411"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb411-1"><a href="#cb411-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTouchX</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb412"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb412-1"><a href="#cb412-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetTouchX<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get touch position X for touch point 0 (relative to screen size)</p>
+</section>
+<section id="gettouchy" class="level3">
+<h3><code>GetTouchY</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb413"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb413-1"><a href="#cb413-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTouchY</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb414"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb414-1"><a href="#cb414-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetTouchY<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get touch position Y for touch point 0 (relative to screen size)</p>
+</section>
+<section id="gettouchposition" class="level3">
+<h3><code>GetTouchPosition</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb415"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb415-1"><a href="#cb415-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTouchPosition</span>(index)</span></code></pre></div>
+<div class="sourceCode" id="cb416"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb416-1"><a href="#cb416-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetTouchPosition<span class="op">(</span><span class="dt">int</span> index<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get touch position XY for a touch point index (relative to screen
+size)</p>
+</section>
+<section id="gettouchpointid" class="level3">
+<h3><code>GetTouchPointId</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb417"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb417-1"><a href="#cb417-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTouchPointId</span>(index)</span></code></pre></div>
+<div class="sourceCode" id="cb418"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb418-1"><a href="#cb418-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetTouchPointId<span class="op">(</span><span class="dt">int</span> index<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get touch point identifier for provided index</p>
+</section>
+<section id="gettouchpointcount" class="level3">
+<h3><code>GetTouchPointCount</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb419"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb419-1"><a href="#cb419-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetTouchPointCount</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb420"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb420-1"><a href="#cb420-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetTouchPointCount<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get number of touch points</p>
+</section>
+<section id="setgesturesenabled" class="level3">
+<h3><code>SetGesturesEnabled</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb421"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb421-1"><a href="#cb421-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetGesturesEnabled</span>(flags)</span></code></pre></div>
+<div class="sourceCode" id="cb422"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb422-1"><a href="#cb422-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetGesturesEnabled<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> flags<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Enable a set of gestures using flags</p>
+</section>
+<section id="isgesturedetected" class="level3">
+<h3><code>IsGestureDetected</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb423"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb423-1"><a href="#cb423-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">IsGestureDetected</span>(gesture)</span></code></pre></div>
+<div class="sourceCode" id="cb424"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb424-1"><a href="#cb424-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> IsGestureDetected<span class="op">(</span><span class="dt">unsigned</span> <span class="dt">int</span> gesture<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if gesture has been detected</p>
+</section>
+<section id="getgesturedetected" class="level3">
+<h3><code>GetGestureDetected</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb425"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb425-1"><a href="#cb425-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGestureDetected</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb426"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb426-1"><a href="#cb426-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> GetGestureDetected<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get latest detected gesture</p>
+</section>
+<section id="getgestureholdduration" class="level3">
+<h3><code>GetGestureHoldDuration</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb427"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb427-1"><a href="#cb427-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGestureHoldDuration</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb428"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb428-1"><a href="#cb428-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetGestureHoldDuration<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gesture hold time in seconds</p>
+</section>
+<section id="getgesturedragvector" class="level3">
+<h3><code>GetGestureDragVector</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb429"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb429-1"><a href="#cb429-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGestureDragVector</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb430"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb430-1"><a href="#cb430-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetGestureDragVector<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gesture drag vector</p>
+</section>
+<section id="getgesturedragangle" class="level3">
+<h3><code>GetGestureDragAngle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb431"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb431-1"><a href="#cb431-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGestureDragAngle</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb432"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb432-1"><a href="#cb432-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetGestureDragAngle<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gesture drag angle</p>
+</section>
+<section id="getgesturepinchvector" class="level3">
+<h3><code>GetGesturePinchVector</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb433"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb433-1"><a href="#cb433-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGesturePinchVector</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb434"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb434-1"><a href="#cb434-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetGesturePinchVector<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gesture pinch delta</p>
+</section>
+<section id="getgesturepinchangle" class="level3">
+<h3><code>GetGesturePinchAngle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb435"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb435-1"><a href="#cb435-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetGesturePinchAngle</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb436"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb436-1"><a href="#cb436-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> GetGesturePinchAngle<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get gesture pinch angle</p>
+</section>
+<section id="updatecamera" class="level3">
+<h3><code>UpdateCamera</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb437"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb437-1"><a href="#cb437-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UpdateCamera</span>(camera, mode)</span></code></pre></div>
+<div class="sourceCode" id="cb438"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb438-1"><a href="#cb438-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UpdateCamera<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">int</span> mode<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Update camera position for selected mode</p>
+</section>
+<section id="updatecamerapro" class="level3">
+<h3><code>UpdateCameraPro</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb439"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb439-1"><a href="#cb439-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">UpdateCameraPro</span>(camera, movement, rotation, zoom)</span></code></pre></div>
+<div class="sourceCode" id="cb440"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb440-1"><a href="#cb440-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> UpdateCameraPro<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> Vector3 movement<span class="op">,</span> Vector3 rotation<span class="op">,</span> <span class="dt">float</span> zoom<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Update camera movement/rotation</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

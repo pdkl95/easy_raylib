@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>ModelAnimation (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="modelanimation-raylib" class="level1">
+<h1>ModelAnimation (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#modelanimationload"><code>load</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bonecount"><code>boneCount</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#keyframecount"><code>keyframeCount</code></a>, <a
+href="#keyframeposes"><code>keyframePoses</code></a>, <a
+href="#name"><code>name</code></a>, <a
+href="#name_equals"><code>name=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#valid_qmark"><code>valid?</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="modelanimationload" class="level3">
+<h3><code>ModelAnimation.load</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">ModelAnimation</span><span class="at">.load</span>(<span class="op">*</span>_)</span></code></pre></div>
+<p>Alternative to
+<code>LoadModelAnimations(fileName, animCount)</code></p>
+<p>Load model animations from file</p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bonecount" class="level3">
+<h3><code>#boneCount</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.boneCount</span></span></code></pre></div>
+<p>Get field <code>boneCount</code> of
+<code>struct ModelAnimation</code></p>
+<p>Number of bones (per pose)</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="keyframecount" class="level3">
+<h3><code>#keyframeCount</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.keyframeCount</span></span></code></pre></div>
+<p>Get field <code>keyframeCount</code> of
+<code>struct ModelAnimation</code></p>
+<p>Number of animation key frames</p>
+</section>
+<section id="keyframeposes" class="level3">
+<h3><code>#keyframePoses</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.keyframePoses</span></span></code></pre></div>
+<p>Get field <code>keyframePoses</code> of
+<code>struct ModelAnimation</code></p>
+<p>Animation sequence keyframe poses [keyframe][pose]</p>
+</section>
+<section id="name" class="level3">
+<h3><code>#name</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.name</span></span></code></pre></div>
+<p>Get field <code>name</code> of <code>struct ModelAnimation</code></p>
+<p>Animation name</p>
+</section>
+<section id="name_equals" class="level3">
+<h3><code>#name=</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.name</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>name</code> of <code>struct ModelAnimation</code> to
+<code>new_value</code></p>
+<p>Animation name</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.unload!</span>(<span class="op">*</span>_)</span></code></pre></div>
+<ul>
+<li><code>animations</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>animations</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Alternative to
+<code>UnloadModelAnimations(animations, animCount)</code></p>
+<p>Unload animation array data</p>
+</section>
+<section id="valid_qmark" class="level3">
+<h3><code>#valid?</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>modelanimation<span class="at">.valid?</span>(model)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#ismodelanimationvalid"><code>IsModelAnimationValid(model, anim)</code></a></p>
+<p>Check model animation skeleton match</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

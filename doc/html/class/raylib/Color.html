@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Color (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="color-raylib" class="level1">
+<h1>Color (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#colorfrom_u32"><code>from_u32</code></a>, <a
+href="#colorfrom_u8"><code>from_u8</code></a>, <a
+href="#colorinitialize_params"><code>initialize_params</code></a>, <a
+href="#colorrandomrgb"><code>randomRGB</code></a>, <a
+href="#colorrandomrgba"><code>randomRGBA</code></a>, <a
+href="#colornew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#a"><code>a</code></a>, <a
+href="#a_equals"><code>a=</code></a>, <a href="#af"><code>af</code></a>,
+<a href="#alpha"><code>alpha</code></a>, <a
+href="#alpha_blend"><code>alpha_blend</code></a>, <a
+href="#b"><code>b</code></a>, <a href="#b_equals"><code>b=</code></a>,
+<a href="#bf"><code>bf</code></a>, <a
+href="#brightness"><code>brightness</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#contrast"><code>contrast</code></a>, <a
+href="#copy"><code>copy</code></a>, <a href="#g"><code>g</code></a>, <a
+href="#g_equals"><code>g=</code></a>, <a href="#gf"><code>gf</code></a>,
+<a href="#hex"><code>hex</code></a>, <a
+href="#lerp"><code>lerp</code></a>, <a
+href="#normalize"><code>normalize</code></a>, <a
+href="#r"><code>r</code></a>, <a href="#r_equals"><code>r=</code></a>,
+<a href="#randomrgb_bang"><code>randomRGB!</code></a>, <a
+href="#randomrgba_bang"><code>randomRGBA!</code></a>, <a
+href="#rf"><code>rf</code></a>, <a href="#rgb"><code>rgb</code></a>, <a
+href="#rgba"><code>rgba</code></a>, <a href="#set"><code>set</code></a>,
+<a href="#tint"><code>tint</code></a>, <a
+href="#to_hsv"><code>to_hsv</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="colorfrom_u32" class="level3">
+<h3><code>Color.from_u32</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.from_u32</span>(rgba <span class="op">=</span> <span class="op">...</span>)</span></code></pre></div>
+<p>Creates a <code>Color</code> object from the given unsigned 32 bit
+<code>Integer</code>.</p>
+</section>
+<section id="colorfrom_u8" class="level3">
+<h3><code>Color.from_u8</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.from_u8</span>(r <span class="op">=</span> <span class="op">...</span>, g <span class="op">=</span> <span class="op">...</span>, b <span class="op">=</span> <span class="op">...</span>, a <span class="op">=</span> <span class="op">...</span>)</span></code></pre></div>
+<p>Creates a <code>Color</code> object from the 4 given unsigned 8 bit
+<code>Integer</code> values.</p>
+</section>
+<section id="colorinitialize_params" class="level3">
+<h3><code>Color.initialize_params</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:r, :g, :b, :a]</code></p>
+</section>
+<section id="colorrandomrgb" class="level3">
+<h3><code>Color.randomRGB</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.randomRGB</span></span></code></pre></div>
+<p>Return a random color. Each RGB channel is a random value in
+<code>0..255</code> (alpha is always <code>255</code>).</p>
+</section>
+<section id="colorrandomrgba" class="level3">
+<h3><code>Color.randomRGBA</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.randomRGBA</span></span></code></pre></div>
+<p>Return a random RGBA color. Each RGBA channel (alpha included) is a
+random value in <code>0..255</code>.</p>
+</section>
+<section id="colornew" class="level3">
+<h3><code>Color.new</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.new</span>()</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.new</span>(r, g, b, a)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.new</span>(<span class="kw">[</span>r, g, b, a<span class="kw">]</span>)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Color</span><span class="at">.new</span>(<span class="wa">r:</span> <span class="dt">Integer0to255</span>, <span class="wa">g:</span> <span class="dt">Integer0to255</span>, <span class="wa">b:</span> <span class="dt">Integer0to255</span>, <span class="wa">a:</span> <span class="dt">Integer0to255</span>)</span></code></pre></div>
+<p>Create a new <code>Color</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="a" class="level3">
+<h3><code>#a</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.a</span></span></code></pre></div>
+<p>Get field <code>a</code> of <code>struct Color</code></p>
+</section>
+<section id="a_equals" class="level3">
+<h3><code>#a=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.a</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>a</code> of <code>struct Color</code> to
+<code>new_value</code></p>
+</section>
+<section id="af" class="level3">
+<h3><code>#af</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.af</span></span></code></pre></div>
+<p>Gets the alpha channel <code>#a</code> value as a <code>Float</code>
+in the range <code>0.0..1.0</code>.</p>
+</section>
+<section id="alpha" class="level3">
+<h3><code>#alpha</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.alpha</span>(alpha)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#coloralpha"><code>ColorAlpha(color, alpha)</code></a></p>
+<p>Get color with alpha applied, alpha goes from 0.0f to 1.0f</p>
+</section>
+<section id="alpha_blend" class="level3">
+<h3><code>#alpha_blend</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.alpha_blend</span>(src, tint)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#coloralphablend"><code>ColorAlphaBlend(dst, src, tint)</code></a></p>
+<p>Get src alpha-blended into dst color with tint</p>
+</section>
+<section id="b" class="level3">
+<h3><code>#b</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.b</span></span></code></pre></div>
+<p>Get field <code>b</code> of <code>struct Color</code></p>
+</section>
+<section id="b_equals" class="level3">
+<h3><code>#b=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.b</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>b</code> of <code>struct Color</code> to
+<code>new_value</code></p>
+</section>
+<section id="bf" class="level3">
+<h3><code>#bf</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.bf</span></span></code></pre></div>
+<p>Gets the blue channel <code>#b</code> value as a <code>Float</code>
+in the range <code>0.0..1.0</code>.</p>
+</section>
+<section id="brightness" class="level3">
+<h3><code>#brightness</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.brightness</span>(factor)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colorbrightness"><code>ColorBrightness(color, factor)</code></a></p>
+<p>Get color with brightness correction, brightness factor goes from
+-1.0f to 1.0f</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="contrast" class="level3">
+<h3><code>#contrast</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.contrast</span>(contrast)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colorcontrast"><code>ColorContrast(color, contrast)</code></a></p>
+<p>Get color with contrast correction, contrast values between -1.0f and
+1.0f</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.copy</span>( other_object_with_Color_getters )</span></code></pre></div>
+<p>Calls <code>#r</code>, <code>#g</code>, <code>#b</code>,
+<code>#a</code> on the given object and writes the returned values to
+the corresponding attribute on self.</p>
+</section>
+<section id="g" class="level3">
+<h3><code>#g</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.g</span></span></code></pre></div>
+<p>Get field <code>g</code> of <code>struct Color</code></p>
+</section>
+<section id="g_equals" class="level3">
+<h3><code>#g=</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.g</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>g</code> of <code>struct Color</code> to
+<code>new_value</code></p>
+</section>
+<section id="gf" class="level3">
+<h3><code>#gf</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.gf</span></span></code></pre></div>
+<p>Gets the green channel <code>#g</code> value as a <code>Float</code>
+in the range <code>0.0..1.0</code>.</p>
+</section>
+<section id="hex" class="level3">
+<h3><code>#hex</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.hex</span></span></code></pre></div>
+<p>Returns the color as a <code>#112233FF</code> RGBA hex code
+<code>String</code>.</p>
+</section>
+<section id="lerp" class="level3">
+<h3><code>#lerp</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.lerp</span>(color2, factor)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colorlerp"><code>ColorLerp(color1, color2, factor)</code></a></p>
+<p>Get color lerp interpolation between two colors, factor
+[0.0f..1.0f]</p>
+</section>
+<section id="normalize" class="level3">
+<h3><code>#normalize</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.normalize</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colornormalize"><code>ColorNormalize(color)</code></a></p>
+<p>Get Color normalized as float [0..1]</p>
+</section>
+<section id="r" class="level3">
+<h3><code>#r</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.r</span></span></code></pre></div>
+<p>Get field <code>r</code> of <code>struct Color</code></p>
+</section>
+<section id="r_equals" class="level3">
+<h3><code>#r=</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.r</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>r</code> of <code>struct Color</code> to
+<code>new_value</code></p>
+</section>
+<section id="randomrgb_bang" class="level3">
+<h3><code>#randomRGB!</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.randomRGB!</span></span></code></pre></div>
+<p>Sets <code>self</code> to a random color. Each RGB channel is a
+random value in <code>0..255</code> (alpha is always
+<code>255</code>).</p>
+</section>
+<section id="randomrgba_bang" class="level3">
+<h3><code>#randomRGBA!</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.randomRGBA!</span></span></code></pre></div>
+<p>Sets <code>self</code> to a random RGBA color. Each RGBA channel
+(alpha included) is a random value in <code>0..255</code>.</p>
+</section>
+<section id="rf" class="level3">
+<h3><code>#rf</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.rf</span></span></code></pre></div>
+<p>Gets the red channel <code>#r</code> value as a <code>Float</code> in
+the range <code>0.0..1.0</code>.</p>
+</section>
+<section id="rgb" class="level3">
+<h3><code>#rgb</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.rgb</span></span></code></pre></div>
+<p>Returns the color as a <code>rgb(0.1, 0.2, 0.3)</code> formated
+<code>String</code>.</p>
+</section>
+<section id="rgba" class="level3">
+<h3><code>#rgba</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.rgba</span></span></code></pre></div>
+<p>Returns the color as a <code>rgba(0.1, 0.2, 0.3, 1.0)</code> formated
+<code>String</code>.</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="tint" class="level3">
+<h3><code>#tint</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.tint</span>(tint)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colortint"><code>ColorTint(color, tint)</code></a></p>
+<p>Get color multiplied with another color</p>
+</section>
+<section id="to_hsv" class="level3">
+<h3><code>#to_hsv</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>color<span class="at">.to_hsv</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colortohsv"><code>ColorToHSV(color)</code></a></p>
+<p>Get HSV values for a Color, hue [0..360], saturation/value [0..1]</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

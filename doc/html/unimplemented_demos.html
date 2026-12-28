@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Unimplemented Demos</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="unimplemented-demos" class="level1">
+<h1>Unimplemented Demos</h1>
+<section id="core" class="level2">
+<h2>core</h2>
+<section id="core_custom_frame_controlc" class="level3">
+<h3>core_custom_frame_control.c</h3>
+<p>Requires building raylib with
+<code>SUPPORT_CUSTOM_FRAME_CONTROL</code>, which is not an exposed build
+flag in this gem's <a
+href="../ext/easy_raylib/extconf.rb">extconf.rb</a>. This <em>might</em>
+become an exposed build flag in the future, but for now assume it's not
+a current goal of easy_raylib.</p>
+</section>
+<section id="core_screen_recordingc" class="level3">
+<h3>core_screen_recording.c</h3>
+<p>Uses <code>msf_gif.h</code> to record frames into the GIF format.
+This is a C header library that would require a large amount of time
+&amp; effort to either port into ruby or wrap in an extension.</p>
+<p>Rewriting the demo to use an existing gem (ruby-libgd? rmagick?) is
+probably a better idea.</p>
+</section>
+<section id="core_window_webc" class="level3">
+<h3>core_window_web.c</h3>
+<p>Demo intended for PLATFORM_WEB, which is not a supported
+platform.</p>
+</section>
+</section>
+<section id="audio" class="level2">
+<h2>audio</h2>
+<section id="audio_stream_callbackc" class="level3">
+<h3>audio_stream_callback.c</h3>
+<p>Requires <code>SetAudioStreamCallback</code> - see <a
+href="unsupported_functions.html#audio-callbacks">unsupported audio
+callbacks</a>.</p>
+</section>
+<section id="audio_stream_effectsc" class="level3">
+<h3>audio_stream_effects.c</h3>
+<p>Requires <code>AttachAudioStreamProcessor</code> - see <a
+href="unsupported_functions.html#audio-callbacks">unsupported audio
+callbacks</a>.</p>
+</section>
+<section id="audio_mixed_processorc" class="level3">
+<h3>audio_mixed_processor.c</h3>
+<p>Requires <code>AttachAudioMixedProcessor</code> - see <a
+href="unsupported_functions.html#audio-callbacks">unsupported audio
+callbacks</a>.</p>
+</section>
+<section id="audio_spectrum_visualizerc" class="level3">
+<h3>audio_spectrum_visualizer.c</h3>
+<p>My CPU cannot handle this. Maybe computing an FFT in pure ruby isn't
+realistic? At some point I may try to see if there is an FFT gem that
+wraps <a href="http://www.fftw.org/">fftw</a> or similar.</p>
+</section>
+</section>
+<section id="raygui" class="level2">
+<h2>raygui</h2>
+<section id="custom_c" class="level3">
+<h3>custom_*.c</h3>
+<ul>
+<li><code>custom_file_dialog.c</code></li>
+<li><code>custom_input_box.c</code></li>
+<li><code>custom_sliders.c</code></li>
+</ul>
+<p>These examples Uses several variables and functions that are not
+publicly exported by raygui. They expect to be compiled in the same
+compilation unit as <code>raygui.h</code> with
+<code>RAYGUI_IMPLEMENTATION</code> defined.</p>
+<p>Also, porting <code>gui_window_file_dialog.h</code> to ruby would be
+a <strong>lot</strong> of work.</p>
+</section>
+<section id="property_listc" class="level3">
+<h3>property_list.c</h3>
+<p>Way too much work to port all of <code>dm_property_list.h</code> to
+ruby. Maybe sometime in the future?</p>
+</section>
+<section id="scroll_panelc" class="level3">
+<h3>scroll_panel.c</h3>
+<p>Original seems to be broken?</p>
+</section>
+<section id="standalonec" class="level3">
+<h3>standalone.c</h3>
+<p>Not relevant.</p>
+</section>
+<section id="style_selectorc" class="level3">
+<h3>style_selector.c</h3>
+<p>Redundant. See the style selector in <a
+href="examples/raygui/controls_test_suite.rb"><code>controls_test_suite.rb</code></a></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

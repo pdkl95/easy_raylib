@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BoneInfo (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="boneinfo-raylib" class="level1">
+<h1>BoneInfo (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#boneinfoinitialize_params"><code>initialize_params</code></a>, <a
+href="#boneinfonew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#name"><code>name</code></a>, <a
+href="#name_equals"><code>name=</code></a>, <a
+href="#parent"><code>parent</code></a>, <a
+href="#parent_equals"><code>parent=</code></a>, <a
+href="#set"><code>set</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="boneinfoinitialize_params" class="level3">
+<h3><code>BoneInfo.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">BoneInfo</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:name, :parent]</code></p>
+</section>
+<section id="boneinfonew" class="level3">
+<h3><code>BoneInfo.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">BoneInfo</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">BoneInfo</span><span class="at">.new</span>(name, parent)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">BoneInfo</span><span class="at">.new</span>(<span class="kw">[</span>name, parent<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">BoneInfo</span><span class="at">.new</span>(<span class="wa">name:</span> <span class="dt">String</span>, <span class="wa">parent:</span> <span class="dt">Integer</span>)</span></code></pre></div>
+<p>Create a new <code>BoneInfo</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.copy</span>( other_object_with_BoneInfo_getters )</span></code></pre></div>
+<p>Calls <code>#name</code>, <code>#parent</code> on the given object
+and writes the returned values to the corresponding attribute on
+self.</p>
+</section>
+<section id="name" class="level3">
+<h3><code>#name</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.name</span></span></code></pre></div>
+<p>Get field <code>name</code> of <code>struct BoneInfo</code></p>
+<p>Bone name</p>
+</section>
+<section id="name_equals" class="level3">
+<h3><code>#name=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.name</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>name</code> of <code>struct BoneInfo</code> to
+<code>new_value</code></p>
+<p>Bone name</p>
+</section>
+<section id="parent" class="level3">
+<h3><code>#parent</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.parent</span></span></code></pre></div>
+<p>Get field <code>parent</code> of <code>struct BoneInfo</code></p>
+<p>Bone parent</p>
+</section>
+<section id="parent_equals" class="level3">
+<h3><code>#parent=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.parent</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>parent</code> of <code>struct BoneInfo</code> to
+<code>new_value</code></p>
+<p>Bone parent</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>boneinfo<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Rectangle (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="rectangle-raylib" class="level1">
+<h1>Rectangle (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#rectangleinitialize_params"><code>initialize_params</code></a>,
+<a href="#rectanglenew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#height"><code>height</code></a>, <a
+href="#height_equals"><code>height=</code></a>, <a
+href="#position"><code>position</code></a>, <a
+href="#position_equals"><code>position=</code></a>, <a
+href="#set"><code>set</code></a>, <a href="#size"><code>size</code></a>,
+<a href="#size_equals"><code>size=</code></a>, <a
+href="#to_a"><code>to_a</code></a>, <a
+href="#width"><code>width</code></a>, <a
+href="#width_equals"><code>width=</code></a>, <a
+href="#x"><code>x</code></a>, <a href="#x_equals"><code>x=</code></a>,
+<a href="#y"><code>y</code></a>, <a
+href="#y_equals"><code>y=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rectangleinitialize_params" class="level3">
+<h3><code>Rectangle.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:x, :y, :width, :height]</code></p>
+</section>
+<section id="rectanglenew" class="level3">
+<h3><code>Rectangle.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.new</span>(x, y, width, height)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.new</span>(<span class="kw">[</span>x, y, width, height<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Rectangle</span><span class="at">.new</span>(<span class="wa">x:</span> <span class="dt">Float</span>, <span class="wa">y:</span> <span class="dt">Float</span>, <span class="wa">width:</span> <span class="dt">Float</span>, <span class="wa">height:</span> <span class="dt">Float</span>)</span></code></pre></div>
+<p>Create a new <code>Rectangle</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.copy</span>( other_object_with_Rectangle_getters )</span></code></pre></div>
+<p>Calls <code>#x</code>, <code>#y</code>, <code>#width</code>,
+<code>#height</code> on the given object and writes the returned values
+to the corresponding attribute on self.</p>
+</section>
+<section id="height" class="level3">
+<h3><code>#height</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.height</span></span></code></pre></div>
+<p>Get field <code>height</code> of <code>struct Rectangle</code></p>
+</section>
+<section id="height_equals" class="level3">
+<h3><code>#height=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.height</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>height</code> of <code>struct Rectangle</code> to
+<code>new_value</code></p>
+</section>
+<section id="position" class="level3">
+<h3><code>#position</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.position</span></span></code></pre></div>
+<p>Returns a <a href="../raymath/Vector2.html"><code>Vector2</code></a>
+containing <code>[x, y]</code>.</p>
+</section>
+<section id="position_equals" class="level3">
+<h3><code>#position=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.position</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Accepts a <a href="../raymath/Vector2.html"><code>Vector2</code></a>
+which is used to set <code>x</code> and <code>y</code>.</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="size" class="level3">
+<h3><code>#size</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.size</span></span></code></pre></div>
+<p>Returns a <a href="../raymath/Vector2.html"><code>Vector2</code></a>
+containing <code>[width, height]</code>.</p>
+</section>
+<section id="size_equals" class="level3">
+<h3><code>#size=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.size</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Accepts a <a href="../raymath/Vector2.html"><code>Vector2</code></a>
+which is used to set <code>width</code> and <code>height</code>.</p>
+</section>
+<section id="to_a" class="level3">
+<h3><code>#to_a</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.to_a</span></span></code></pre></div>
+<p>Returns <code>[x, y, width, height]</code></p>
+</section>
+<section id="width" class="level3">
+<h3><code>#width</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.width</span></span></code></pre></div>
+<p>Get field <code>width</code> of <code>struct Rectangle</code></p>
+</section>
+<section id="width_equals" class="level3">
+<h3><code>#width=</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.width</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>width</code> of <code>struct Rectangle</code> to
+<code>new_value</code></p>
+</section>
+<section id="x" class="level3">
+<h3><code>#x</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.x</span></span></code></pre></div>
+<p>Get field <code>x</code> of <code>struct Rectangle</code></p>
+</section>
+<section id="x_equals" class="level3">
+<h3><code>#x=</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.x</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>x</code> of <code>struct Rectangle</code> to
+<code>new_value</code></p>
+</section>
+<section id="y" class="level3">
+<h3><code>#y</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.y</span></span></code></pre></div>
+<p>Get field <code>y</code> of <code>struct Rectangle</code></p>
+</section>
+<section id="y_equals" class="level3">
+<h3><code>#y=</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>rectangle<span class="at">.y</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>y</code> of <code>struct Rectangle</code> to
+<code>new_value</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RayCollision (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raycollision-raylib" class="level1">
+<h1>RayCollision (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#raycollisioninitialize_params"><code>initialize_params</code></a>,
+<a href="#raycollisionnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#distance"><code>distance</code></a>, <a
+href="#distance_equals"><code>distance=</code></a>, <a
+href="#hit"><code>hit</code></a>, <a
+href="#hit_equals"><code>hit=</code></a>, <a
+href="#normal"><code>normal</code></a>, <a
+href="#normal_equals"><code>normal=</code></a>, <a
+href="#point"><code>point</code></a>, <a
+href="#point_equals"><code>point=</code></a>, <a
+href="#set"><code>set</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="raycollisioninitialize_params" class="level3">
+<h3><code>RayCollision.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RayCollision</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:hit, :distance, :point, :normal]</code></p>
+</section>
+<section id="raycollisionnew" class="level3">
+<h3><code>RayCollision.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">RayCollision</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">RayCollision</span><span class="at">.new</span>(hit, distance, point, normal)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">RayCollision</span><span class="at">.new</span>(<span class="kw">[</span>hit, distance, point, normal<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">RayCollision</span><span class="at">.new</span>(<span class="wa">hit:</span> bool, <span class="wa">distance:</span> <span class="dt">Float</span>, <span class="wa">point:</span> <span class="dt">Vector3</span>, <span class="wa">normal:</span> <span class="dt">Vector3</span>)</span></code></pre></div>
+<p>Create a new <code>RayCollision</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.copy</span>( other_object_with_RayCollision_getters )</span></code></pre></div>
+<p>Calls <code>#hit</code>, <code>#distance</code>, <code>#point</code>,
+<code>#normal</code> on the given object and writes the returned values
+to the corresponding attribute on self.</p>
+</section>
+<section id="distance" class="level3">
+<h3><code>#distance</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.distance</span></span></code></pre></div>
+<p>Get field <code>distance</code> of
+<code>struct RayCollision</code></p>
+<p>Distance to the nearest hit</p>
+</section>
+<section id="distance_equals" class="level3">
+<h3><code>#distance=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.distance</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>distance</code> of <code>struct RayCollision</code>
+to <code>new_value</code></p>
+<p>Distance to the nearest hit</p>
+</section>
+<section id="hit" class="level3">
+<h3><code>#hit</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.hit</span></span></code></pre></div>
+<p>Get field <code>hit</code> of <code>struct RayCollision</code></p>
+<p>Did the ray hit something?</p>
+</section>
+<section id="hit_equals" class="level3">
+<h3><code>#hit=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.hit</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>hit</code> of <code>struct RayCollision</code> to
+<code>new_value</code></p>
+<p>Did the ray hit something?</p>
+</section>
+<section id="normal" class="level3">
+<h3><code>#normal</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.normal</span></span></code></pre></div>
+<p>Get field <code>normal</code> of <code>struct RayCollision</code></p>
+<p>Surface normal of hit</p>
+</section>
+<section id="normal_equals" class="level3">
+<h3><code>#normal=</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.normal</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>normal</code> of <code>struct RayCollision</code> to
+<code>new_value</code></p>
+<p>Surface normal of hit</p>
+</section>
+<section id="point" class="level3">
+<h3><code>#point</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.point</span></span></code></pre></div>
+<p>Get field <code>point</code> of <code>struct RayCollision</code></p>
+<p>Point of the nearest hit</p>
+</section>
+<section id="point_equals" class="level3">
+<h3><code>#point=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.point</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>point</code> of <code>struct RayCollision</code> to
+<code>new_value</code></p>
+<p>Point of the nearest hit</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>raycollision<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raylib Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raylib-functions" class="level1">
+<h1>raylib Functions</h1>
+<section id="rshapes" class="level2">
+<h2>rshapes</h2>
+<section id="setshapestexture" class="level3">
+<h3><code>SetShapesTexture</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">SetShapesTexture</span>(texture, rec)</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> SetShapesTexture<span class="op">(</span>Texture2D texture<span class="op">,</span> Rectangle rec<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Set texture and rectangle to be used on shapes drawing</p>
+</section>
+<section id="getshapestexture" class="level3">
+<h3><code>GetShapesTexture</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetShapesTexture</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Texture2D GetShapesTexture<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get texture that is used for shapes drawing</p>
+</section>
+<section id="getshapestexturerectangle" class="level3">
+<h3><code>GetShapesTextureRectangle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetShapesTextureRectangle</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Rectangle GetShapesTextureRectangle<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Get texture source rectangle that is used for shapes drawing</p>
+</section>
+<section id="drawpixel" class="level3">
+<h3><code>DrawPixel</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawPixel</span>(posX, posY, color)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawPixel<span class="op">(</span><span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a pixel using geometry [Can be slow, use with care]</p>
+</section>
+<section id="drawpixelv" class="level3">
+<h3><code>DrawPixelV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawPixelV</span>(position, color)</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawPixelV<span class="op">(</span>Vector2 position<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a pixel using geometry (Vector version) [Can be slow, use with
+care]</p>
+</section>
+<section id="drawline" class="level3">
+<h3><code>DrawLine</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLine</span>(startPosX, startPosY, endPosX, endPosY, color)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLine<span class="op">(</span><span class="dt">int</span> startPosX<span class="op">,</span> <span class="dt">int</span> startPosY<span class="op">,</span> <span class="dt">int</span> endPosX<span class="op">,</span> <span class="dt">int</span> endPosY<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a line</p>
+</section>
+<section id="drawlinev" class="level3">
+<h3><code>DrawLineV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLineV</span>(startPos, endPos, color)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLineV<span class="op">(</span>Vector2 startPos<span class="op">,</span> Vector2 endPos<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a line (using gl lines)</p>
+</section>
+<section id="drawlineex" class="level3">
+<h3><code>DrawLineEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLineEx</span>(startPos, endPos, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLineEx<span class="op">(</span>Vector2 startPos<span class="op">,</span> Vector2 endPos<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a line (using triangles/quads)</p>
+</section>
+<section id="drawlinestrip" class="level3">
+<h3><code>DrawLineStrip</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLineStrip</span>(points, pointCount, color)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLineStrip<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw lines sequence (using gl lines)</p>
+</section>
+<section id="drawlinebezier" class="level3">
+<h3><code>DrawLineBezier</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLineBezier</span>(startPos, endPos, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLineBezier<span class="op">(</span>Vector2 startPos<span class="op">,</span> Vector2 endPos<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw line segment cubic-bezier in-out interpolation</p>
+</section>
+<section id="drawlinedashed" class="level3">
+<h3><code>DrawLineDashed</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawLineDashed</span>(startPos, endPos, dashSize, spaceSize, color)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawLineDashed<span class="op">(</span>Vector2 startPos<span class="op">,</span> Vector2 endPos<span class="op">,</span> <span class="dt">int</span> dashSize<span class="op">,</span> <span class="dt">int</span> spaceSize<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a dashed line</p>
+</section>
+<section id="drawcircle" class="level3">
+<h3><code>DrawCircle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircle</span>(centerX, centerY, radius, color)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircle<span class="op">(</span><span class="dt">int</span> centerX<span class="op">,</span> <span class="dt">int</span> centerY<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled circle</p>
+</section>
+<section id="drawcirclev" class="level3">
+<h3><code>DrawCircleV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleV</span>(center, radius, color)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleV<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled circle (Vector version)</p>
+</section>
+<section id="drawcirclegradient" class="level3">
+<h3><code>DrawCircleGradient</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleGradient</span>(center, radius, inner, outer)</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleGradient<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Color inner<span class="op">,</span> Color outer<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a gradient-filled circle</p>
+</section>
+<section id="drawcirclesector" class="level3">
+<h3><code>DrawCircleSector</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleSector</span>(center, radius, startAngle, endAngle, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleSector<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a piece of a circle</p>
+</section>
+<section id="drawcirclesectorlines" class="level3">
+<h3><code>DrawCircleSectorLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleSectorLines</span>(center, radius, startAngle, endAngle, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleSectorLines<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw circle sector outline</p>
+</section>
+<section id="drawcirclesectorlinesex" class="level3">
+<h3><code>DrawCircleSectorLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleSectorLinesEx</span>(center, radius, startAngle, endAngle, segments, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleSectorLinesEx<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw circle sector outline with thickness</p>
+</section>
+<section id="drawcirclelines" class="level3">
+<h3><code>DrawCircleLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleLines</span>(centerX, centerY, radius, color)</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleLines<span class="op">(</span><span class="dt">int</span> centerX<span class="op">,</span> <span class="dt">int</span> centerY<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw circle outline</p>
+</section>
+<section id="drawcirclelinesv" class="level3">
+<h3><code>DrawCircleLinesV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleLinesV</span>(center, radius, color)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleLinesV<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw circle outline (Vector version)</p>
+</section>
+<section id="drawcirclelinesex" class="level3">
+<h3><code>DrawCircleLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawCircleLinesEx</span>(center, radius, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawCircleLinesEx<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw circle outline with line thickness</p>
+</section>
+<section id="drawellipse" class="level3">
+<h3><code>DrawEllipse</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawEllipse</span>(centerX, centerY, radiusH, radiusV, color)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawEllipse<span class="op">(</span><span class="dt">int</span> centerX<span class="op">,</span> <span class="dt">int</span> centerY<span class="op">,</span> <span class="dt">float</span> radiusH<span class="op">,</span> <span class="dt">float</span> radiusV<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ellipse</p>
+</section>
+<section id="drawellipsev" class="level3">
+<h3><code>DrawEllipseV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawEllipseV</span>(center, radiusH, radiusV, color)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawEllipseV<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radiusH<span class="op">,</span> <span class="dt">float</span> radiusV<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ellipse (Vector version)</p>
+</section>
+<section id="drawellipselines" class="level3">
+<h3><code>DrawEllipseLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawEllipseLines</span>(centerX, centerY, radiusH, radiusV, color)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawEllipseLines<span class="op">(</span><span class="dt">int</span> centerX<span class="op">,</span> <span class="dt">int</span> centerY<span class="op">,</span> <span class="dt">float</span> radiusH<span class="op">,</span> <span class="dt">float</span> radiusV<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ellipse outline</p>
+</section>
+<section id="drawellipselinesv" class="level3">
+<h3><code>DrawEllipseLinesV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawEllipseLinesV</span>(center, radiusH, radiusV, color)</span></code></pre></div>
+<div class="sourceCode" id="cb48"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawEllipseLinesV<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radiusH<span class="op">,</span> <span class="dt">float</span> radiusV<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ellipse outline (Vector version)</p>
+</section>
+<section id="drawellipselinesex" class="level3">
+<h3><code>DrawEllipseLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawEllipseLinesEx</span>(center, radiusH, radiusV, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb50"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawEllipseLinesEx<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radiusH<span class="op">,</span> <span class="dt">float</span> radiusV<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ellipse outline with line thickness</p>
+</section>
+<section id="drawring" class="level3">
+<h3><code>DrawRing</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRing</span>(center, innerRadius, outerRadius, startAngle, endAngle, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb52"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRing<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> innerRadius<span class="op">,</span> <span class="dt">float</span> outerRadius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ring</p>
+</section>
+<section id="drawringlines" class="level3">
+<h3><code>DrawRingLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRingLines</span>(center, innerRadius, outerRadius, startAngle, endAngle, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb54"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRingLines<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> innerRadius<span class="op">,</span> <span class="dt">float</span> outerRadius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ring outline</p>
+</section>
+<section id="drawringlinesex" class="level3">
+<h3><code>DrawRingLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRingLinesEx</span>(center, innerRadius, outerRadius, startAngle, endAngle, segments, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb56"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRingLinesEx<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> innerRadius<span class="op">,</span> <span class="dt">float</span> outerRadius<span class="op">,</span> <span class="dt">float</span> startAngle<span class="op">,</span> <span class="dt">float</span> endAngle<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw ring outline with line thickness</p>
+</section>
+<section id="drawrectangle" class="level3">
+<h3><code>DrawRectangle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb57"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangle</span>(posX, posY, width, height, color)</span></code></pre></div>
+<div class="sourceCode" id="cb58"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangle<span class="op">(</span><span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled rectangle</p>
+</section>
+<section id="drawrectanglev" class="level3">
+<h3><code>DrawRectangleV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb59"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleV</span>(position, size, color)</span></code></pre></div>
+<div class="sourceCode" id="cb60"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleV<span class="op">(</span>Vector2 position<span class="op">,</span> Vector2 size<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled rectangle (Vector version)</p>
+</section>
+<section id="drawrectanglerec" class="level3">
+<h3><code>DrawRectangleRec</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb61"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleRec</span>(rec, color)</span></code></pre></div>
+<div class="sourceCode" id="cb62"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleRec<span class="op">(</span>Rectangle rec<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled rectangle</p>
+</section>
+<section id="drawrectanglepro" class="level3">
+<h3><code>DrawRectanglePro</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb63"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectanglePro</span>(rec, origin, rotation, color)</span></code></pre></div>
+<div class="sourceCode" id="cb64"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectanglePro<span class="op">(</span>Rectangle rec<span class="op">,</span> Vector2 origin<span class="op">,</span> <span class="dt">float</span> rotation<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled rectangle with pro parameters</p>
+</section>
+<section id="drawrectanglegradientv" class="level3">
+<h3><code>DrawRectangleGradientV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb65"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleGradientV</span>(posX, posY, width, height, top, bottom)</span></code></pre></div>
+<div class="sourceCode" id="cb66"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleGradientV<span class="op">(</span><span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">,</span> Color top<span class="op">,</span> Color bottom<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a vertical-gradient-filled rectangle</p>
+</section>
+<section id="drawrectanglegradienth" class="level3">
+<h3><code>DrawRectangleGradientH</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb67"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleGradientH</span>(posX, posY, width, height, left, right)</span></code></pre></div>
+<div class="sourceCode" id="cb68"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleGradientH<span class="op">(</span><span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">,</span> Color left<span class="op">,</span> Color right<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a horizontal-gradient-filled rectangle</p>
+</section>
+<section id="drawrectanglegradientex" class="level3">
+<h3><code>DrawRectangleGradientEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb69"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleGradientEx</span>(rec, col1, col2, col3, col4)</span></code></pre></div>
+<div class="sourceCode" id="cb70"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleGradientEx<span class="op">(</span>Rectangle rec<span class="op">,</span> Color col1<span class="op">,</span> Color col2<span class="op">,</span> Color col3<span class="op">,</span> Color col4<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a gradient-filled rectangle with custom vertex colors,
+counter-clockwise color order</p>
+</section>
+<section id="drawrectanglelines" class="level3">
+<h3><code>DrawRectangleLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb71"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleLines</span>(posX, posY, width, height, color)</span></code></pre></div>
+<div class="sourceCode" id="cb72"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleLines<span class="op">(</span><span class="dt">int</span> posX<span class="op">,</span> <span class="dt">int</span> posY<span class="op">,</span> <span class="dt">int</span> width<span class="op">,</span> <span class="dt">int</span> height<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw rectangle outline</p>
+</section>
+<section id="drawrectanglelinesex" class="level3">
+<h3><code>DrawRectangleLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb73"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleLinesEx</span>(rec, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb74"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleLinesEx<span class="op">(</span>Rectangle rec<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw rectangle outline with line thickness</p>
+</section>
+<section id="drawrectanglerounded" class="level3">
+<h3><code>DrawRectangleRounded</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb75"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleRounded</span>(rec, roundness, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb76"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleRounded<span class="op">(</span>Rectangle rec<span class="op">,</span> <span class="dt">float</span> roundness<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw rectangle with rounded edges</p>
+</section>
+<section id="drawrectangleroundedlines" class="level3">
+<h3><code>DrawRectangleRoundedLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb77"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleRoundedLines</span>(rec, roundness, segments, color)</span></code></pre></div>
+<div class="sourceCode" id="cb78"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleRoundedLines<span class="op">(</span>Rectangle rec<span class="op">,</span> <span class="dt">float</span> roundness<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw rectangle lines with rounded edges</p>
+</section>
+<section id="drawrectangleroundedlinesex" class="level3">
+<h3><code>DrawRectangleRoundedLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb79"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawRectangleRoundedLinesEx</span>(rec, roundness, segments, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb80"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawRectangleRoundedLinesEx<span class="op">(</span>Rectangle rec<span class="op">,</span> <span class="dt">float</span> roundness<span class="op">,</span> <span class="dt">int</span> segments<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw rectangle lines with rounded edges outline and line
+thickness</p>
+</section>
+<section id="drawtriangle" class="level3">
+<h3><code>DrawTriangle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb81"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangle</span>(v1, v2, v3, color)</span></code></pre></div>
+<div class="sourceCode" id="cb82"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangle<span class="op">(</span>Vector2 v1<span class="op">,</span> Vector2 v2<span class="op">,</span> Vector2 v3<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a color-filled triangle, counter-clockwise vertex order</p>
+</section>
+<section id="drawtrianglelines" class="level3">
+<h3><code>DrawTriangleLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb83"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangleLines</span>(v1, v2, v3, color)</span></code></pre></div>
+<div class="sourceCode" id="cb84"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangleLines<span class="op">(</span>Vector2 v1<span class="op">,</span> Vector2 v2<span class="op">,</span> Vector2 v3<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw triangle outline, counter-clockwise vertex order</p>
+</section>
+<section id="drawtrianglelinesex" class="level3">
+<h3><code>DrawTriangleLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb85"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb85-1"><a href="#cb85-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangleLinesEx</span>(v1, v2, v3, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb86"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangleLinesEx<span class="op">(</span>Vector2 v1<span class="op">,</span> Vector2 v2<span class="op">,</span> Vector2 v3<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw triangle outline with line thickness, counter-clockwise vertex
+order</p>
+</section>
+<section id="drawtrianglefan" class="level3">
+<h3><code>DrawTriangleFan</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb87"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangleFan</span>(points, pointCount, color)</span></code></pre></div>
+<div class="sourceCode" id="cb88"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangleFan<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw a triangle fan defined by points (first vertex is the
+center)</p>
+</section>
+<section id="drawtrianglestrip" class="level3">
+<h3><code>DrawTriangleStrip</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb89"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangleStrip</span>(points, pointCount, color)</span></code></pre></div>
+<div class="sourceCode" id="cb90"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangleStrip<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw a triangle strip defined by points</p>
+</section>
+<section id="drawtrianglegradient" class="level3">
+<h3><code>DrawTriangleGradient</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb91"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb91-1"><a href="#cb91-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawTriangleGradient</span>(v1, v2, v3, c1, c2, c3)</span></code></pre></div>
+<div class="sourceCode" id="cb92"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawTriangleGradient<span class="op">(</span>Vector2 v1<span class="op">,</span> Vector2 v2<span class="op">,</span> Vector2 v3<span class="op">,</span> Color c1<span class="op">,</span> Color c2<span class="op">,</span> Color c3<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw triangle with interpolated colors, counter-clockwise
+vertex/color order</p>
+</section>
+<section id="drawpoly" class="level3">
+<h3><code>DrawPoly</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb93"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawPoly</span>(center, sides, radius, rotation, color)</span></code></pre></div>
+<div class="sourceCode" id="cb94"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawPoly<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">int</span> sides<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> rotation<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a polygon of n sides</p>
+</section>
+<section id="drawpolylines" class="level3">
+<h3><code>DrawPolyLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb95"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawPolyLines</span>(center, sides, radius, rotation, color)</span></code></pre></div>
+<div class="sourceCode" id="cb96"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawPolyLines<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">int</span> sides<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> rotation<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a polygon outline of n sides</p>
+</section>
+<section id="drawpolylinesex" class="level3">
+<h3><code>DrawPolyLinesEx</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb97"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawPolyLinesEx</span>(center, sides, radius, rotation, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb98"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawPolyLinesEx<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">int</span> sides<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> <span class="dt">float</span> rotation<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw a polygon outline of n sides with line thickness</p>
+</section>
+<section id="drawsplinelinear" class="level3">
+<h3><code>DrawSplineLinear</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb99"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineLinear</span>(points, pointCount, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb100"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb100-1"><a href="#cb100-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineLinear<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw spline: Linear, minimum 2 points</p>
+</section>
+<section id="drawsplinebasis" class="level3">
+<h3><code>DrawSplineBasis</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb101"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineBasis</span>(points, pointCount, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb102"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineBasis<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw spline: B-Spline, minimum 4 points</p>
+</section>
+<section id="drawsplinecatmullrom" class="level3">
+<h3><code>DrawSplineCatmullRom</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb103"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineCatmullRom</span>(points, pointCount, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb104"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineCatmullRom<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw spline: Catmull-Rom, minimum 4 points</p>
+</section>
+<section id="drawsplinebezierquadratic" class="level3">
+<h3><code>DrawSplineBezierQuadratic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb105"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineBezierQuadratic</span>(points, pointCount, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb106"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb106-1"><a href="#cb106-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineBezierQuadratic<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw spline: Quadratic Bezier, minimum 3 points (1 control point):
+[p1, c2, p3, c4...]</p>
+</section>
+<section id="drawsplinebeziercubic" class="level3">
+<h3><code>DrawSplineBezierCubic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb107"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineBezierCubic</span>(points, pointCount, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb108"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineBezierCubic<span class="op">(</span><span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Draw spline: Cubic Bezier, minimum 4 points (2 control points): [p1,
+c2, c3, p4, c5, c6...]</p>
+</section>
+<section id="drawsplinesegmentlinear" class="level3">
+<h3><code>DrawSplineSegmentLinear</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb109"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb109-1"><a href="#cb109-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineSegmentLinear</span>(p1, p2, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb110"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineSegmentLinear<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw spline segment: Linear, 2 points</p>
+</section>
+<section id="drawsplinesegmentbasis" class="level3">
+<h3><code>DrawSplineSegmentBasis</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb111"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineSegmentBasis</span>(p1, p2, p3, p4, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb112"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineSegmentBasis<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> Vector2 p3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw spline segment: B-Spline, 4 points</p>
+</section>
+<section id="drawsplinesegmentcatmullrom" class="level3">
+<h3><code>DrawSplineSegmentCatmullRom</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb113"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineSegmentCatmullRom</span>(p1, p2, p3, p4, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb114"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb114-1"><a href="#cb114-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineSegmentCatmullRom<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> Vector2 p3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw spline segment: Catmull-Rom, 4 points</p>
+</section>
+<section id="drawsplinesegmentbezierquadratic" class="level3">
+<h3><code>DrawSplineSegmentBezierQuadratic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb115"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb115-1"><a href="#cb115-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineSegmentBezierQuadratic</span>(p1, c2, p3, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb116"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb116-1"><a href="#cb116-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineSegmentBezierQuadratic<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 c2<span class="op">,</span> Vector2 p3<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw spline segment: Quadratic Bezier, 2 points, 1 control point</p>
+</section>
+<section id="drawsplinesegmentbeziercubic" class="level3">
+<h3><code>DrawSplineSegmentBezierCubic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb117"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb117-1"><a href="#cb117-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">DrawSplineSegmentBezierCubic</span>(p1, c2, c3, p4, thick, color)</span></code></pre></div>
+<div class="sourceCode" id="cb118"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> DrawSplineSegmentBezierCubic<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 c2<span class="op">,</span> Vector2 c3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> thick<span class="op">,</span> Color color<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Draw spline segment: Cubic Bezier, 2 points, 2 control points</p>
+</section>
+<section id="getsplinepointlinear" class="level3">
+<h3><code>GetSplinePointLinear</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb119"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb119-1"><a href="#cb119-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetSplinePointLinear</span>(startPos, endPos, t)</span></code></pre></div>
+<div class="sourceCode" id="cb120"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetSplinePointLinear<span class="op">(</span>Vector2 startPos<span class="op">,</span> Vector2 endPos<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get (evaluate) spline point: Linear</p>
+</section>
+<section id="getsplinepointbasis" class="level3">
+<h3><code>GetSplinePointBasis</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb121"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb121-1"><a href="#cb121-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetSplinePointBasis</span>(p1, p2, p3, p4, t)</span></code></pre></div>
+<div class="sourceCode" id="cb122"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetSplinePointBasis<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> Vector2 p3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get (evaluate) spline point: B-Spline</p>
+</section>
+<section id="getsplinepointcatmullrom" class="level3">
+<h3><code>GetSplinePointCatmullRom</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb123"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb123-1"><a href="#cb123-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetSplinePointCatmullRom</span>(p1, p2, p3, p4, t)</span></code></pre></div>
+<div class="sourceCode" id="cb124"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetSplinePointCatmullRom<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> Vector2 p3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get (evaluate) spline point: Catmull-Rom</p>
+</section>
+<section id="getsplinepointbezierquadratic" class="level3">
+<h3><code>GetSplinePointBezierQuadratic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb125"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb125-1"><a href="#cb125-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetSplinePointBezierQuadratic</span>(p1, c2, p3, t)</span></code></pre></div>
+<div class="sourceCode" id="cb126"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb126-1"><a href="#cb126-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetSplinePointBezierQuadratic<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 c2<span class="op">,</span> Vector2 p3<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get (evaluate) spline point: Quadratic Bezier</p>
+</section>
+<section id="getsplinepointbeziercubic" class="level3">
+<h3><code>GetSplinePointBezierCubic</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb127"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb127-1"><a href="#cb127-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetSplinePointBezierCubic</span>(p1, c2, c3, p4, t)</span></code></pre></div>
+<div class="sourceCode" id="cb128"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb128-1"><a href="#cb128-1" aria-hidden="true" tabindex="-1"></a>Vector2 GetSplinePointBezierCubic<span class="op">(</span>Vector2 p1<span class="op">,</span> Vector2 c2<span class="op">,</span> Vector2 c3<span class="op">,</span> Vector2 p4<span class="op">,</span> <span class="dt">float</span> t<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get (evaluate) spline point: Cubic Bezier</p>
+</section>
+<section id="checkcollisionrecs" class="level3">
+<h3><code>CheckCollisionRecs</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb129"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb129-1"><a href="#cb129-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionRecs</span>(rec1, rec2)</span></code></pre></div>
+<div class="sourceCode" id="cb130"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb130-1"><a href="#cb130-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionRecs<span class="op">(</span>Rectangle rec1<span class="op">,</span> Rectangle rec2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check collision between two rectangles</p>
+</section>
+<section id="checkcollisioncircles" class="level3">
+<h3><code>CheckCollisionCircles</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb131"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb131-1"><a href="#cb131-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionCircles</span>(center1, radius1, center2, radius2)</span></code></pre></div>
+<div class="sourceCode" id="cb132"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb132-1"><a href="#cb132-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionCircles<span class="op">(</span>Vector2 center1<span class="op">,</span> <span class="dt">float</span> radius1<span class="op">,</span> Vector2 center2<span class="op">,</span> <span class="dt">float</span> radius2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check collision between two circles</p>
+</section>
+<section id="checkcollisioncirclerec" class="level3">
+<h3><code>CheckCollisionCircleRec</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb133"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb133-1"><a href="#cb133-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionCircleRec</span>(center, radius, rec)</span></code></pre></div>
+<div class="sourceCode" id="cb134"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb134-1"><a href="#cb134-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionCircleRec<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Rectangle rec<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check collision between circle and rectangle</p>
+</section>
+<section id="checkcollisioncircleline" class="level3">
+<h3><code>CheckCollisionCircleLine</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb135"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb135-1"><a href="#cb135-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionCircleLine</span>(center, radius, p1, p2)</span></code></pre></div>
+<div class="sourceCode" id="cb136"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb136-1"><a href="#cb136-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionCircleLine<span class="op">(</span>Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">,</span> Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if circle collides with a line created between two points [p1]
+and [p2]</p>
+</section>
+<section id="checkcollisionpointrec" class="level3">
+<h3><code>CheckCollisionPointRec</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb137"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb137-1"><a href="#cb137-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionPointRec</span>(point, rec)</span></code></pre></div>
+<div class="sourceCode" id="cb138"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb138-1"><a href="#cb138-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionPointRec<span class="op">(</span>Vector2 point<span class="op">,</span> Rectangle rec<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if point is inside rectangle</p>
+</section>
+<section id="checkcollisionpointcircle" class="level3">
+<h3><code>CheckCollisionPointCircle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb139"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb139-1"><a href="#cb139-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionPointCircle</span>(point, center, radius)</span></code></pre></div>
+<div class="sourceCode" id="cb140"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb140-1"><a href="#cb140-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionPointCircle<span class="op">(</span>Vector2 point<span class="op">,</span> Vector2 center<span class="op">,</span> <span class="dt">float</span> radius<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if point is inside circle</p>
+</section>
+<section id="checkcollisionpointtriangle" class="level3">
+<h3><code>CheckCollisionPointTriangle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb141"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb141-1"><a href="#cb141-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionPointTriangle</span>(point, p1, p2, p3)</span></code></pre></div>
+<div class="sourceCode" id="cb142"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb142-1"><a href="#cb142-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionPointTriangle<span class="op">(</span>Vector2 point<span class="op">,</span> Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> Vector2 p3<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if point is inside a triangle</p>
+</section>
+<section id="checkcollisionpointline" class="level3">
+<h3><code>CheckCollisionPointLine</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb143"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb143-1"><a href="#cb143-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionPointLine</span>(point, p1, p2, threshold)</span></code></pre></div>
+<div class="sourceCode" id="cb144"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb144-1"><a href="#cb144-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionPointLine<span class="op">(</span>Vector2 point<span class="op">,</span> Vector2 p1<span class="op">,</span> Vector2 p2<span class="op">,</span> <span class="dt">int</span> threshold<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check if point belongs to line created between two points [p1] and
+[p2] with defined margin in pixels [threshold]</p>
+</section>
+<section id="checkcollisionpointpoly" class="level3">
+<h3><code>CheckCollisionPointPoly</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb145"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb145-1"><a href="#cb145-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionPointPoly</span>(point, points, pointCount)</span></code></pre></div>
+<div class="sourceCode" id="cb146"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb146-1"><a href="#cb146-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionPointPoly<span class="op">(</span>Vector2 point<span class="op">,</span> <span class="dt">const</span> Vector2 <span class="op">*</span> points<span class="op">,</span> <span class="dt">int</span> pointCount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<ul>
+<li><code>points</code> should be a <a
+href="../../c_array.html">CArray</a></li>
+<li><code>points</code> will create a <a
+href="../../c_array.html">CArray</a> when given an Array</li>
+</ul>
+<p>Check if point is within a polygon described by array of vertices</p>
+</section>
+<section id="checkcollisionlines" class="level3">
+<h3><code>CheckCollisionLines</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb147"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb147-1"><a href="#cb147-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CheckCollisionLines</span>(startPos1, endPos1, startPos2, endPos2, collisionPoint)</span></code></pre></div>
+<div class="sourceCode" id="cb148"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb148-1"><a href="#cb148-1" aria-hidden="true" tabindex="-1"></a><span class="dt">bool</span> CheckCollisionLines<span class="op">(</span>Vector2 startPos1<span class="op">,</span> Vector2 endPos1<span class="op">,</span> Vector2 startPos2<span class="op">,</span> Vector2 endPos2<span class="op">,</span> Vector2 <span class="op">*</span> collisionPoint<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check the collision between two lines defined by two points each,
+returns collision point by reference</p>
+</section>
+<section id="getcollisionrec" class="level3">
+<h3><code>GetCollisionRec</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb149"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb149-1"><a href="#cb149-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCollisionRec</span>(rec1, rec2)</span></code></pre></div>
+<div class="sourceCode" id="cb150"><pre
+class="sourceCode c"><code class="sourceCode c"><span id="cb150-1"><a href="#cb150-1" aria-hidden="true" tabindex="-1"></a>Rectangle GetCollisionRec<span class="op">(</span>Rectangle rec1<span class="op">,</span> Rectangle rec2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get collision rectangle for two rectangles collision</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ray (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="ray-raylib" class="level1">
+<h1>Ray (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#rayinitialize_params"><code>initialize_params</code></a>,
+<a href="#raynew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#check_collision_box"><code>check_collision_box</code></a>, <a
+href="#check_collision_mesh"><code>check_collision_mesh</code></a>, <a
+href="#check_collision_quad"><code>check_collision_quad</code></a>, <a
+href="#check_collision_sphere"><code>check_collision_sphere</code></a>,
+<a
+href="#check_collision_triangle"><code>check_collision_triangle</code></a>,
+<a href="#copy"><code>copy</code></a>, <a
+href="#direction"><code>direction</code></a>, <a
+href="#direction_equals"><code>direction=</code></a>, <a
+href="#position"><code>position</code></a>, <a
+href="#position_equals"><code>position=</code></a>, <a
+href="#set"><code>set</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="rayinitialize_params" class="level3">
+<h3><code>Ray.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Ray</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:position, :direction]</code></p>
+</section>
+<section id="raynew" class="level3">
+<h3><code>Ray.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Ray</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Ray</span><span class="at">.new</span>(position, direction)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Ray</span><span class="at">.new</span>(<span class="kw">[</span>position, direction<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Ray</span><span class="at">.new</span>(<span class="wa">position:</span> <span class="dt">Vector3</span>, <span class="wa">direction:</span> <span class="dt">Vector3</span>)</span></code></pre></div>
+<p>Create a new <code>Ray</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="check_collision_box" class="level3">
+<h3><code>#check_collision_box</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.check_collision_box</span>(box)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getraycollisionbox"><code>GetRayCollisionBox(ray, box)</code></a></p>
+<p>Get collision info between ray and box</p>
+</section>
+<section id="check_collision_mesh" class="level3">
+<h3><code>#check_collision_mesh</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.check_collision_mesh</span>(mesh, transform)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getraycollisionmesh"><code>GetRayCollisionMesh(ray, mesh, transform)</code></a></p>
+<p>Get collision info between ray and mesh</p>
+</section>
+<section id="check_collision_quad" class="level3">
+<h3><code>#check_collision_quad</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.check_collision_quad</span>(p1, p2, p3, p4)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getraycollisionquad"><code>GetRayCollisionQuad(ray, p1, p2, p3, p4)</code></a></p>
+<p>Get collision info between ray and quad</p>
+</section>
+<section id="check_collision_sphere" class="level3">
+<h3><code>#check_collision_sphere</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.check_collision_sphere</span>(center, radius)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getraycollisionsphere"><code>GetRayCollisionSphere(ray, center, radius)</code></a></p>
+<p>Get collision info between ray and sphere</p>
+</section>
+<section id="check_collision_triangle" class="level3">
+<h3><code>#check_collision_triangle</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.check_collision_triangle</span>(p1, p2, p3)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getraycollisiontriangle"><code>GetRayCollisionTriangle(ray, p1, p2, p3)</code></a></p>
+<p>Get collision info between ray and triangle</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.copy</span>( other_object_with_Ray_getters )</span></code></pre></div>
+<p>Calls <code>#position</code>, <code>#direction</code> on the given
+object and writes the returned values to the corresponding attribute on
+self.</p>
+</section>
+<section id="direction" class="level3">
+<h3><code>#direction</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.direction</span></span></code></pre></div>
+<p>Get field <code>direction</code> of <code>struct Ray</code></p>
+<p>Ray direction (normalized)</p>
+</section>
+<section id="direction_equals" class="level3">
+<h3><code>#direction=</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.direction</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>direction</code> of <code>struct Ray</code> to
+<code>new_value</code></p>
+<p>Ray direction (normalized)</p>
+</section>
+<section id="position" class="level3">
+<h3><code>#position</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.position</span></span></code></pre></div>
+<p>Get field <code>position</code> of <code>struct Ray</code></p>
+<p>Ray position (origin)</p>
+</section>
+<section id="position_equals" class="level3">
+<h3><code>#position=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.position</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>position</code> of <code>struct Ray</code> to
+<code>new_value</code></p>
+<p>Ray position (origin)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>ray<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

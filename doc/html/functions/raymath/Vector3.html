@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raymath Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raymath-functions" class="level1">
+<h1>raymath Functions</h1>
+<section id="vector3" class="level2">
+<h2>Vector3</h2>
+<section id="vector3zero" class="level3">
+<h3><code>Vector3Zero</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Zero</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Zero<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Vector with components value 0.0f</p>
+</section>
+<section id="vector3one" class="level3">
+<h3><code>Vector3One</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3One</span>()</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3One<span class="op">();</span></span></code></pre></div>
+</div>
+
+<p>Vector with components value 1.0f</p>
+</section>
+<section id="vector3add" class="level3">
+<h3><code>Vector3Add</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Add</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Add<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Add two vectors</p>
+</section>
+<section id="vector3addvalue" class="level3">
+<h3><code>Vector3AddValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3AddValue</span>(v, add)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3AddValue<span class="op">(</span>Vector3 v<span class="op">,</span> <span class="dt">float</span> add<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Add vector and float value</p>
+</section>
+<section id="vector3subtract" class="level3">
+<h3><code>Vector3Subtract</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Subtract</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Subtract<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Subtract two vectors</p>
+</section>
+<section id="vector3subtractvalue" class="level3">
+<h3><code>Vector3SubtractValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3SubtractValue</span>(v, <span class="fu">sub</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3SubtractValue<span class="op">(</span>Vector3 v<span class="op">,</span> <span class="dt">float</span> sub<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Subtract vector by float value</p>
+</section>
+<section id="vector3scale" class="level3">
+<h3><code>Vector3Scale</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Scale</span>(v, scalar)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Scale<span class="op">(</span>Vector3 v<span class="op">,</span> <span class="dt">float</span> scalar<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Multiply vector by scalar</p>
+</section>
+<section id="vector3multiply" class="level3">
+<h3><code>Vector3Multiply</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Multiply</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Multiply<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Multiply vector by vector</p>
+</section>
+<section id="vector3crossproduct" class="level3">
+<h3><code>Vector3CrossProduct</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3CrossProduct</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3CrossProduct<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate two vectors cross product</p>
+</section>
+<section id="vector3perpendicular" class="level3">
+<h3><code>Vector3Perpendicular</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Perpendicular</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Perpendicular<span class="op">(</span>Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate one vector perpendicular vector</p>
+</section>
+<section id="vector3length" class="level3">
+<h3><code>Vector3Length</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Length</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3Length<span class="op">(</span><span class="dt">const</span> Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate vector length</p>
+</section>
+<section id="vector3lengthsqr" class="level3">
+<h3><code>Vector3LengthSqr</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3LengthSqr</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3LengthSqr<span class="op">(</span><span class="dt">const</span> Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate vector square length</p>
+</section>
+<section id="vector3dotproduct" class="level3">
+<h3><code>Vector3DotProduct</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3DotProduct</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3DotProduct<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate two vectors dot product</p>
+</section>
+<section id="vector3distance" class="level3">
+<h3><code>Vector3Distance</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Distance</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb28"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3Distance<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate distance between two vectors</p>
+</section>
+<section id="vector3distancesqr" class="level3">
+<h3><code>Vector3DistanceSqr</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3DistanceSqr</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3DistanceSqr<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate square distance between two vectors</p>
+</section>
+<section id="vector3angle" class="level3">
+<h3><code>Vector3Angle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Angle</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="dt">float</span> Vector3Angle<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate angle between two vectors</p>
+</section>
+<section id="vector3negate" class="level3">
+<h3><code>Vector3Negate</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Negate</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb34"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Negate<span class="op">(</span>Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Negate provided vector (invert direction)</p>
+</section>
+<section id="vector3divide" class="level3">
+<h3><code>Vector3Divide</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Divide</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb36"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Divide<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Divide vector by vector</p>
+</section>
+<section id="vector3normalize" class="level3">
+<h3><code>Vector3Normalize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Normalize</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Normalize<span class="op">(</span>Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Normalize provided vector</p>
+</section>
+<section id="vector3project" class="level3">
+<h3><code>Vector3Project</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Project</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Project<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate the projection of the vector v1 on to v2</p>
+</section>
+<section id="vector3reject" class="level3">
+<h3><code>Vector3Reject</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Reject</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Reject<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate the rejection of the vector v1 on to v2</p>
+</section>
+<section id="vector3orthonormalize" class="level3">
+<h3><code>Vector3OrthoNormalize</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3OrthoNormalize</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> Vector3OrthoNormalize<span class="op">(</span>Vector3 <span class="op">*</span> v1<span class="op">,</span> Vector3 <span class="op">*</span> v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Orthonormalize provided vectors<br>Makes vectors normalized and
+orthogonal to each other<br>Gram-Schmidt function implementation</p>
+</section>
+<section id="vector3transform" class="level3">
+<h3><code>Vector3Transform</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Transform</span>(v, mat)</span></code></pre></div>
+<div class="sourceCode" id="cb46"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Transform<span class="op">(</span>Vector3 v<span class="op">,</span> Matrix mat<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Transforms a Vector3 by a given Matrix</p>
+</section>
+<section id="vector3rotatebyquaternion" class="level3">
+<h3><code>Vector3RotateByQuaternion</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb47"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3RotateByQuaternion</span>(v, q)</span></code></pre></div>
+<div class="sourceCode" id="cb48"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3RotateByQuaternion<span class="op">(</span>Vector3 v<span class="op">,</span> Quaternion q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Transform a vector by quaternion rotation</p>
+</section>
+<section id="vector3rotatebyaxisangle" class="level3">
+<h3><code>Vector3RotateByAxisAngle</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3RotateByAxisAngle</span>(v, axis, angle)</span></code></pre></div>
+<div class="sourceCode" id="cb50"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3RotateByAxisAngle<span class="op">(</span>Vector3 v<span class="op">,</span> Vector3 axis<span class="op">,</span> <span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Rotates a vector around an axis</p>
+</section>
+<section id="vector3movetowards" class="level3">
+<h3><code>Vector3MoveTowards</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb51"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3MoveTowards</span>(v, target, maxDistance)</span></code></pre></div>
+<div class="sourceCode" id="cb52"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3MoveTowards<span class="op">(</span>Vector3 v<span class="op">,</span> Vector3 target<span class="op">,</span> <span class="dt">float</span> maxDistance<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Move Vector towards target</p>
+</section>
+<section id="vector3lerp" class="level3">
+<h3><code>Vector3Lerp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb53"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Lerp</span>(v1, v2, amount)</span></code></pre></div>
+<div class="sourceCode" id="cb54"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Lerp<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">,</span> <span class="dt">float</span> amount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate linear interpolation between two vectors</p>
+</section>
+<section id="vector3cubichermite" class="level3">
+<h3><code>Vector3CubicHermite</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3CubicHermite</span>(v1, tangent1, v2, tangent2, amount)</span></code></pre></div>
+<div class="sourceCode" id="cb56"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3CubicHermite<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 tangent1<span class="op">,</span> Vector3 v2<span class="op">,</span> Vector3 tangent2<span class="op">,</span> <span class="dt">float</span> amount<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate cubic hermite interpolation between two vectors and their
+tangents as described in the GLTF 2.0 specification: <a
+href="https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic">https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-cubic</a></p>
+</section>
+<section id="vector3reflect" class="level3">
+<h3><code>Vector3Reflect</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb57"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Reflect</span>(v, normal)</span></code></pre></div>
+<div class="sourceCode" id="cb58"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Reflect<span class="op">(</span>Vector3 v<span class="op">,</span> Vector3 normal<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Calculate reflected vector to normal</p>
+</section>
+<section id="vector3min" class="level3">
+<h3><code>Vector3Min</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb59"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Min</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb60"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Min<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get min value for each pair of components</p>
+</section>
+<section id="vector3max" class="level3">
+<h3><code>Vector3Max</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb61"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Max</span>(v1, v2)</span></code></pre></div>
+<div class="sourceCode" id="cb62"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Max<span class="op">(</span>Vector3 v1<span class="op">,</span> Vector3 v2<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get max value for each pair of components</p>
+</section>
+<section id="vector3barycenter" class="level3">
+<h3><code>Vector3Barycenter</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb63"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Barycenter</span>(<span class="fu">p</span>, a, b, c)</span></code></pre></div>
+<div class="sourceCode" id="cb64"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Barycenter<span class="op">(</span>Vector3 p<span class="op">,</span> Vector3 a<span class="op">,</span> Vector3 b<span class="op">,</span> Vector3 c<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute barycenter coordinates (u, v, w) for point p with respect to
+triangle (a, b, c)<br>NOTE: Assumes P is on the plane of the
+triangle</p>
+</section>
+<section id="vector3unproject" class="level3">
+<h3><code>Vector3Unproject</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb65"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Unproject</span>(source, projection, view)</span></code></pre></div>
+<div class="sourceCode" id="cb66"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Unproject<span class="op">(</span>Vector3 source<span class="op">,</span> Matrix projection<span class="op">,</span> Matrix view<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Projects a Vector3 from screen space into object space<br>NOTE:
+Self-contained function, no other raymath functions are called</p>
+</section>
+<section id="vector3tofloatv" class="level3">
+<h3><code>Vector3ToFloatV</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb67"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3ToFloatV</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb68"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a>float3 Vector3ToFloatV<span class="op">(</span>Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Get Vector3 as float array</p>
+</section>
+<section id="vector3invert" class="level3">
+<h3><code>Vector3Invert</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb69"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Invert</span>(v)</span></code></pre></div>
+<div class="sourceCode" id="cb70"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Invert<span class="op">(</span>Vector3 v<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Invert the given vector</p>
+</section>
+<section id="vector3clamp" class="level3">
+<h3><code>Vector3Clamp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb71"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Clamp</span>(v, min, max)</span></code></pre></div>
+<div class="sourceCode" id="cb72"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Clamp<span class="op">(</span>Vector3 v<span class="op">,</span> Vector3 min<span class="op">,</span> Vector3 max<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Clamp the components of the vector between min and max values
+specified by the given vectors</p>
+</section>
+<section id="vector3clampvalue" class="level3">
+<h3><code>Vector3ClampValue</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb73"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3ClampValue</span>(v, min, max)</span></code></pre></div>
+<div class="sourceCode" id="cb74"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3ClampValue<span class="op">(</span>Vector3 v<span class="op">,</span> <span class="dt">float</span> min<span class="op">,</span> <span class="dt">float</span> max<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Clamp the magnitude of the vector between two values</p>
+</section>
+<section id="vector3equals" class="level3">
+<h3><code>Vector3Equals</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb75"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Equals</span>(<span class="fu">p</span>, q)</span></code></pre></div>
+<div class="sourceCode" id="cb76"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> Vector3Equals<span class="op">(</span>Vector3 p<span class="op">,</span> Vector3 q<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Check whether two given vectors are almost equal</p>
+</section>
+<section id="vector3refract" class="level3">
+<h3><code>Vector3Refract</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb77"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">Vector3Refract</span>(v, n, r)</span></code></pre></div>
+<div class="sourceCode" id="cb78"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a>Vector3 Vector3Refract<span class="op">(</span>Vector3 v<span class="op">,</span> Vector3 n<span class="op">,</span> <span class="dt">float</span> r<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Compute the direction of a refracted ray<br>v: normalized direction
+of the incoming ray<br>n: normalized normal vector of the interface of
+two optical media<br>r: ratio of the refractive index of the medium from
+where the ray comes to the refractive index of the medium on the other
+side of the surface</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

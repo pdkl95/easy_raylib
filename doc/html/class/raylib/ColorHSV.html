@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>ColorHSV (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="colorhsv-raylib" class="level1">
+<h1>ColorHSV (raylib)</h1>
+<p>Color as 3 floats in Hue, Saturation, Value format. Accepted by most
+functions that expect a <a
+href="../raylib/Color.html"><code>Color</code></a>.</p>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a
+href="#colorhsvinitialize_params"><code>initialize_params</code></a>, <a
+href="#colorhsvnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#bytesize"><code>bytesize</code></a>, <a
+href="#copy"><code>copy</code></a>, <a href="#h"><code>h</code></a>, <a
+href="#h_equals"><code>h=</code></a>, <a href="#s"><code>s</code></a>,
+<a href="#s_equals"><code>s=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#to_rgb"><code>to_rgb</code></a>, <a
+href="#to_vec3"><code>to_vec3</code></a>, <a
+href="#v"><code>v</code></a>, <a
+href="#v_equals"><code>v=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="colorhsvinitialize_params" class="level3">
+<h3><code>ColorHSV.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">ColorHSV</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns <code>[:h, :s, :v]</code></p>
+</section>
+<section id="colorhsvnew" class="level3">
+<h3><code>ColorHSV.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">ColorHSV</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">ColorHSV</span><span class="at">.new</span>(h, s, v)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">ColorHSV</span><span class="at">.new</span>(<span class="kw">[</span>h, s, v<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">ColorHSV</span><span class="at">.new</span>(<span class="wa">h:</span> <span class="dt">Float</span>, <span class="wa">s:</span> <span class="dt">Float</span>, <span class="wa">v:</span> <span class="dt">Float</span>)</span></code></pre></div>
+<p>Create a new <code>ColorHSV</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.copy</span>( other_object_with_ColorHSV_getters )</span></code></pre></div>
+<p>Calls <code>#h</code>, <code>#s</code>, <code>#v</code> on the given
+object and writes the returned values to the corresponding attribute on
+self.</p>
+</section>
+<section id="h" class="level3">
+<h3><code>#h</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.h</span></span></code></pre></div>
+<p>Get field <code>h</code> of <code>struct ColorHSV</code></p>
+<p>Hue (min: 0.0, max: 360.0)</p>
+</section>
+<section id="h_equals" class="level3">
+<h3><code>#h=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.h</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>h</code> of <code>struct ColorHSV</code> to
+<code>new_value</code></p>
+<p>Hue (min: 0.0, max: 360.0)</p>
+</section>
+<section id="s" class="level3">
+<h3><code>#s</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.s</span></span></code></pre></div>
+<p>Get field <code>s</code> of <code>struct ColorHSV</code></p>
+<p>Saturation (min: 0.0, max: 1.0)</p>
+</section>
+<section id="s_equals" class="level3">
+<h3><code>#s=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.s</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>s</code> of <code>struct ColorHSV</code> to
+<code>new_value</code></p>
+<p>Saturation (min: 0.0, max: 1.0)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="to_rgb" class="level3">
+<h3><code>#to_rgb</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.to_rgb</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rtextures.html#colorfromhsv"><code>ColorFromHSV(hue, saturation, value)</code></a></p>
+<p>Get a Color from HSV values, hue [0..360], saturation/value
+[0..1]</p>
+</section>
+<section id="to_vec3" class="level3">
+<h3><code>#to_vec3</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.to_vec3</span></span></code></pre></div>
+<p>Returns a <a href="../raymath/Vector3.html"><code>Vector3</code></a>
+containing <code>[h, s, v]</code>.</p>
+</section>
+<section id="v" class="level3">
+<h3><code>#v</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.v</span></span></code></pre></div>
+<p>Get field <code>v</code> of <code>struct ColorHSV</code></p>
+<p>Value (min: 0.0, max: 1.0)</p>
+</section>
+<section id="v_equals" class="level3">
+<h3><code>#v=</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>colorhsv<span class="at">.v</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>v</code> of <code>struct ColorHSV</code> to
+<code>new_value</code></p>
+<p>Value (min: 0.0, max: 1.0)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

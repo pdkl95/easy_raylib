@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Mesh (raylib)</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="mesh-raylib" class="level1">
+<h1>Mesh (raylib)</h1>
+<section id="class-method-list" class="level3">
+<h3>Class Method List</h3>
+<p><a href="#meshinitialize_params"><code>initialize_params</code></a>,
+<a href="#meshnew"><code>new</code></a></p>
+</section>
+<section id="instance-method-list" class="level3">
+<h3>Instance Method List</h3>
+<p><a href="#animnormals"><code>animNormals</code></a>, <a
+href="#animnormals_equals"><code>animNormals=</code></a>, <a
+href="#animvertices"><code>animVertices</code></a>, <a
+href="#animvertices_equals"><code>animVertices=</code></a>, <a
+href="#bonecount"><code>boneCount</code></a>, <a
+href="#bonecount_equals"><code>boneCount=</code></a>, <a
+href="#boneindices"><code>boneIndices</code></a>, <a
+href="#boneindices_equals"><code>boneIndices=</code></a>, <a
+href="#boneweights"><code>boneWeights</code></a>, <a
+href="#boneweights_equals"><code>boneWeights=</code></a>, <a
+href="#bytesize"><code>bytesize</code></a>, <a
+href="#colors"><code>colors</code></a>, <a
+href="#colors_equals"><code>colors=</code></a>, <a
+href="#copy"><code>copy</code></a>, <a
+href="#draw_bang"><code>draw!</code></a>, <a
+href="#export"><code>export</code></a>, <a
+href="#gen_tangents_bang"><code>gen_tangents!</code></a>, <a
+href="#get_bounding_box"><code>get_bounding_box</code></a>, <a
+href="#indices"><code>indices</code></a>, <a
+href="#indices_equals"><code>indices=</code></a>, <a
+href="#normals"><code>normals</code></a>, <a
+href="#normals_equals"><code>normals=</code></a>, <a
+href="#set"><code>set</code></a>, <a
+href="#tangents"><code>tangents</code></a>, <a
+href="#tangents_equals"><code>tangents=</code></a>, <a
+href="#texcoords"><code>texcoords</code></a>, <a
+href="#texcoords2"><code>texcoords2</code></a>, <a
+href="#texcoords2_equals"><code>texcoords2=</code></a>, <a
+href="#texcoords_equals"><code>texcoords=</code></a>, <a
+href="#to_model"><code>to_model</code></a>, <a
+href="#trianglecount"><code>triangleCount</code></a>, <a
+href="#trianglecount_equals"><code>triangleCount=</code></a>, <a
+href="#unload_bang"><code>unload!</code></a>, <a
+href="#upload_bang"><code>upload!</code></a>, <a
+href="#vaoid"><code>vaoId</code></a>, <a
+href="#vaoid_equals"><code>vaoId=</code></a>, <a
+href="#vboid"><code>vboId</code></a>, <a
+href="#vboid_equals"><code>vboId=</code></a>, <a
+href="#vertexcount"><code>vertexCount</code></a>, <a
+href="#vertexcount_equals"><code>vertexCount=</code></a>, <a
+href="#vertices"><code>vertices</code></a>, <a
+href="#vertices_equals"><code>vertices=</code></a></p>
+</section>
+<section id="class-methods" class="level2">
+<h2>Class Methods</h2>
+<section id="meshinitialize_params" class="level3">
+<h3><code>Mesh.initialize_params</code></h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Mesh</span><span class="at">.initialize_params</span></span></code></pre></div>
+<p>Returns
+<code>[:vertexCount, :triangleCount, :vertices, :texcoords, :texcoords, :normals, :tangents, :colors, :indices, :boneCount, :boneIndices, :boneWeights, :animVertices, :animNormals, :vaoId, :vboId]</code></p>
+</section>
+<section id="meshnew" class="level3">
+<h3><code>Mesh.new</code></h3>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Mesh</span><span class="at">.new</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="dt">Mesh</span><span class="at">.new</span>(vertexCount, triangleCount, vertices, texcoords, texcoords, normals, tangents, colors, indices, boneCount, boneIndices, boneWeights, animVertices, animNormals, vaoId, vboId)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="dt">Mesh</span><span class="at">.new</span>(<span class="kw">[</span>vertexCount, triangleCount, vertices, texcoords, texcoords, normals, tangents, colors, indices, boneCount, boneIndices, boneWeights, animVertices, animNormals, vaoId, vboId<span class="kw">]</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Mesh</span><span class="at">.new</span>(<span class="wa">vertexCount:</span> <span class="dt">Integer</span>, <span class="wa">triangleCount:</span> <span class="dt">Integer</span>, <span class="wa">vertices:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">texcoords:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">texcoords:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">normals:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">tangents:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">colors:</span> <span class="dt">Integer0to255</span><span class="kw">[]</span>, <span class="wa">indices:</span> <span class="dt">UnsignedInteger</span><span class="kw">[]</span>, <span class="wa">boneCount:</span> <span class="dt">Integer</span>, <span class="wa">boneIndices:</span> <span class="dt">Integer0to255</span><span class="kw">[]</span>, <span class="wa">boneWeights:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">animVertices:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">animNormals:</span> <span class="dt">Float</span><span class="kw">[]</span>, <span class="wa">vaoId:</span> <span class="dt">UnsignedInteger</span>, <span class="wa">vboId:</span> <span class="dt">UnsignedInteger</span><span class="kw">[]</span>)</span></code></pre></div>
+<p>Create a new <code>Mesh</code></p>
+</section>
+</section>
+<section id="instance-methods" class="level2">
+<h2>Instance Methods</h2>
+<section id="animnormals" class="level3">
+<h3><code>#animNormals</code></h3>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.animNormals</span></span></code></pre></div>
+<p>Get field <code>animNormals</code> of <code>struct Mesh</code></p>
+<p>Animated normals (after bones transformations)</p>
+</section>
+<section id="animnormals_equals" class="level3">
+<h3><code>#animNormals=</code></h3>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.animNormals</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>animNormals</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Animated normals (after bones transformations)</p>
+</section>
+<section id="animvertices" class="level3">
+<h3><code>#animVertices</code></h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.animVertices</span></span></code></pre></div>
+<p>Get field <code>animVertices</code> of <code>struct Mesh</code></p>
+<p>Animated vertex positions (after bones transformations)</p>
+</section>
+<section id="animvertices_equals" class="level3">
+<h3><code>#animVertices=</code></h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.animVertices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>animVertices</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Animated vertex positions (after bones transformations)</p>
+</section>
+<section id="bonecount" class="level3">
+<h3><code>#boneCount</code></h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneCount</span></span></code></pre></div>
+<p>Get field <code>boneCount</code> of <code>struct Mesh</code></p>
+<p>Number of bones (MAX: 256 bones)</p>
+</section>
+<section id="bonecount_equals" class="level3">
+<h3><code>#boneCount=</code></h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>boneCount</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Number of bones (MAX: 256 bones)</p>
+</section>
+<section id="boneindices" class="level3">
+<h3><code>#boneIndices</code></h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneIndices</span></span></code></pre></div>
+<p>Get field <code>boneIndices</code> of <code>struct Mesh</code></p>
+<p>Vertex bone indices, up to 4 bones influence by vertex (skinning)
+(shader-location = 6)</p>
+</section>
+<section id="boneindices_equals" class="level3">
+<h3><code>#boneIndices=</code></h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneIndices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>boneIndices</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex bone indices, up to 4 bones influence by vertex (skinning)
+(shader-location = 6)</p>
+</section>
+<section id="boneweights" class="level3">
+<h3><code>#boneWeights</code></h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneWeights</span></span></code></pre></div>
+<p>Get field <code>boneWeights</code> of <code>struct Mesh</code></p>
+<p>Vertex bone weight, up to 4 bones influence by vertex (skinning)
+(shader-location = 7)</p>
+</section>
+<section id="boneweights_equals" class="level3">
+<h3><code>#boneWeights=</code></h3>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.boneWeights</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>boneWeights</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex bone weight, up to 4 bones influence by vertex (skinning)
+(shader-location = 7)</p>
+</section>
+<section id="bytesize" class="level3">
+<h3><code>#bytesize</code></h3>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.bytesize</span></span></code></pre></div>
+<p>Returns the size (in bytes) of the struct contained in this
+object.</p>
+</section>
+<section id="colors" class="level3">
+<h3><code>#colors</code></h3>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.colors</span></span></code></pre></div>
+<p>Get field <code>colors</code> of <code>struct Mesh</code></p>
+<p>Vertex colors (RGBA - 4 components per vertex) (shader-location =
+3)</p>
+</section>
+<section id="colors_equals" class="level3">
+<h3><code>#colors=</code></h3>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.colors</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>colors</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex colors (RGBA - 4 components per vertex) (shader-location =
+3)</p>
+</section>
+<section id="copy" class="level3">
+<h3><code>#copy</code></h3>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.copy</span>( other_object_with_Mesh_getters )</span></code></pre></div>
+<p>Calls <code>#vertexCount</code>, <code>#triangleCount</code>,
+<code>#vertices</code>, <code>#texcoords</code>,
+<code>#texcoords</code>, <code>#normals</code>, <code>#tangents</code>,
+<code>#colors</code>, <code>#indices</code>, <code>#boneCount</code>,
+<code>#boneIndices</code>, <code>#boneWeights</code>,
+<code>#animVertices</code>, <code>#animNormals</code>,
+<code>#vaoId</code>, <code>#vboId</code> on the given object and writes
+the returned values to the corresponding attribute on self.</p>
+</section>
+<section id="draw_bang" class="level3">
+<h3><code>#draw!</code></h3>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.draw!</span>(material, transform)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#drawmesh"><code>DrawMesh(mesh, material, transform)</code></a></p>
+<p>Draw a 3d mesh with material and transform</p>
+</section>
+<section id="export" class="level3">
+<h3><code>#export</code></h3>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.export</span>(fileName)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#exportmesh"><code>ExportMesh(mesh, fileName)</code></a></p>
+<p>Export mesh data to file, returns true on success</p>
+</section>
+<section id="gen_tangents_bang" class="level3">
+<h3><code>#gen_tangents!</code></h3>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.gen_tangents!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#genmeshtangents"><code>GenMeshTangents(mesh)</code></a></p>
+<p>Compute mesh tangents</p>
+</section>
+<section id="get_bounding_box" class="level3">
+<h3><code>#get_bounding_box</code></h3>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.get_bounding_box</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#getmeshboundingbox"><code>GetMeshBoundingBox(mesh)</code></a></p>
+<p>Compute mesh bounding box limits</p>
+</section>
+<section id="indices" class="level3">
+<h3><code>#indices</code></h3>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.indices</span></span></code></pre></div>
+<p>Get field <code>indices</code> of <code>struct Mesh</code></p>
+<p>Vertex indices (in case vertex data comes indexed)</p>
+</section>
+<section id="indices_equals" class="level3">
+<h3><code>#indices=</code></h3>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.indices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>indices</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex indices (in case vertex data comes indexed)</p>
+</section>
+<section id="normals" class="level3">
+<h3><code>#normals</code></h3>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.normals</span></span></code></pre></div>
+<p>Get field <code>normals</code> of <code>struct Mesh</code></p>
+<p>Vertex normals (XYZ - 3 components per vertex) (shader-location =
+2)</p>
+</section>
+<section id="normals_equals" class="level3">
+<h3><code>#normals=</code></h3>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.normals</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>normals</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex normals (XYZ - 3 components per vertex) (shader-location =
+2)</p>
+</section>
+<section id="set" class="level3">
+<h3><code>#set</code></h3>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.set</span>()</span></code></pre></div>
+<p>Writes the given args to self, similar to <code>.new</code></p>
+</section>
+<section id="tangents" class="level3">
+<h3><code>#tangents</code></h3>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.tangents</span></span></code></pre></div>
+<p>Get field <code>tangents</code> of <code>struct Mesh</code></p>
+<p>Vertex tangents (XYZW - 4 components per vertex) (shader-location =
+4)</p>
+</section>
+<section id="tangents_equals" class="level3">
+<h3><code>#tangents=</code></h3>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.tangents</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>tangents</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex tangents (XYZW - 4 components per vertex) (shader-location =
+4)</p>
+</section>
+<section id="texcoords" class="level3">
+<h3><code>#texcoords</code></h3>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.texcoords</span></span></code></pre></div>
+<p>Get field <code>texcoords</code> of <code>struct Mesh</code></p>
+<p>Vertex texture coordinates (UV - 2 components per vertex)
+(shader-location = 1)</p>
+</section>
+<section id="texcoords2" class="level3">
+<h3><code>#texcoords2</code></h3>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.texcoords2</span></span></code></pre></div>
+<p>Get field <code>texcoords2</code> of <code>struct Mesh</code></p>
+<p>Vertex texture second coordinates (UV - 2 components per vertex)
+(shader-location = 5)</p>
+</section>
+<section id="texcoords2_equals" class="level3">
+<h3><code>#texcoords2=</code></h3>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.texcoords2</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>texcoords2</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex texture second coordinates (UV - 2 components per vertex)
+(shader-location = 5)</p>
+</section>
+<section id="texcoords_equals" class="level3">
+<h3><code>#texcoords=</code></h3>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.texcoords</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>texcoords</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex texture coordinates (UV - 2 components per vertex)
+(shader-location = 1)</p>
+</section>
+<section id="to_model" class="level3">
+<h3><code>#to_model</code></h3>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.to_model</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#loadmodelfrommesh"><code>LoadModelFromMesh(mesh)</code></a></p>
+<p>Load model from generated mesh (default material)</p>
+</section>
+<section id="trianglecount" class="level3">
+<h3><code>#triangleCount</code></h3>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.triangleCount</span></span></code></pre></div>
+<p>Get field <code>triangleCount</code> of <code>struct Mesh</code></p>
+<p>Number of triangles stored (indexed or not)</p>
+</section>
+<section id="trianglecount_equals" class="level3">
+<h3><code>#triangleCount=</code></h3>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.triangleCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>triangleCount</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Number of triangles stored (indexed or not)</p>
+</section>
+<section id="unload_bang" class="level3">
+<h3><code>#unload!</code></h3>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.unload!</span></span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#unloadmesh"><code>UnloadMesh(mesh)</code></a></p>
+<p>Unload mesh data from CPU and GPU</p>
+</section>
+<section id="upload_bang" class="level3">
+<h3><code>#upload!</code></h3>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.upload!</span>(dynamic)</span></code></pre></div>
+<p>Alternative to <a
+href="../../functions/raylib/rmodels.html#uploadmesh"><code>UploadMesh(mesh, dynamic)</code></a></p>
+<p>Upload mesh vertex data in GPU and provide VAO/VBO ids</p>
+</section>
+<section id="vaoid" class="level3">
+<h3><code>#vaoId</code></h3>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vaoId</span></span></code></pre></div>
+<p>Get field <code>vaoId</code> of <code>struct Mesh</code></p>
+<p>OpenGL Vertex Array Object id</p>
+</section>
+<section id="vaoid_equals" class="level3">
+<h3><code>#vaoId=</code></h3>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vaoId</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vaoId</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>OpenGL Vertex Array Object id</p>
+</section>
+<section id="vboid" class="level3">
+<h3><code>#vboId</code></h3>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vboId</span></span></code></pre></div>
+<p>Get field <code>vboId</code> of <code>struct Mesh</code></p>
+<p>OpenGL Vertex Buffer Objects id (default vertex data)</p>
+</section>
+<section id="vboid_equals" class="level3">
+<h3><code>#vboId=</code></h3>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vboId</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vboId</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>OpenGL Vertex Buffer Objects id (default vertex data)</p>
+</section>
+<section id="vertexcount" class="level3">
+<h3><code>#vertexCount</code></h3>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vertexCount</span></span></code></pre></div>
+<p>Get field <code>vertexCount</code> of <code>struct Mesh</code></p>
+<p>Number of vertices stored in arrays</p>
+</section>
+<section id="vertexcount_equals" class="level3">
+<h3><code>#vertexCount=</code></h3>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vertexCount</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertexCount</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Number of vertices stored in arrays</p>
+</section>
+<section id="vertices" class="level3">
+<h3><code>#vertices</code></h3>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vertices</span></span></code></pre></div>
+<p>Get field <code>vertices</code> of <code>struct Mesh</code></p>
+<p>Vertex position (XYZ - 3 components per vertex) (shader-location =
+0)</p>
+</section>
+<section id="vertices_equals" class="level3">
+<h3><code>#vertices=</code></h3>
+<div class="sourceCode" id="cb44"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>mesh<span class="at">.vertices</span> <span class="op">=</span> new_value</span></code></pre></div>
+<p>Set field <code>vertices</code> of <code>struct Mesh</code> to
+<code>new_value</code></p>
+<p>Vertex position (XYZ - 3 components per vertex) (shader-location =
+0)</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

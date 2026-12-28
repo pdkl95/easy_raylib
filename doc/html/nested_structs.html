@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Nested structs</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="nested-structs" class="level1">
+<h1>Nested structs</h1>
+<section
+id="nested-objects-are-permanently-bound-to-the-object-that-ctreated-them"
+class="level2">
+<h2>Nested objects are permanently bound to the object that ctreated
+them</h2>
+<p>Normally C structs are wrapped into separate ruby objects that have
+their own lifetimes. However, when the memory for a stuct is allocated
+as part of another struct, the nested objects are permanently bound to
+the outer struct where the memory allocation actually happened.</p>
+<p>Consider this raylib struct:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">typedef</span> <span class="kw">struct</span> BoundingBox <span class="op">{</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    Vector3 min<span class="op">;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    Vector3 max<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span> BoundingBox<span class="op">;</span></span></code></pre></div>
+<p>The lifetime of the internal <code>Vector3</code> structs are
+<em>defined</em> as the lifetime of the containing
+<code>BoundingBox</code> struct. Creating a <code>BoundingBox</code>
+object in ruby requires <strong>4</strong> heap allocations:</p>
+<ol type="1">
+<li>The C <code>struct BoundingBox</code></li>
+<li>The <code>class BoundingBox</code> ruby object that points to memory
+allocated in #1</li>
+<li>The <code>class Vector3</code> ruby object for <code>min</code> that
+points to the <code>Vector3 min</code> subset of the memory allocated in
+#1</li>
+<li>The <code>class Vector3</code> ruby object for <code>max</code> that
+points to the <code>Vector3 max</code> subset of the memory allocated in
+#1</li>
+</ol>
+<p>The <code>Vector3</code> objects created in #3 and #4 are permanently
+bound to the <code>BoundingBox</code> object (#2).</p>
+</section>
+<section id="asignment-to-a-nested-object-transparently-becomes-a-copy"
+class="level2">
+<h2>Asignment to a nested object transparently becomes a
+<code>#copy</code></h2>
+<p>The ruby equivalent to <code>BoundingBox</code> could be</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">class</span> <span class="dt">RubyBoundingBox</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="ot">attr_accessor</span> <span class="wa">:min</span>, <span class="wa">:max</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="cf">def</span> initializr</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@min</span> <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    <span class="ot">@max</span> <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="cf">end</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="cf">end</span></span></code></pre></div>
+<p>In the ruby version, assignment sets a pointer to the assigned
+object</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rbb <span class="op">=</span> <span class="dt">RubyBoundingBox</span><span class="at">.new</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>rbb<span class="at">.min</span> <span class="op">=</span> v</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector3Equals</span>(rbb<span class="at">.min</span>, v)  <span class="co"># true</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>rbb<span class="at">.min.equal?</span>(v)          <span class="co"># true</span></span></code></pre></div>
+<p>However, with the <code>BoundingBox</code> object, assignment is a
+<code>#copy</code></p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>bb <span class="op">=</span> <span class="dt">BoundingBox</span><span class="at">.new</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dt">Vector3</span><span class="at">.new</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>bb<span class="at">.min</span> <span class="op">=</span> v                <span class="co"># same as: bb.min.copy(v)</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Vector3Equals</span>(bb<span class="at">.min</span>, v)  <span class="co"># true   (equal by value)</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>bb<span class="at">.min.equal?</span>(v)          <span class="co"># false  (NOT equal by identity)</span></span></code></pre></div>
+</section>
+<section id="what-about-pointers" class="level2">
+<h2>What about pointers?</h2>
+<p>What about pointers to structs, like <code>recs</code> and
+<code>glyphs</code> in <code>struct Font</code>?</p>
+<p>See <a href="c_array.html">CArray</a> and <a
+href="data_pointer.html">DataPointer</a>.</p>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>`RUBY_TYPED_EMBEDDABLE`</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="ruby_typed_embeddable" class="level1">
+<h1><code>RUBY_TYPED_EMBEDDABLE</code></h1>
+<section id="description" class="level2">
+<h2>Description</h2>
+<p>From <a
+href="https://docs.ruby-lang.org/en/master/extension_rdoc.html#c-struct-to-ruby-object">the
+documentation</a>:</p>
+<blockquote>
+<p><code>RUBY_TYPED_EMBEDDABLE</code></p>
+<p>This flag indicates that Ruby may store the C struct inside the
+object slot, rather than allocate it separately with malloc. However, it
+is not a guarantee. Ruby may decide not to embed the object. For
+instance if it’s too large to fit into one of the available slot
+sizes.</p>
+<p>Embedding the C struct inside the object slot reduces pointer
+chasing, malloc overhead, and improves sweep performance. In some cases,
+it can also reduce the memory footprint of the object.</p>
+</blockquote>
+<p>This can be a significant performance improvement. It also puts all
+of the embedded data into the slots used by ruby objects, which can
+increase the load on the garbage collector. Due to this uncertainty, the
+default build only enables embedding for a few classes.</p>
+</section>
+<section id="customizing" class="level2">
+<h2>Customizing</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">--embed-structs=LIST</span></span></code></pre></div>
+<p><code>LIST</code> is a comma separated list of class names from the
+Embeddable Classes list.</p>
+<p>The default build uses:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">--embed-structs=Rectangle,Vector2,Vector3</span></span></code></pre></div>
+<section id="embeddable-classes" class="level3">
+<h3>Embeddable Classes</h3>
+<ul>
+<li><code>AutomationEvent</code></li>
+<li><code>BoneInfo</code></li>
+<li><code>Color</code></li>
+<li><code>Quaternion</code></li>
+<li><code>Rectangle</code></li>
+<li><code>Vector2</code></li>
+<li><code>Vector3</code></li>
+<li><code>Vector4</code></li>
+</ul>
+</section>
+<section id="future-releases" class="level3">
+<h3>Future Releases</h3>
+<p>Both the list of <a href="#embeddable-classes">Embeddable Classes</a>
+and the subset enabled in the <a href="#customizing">default build</a>
+may change in future releases.</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>

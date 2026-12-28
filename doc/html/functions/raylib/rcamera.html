@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>raylib Functions</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+<header>
+  <nav>
+        <div id="top-return-to-index-container" class="return-to-index-container">
+      <a href="../../index.html">Index</a>
+    </div>
+      </nav>
+</header>
+<section id="raylib-functions" class="level1">
+<h1>raylib Functions</h1>
+<section id="rcamera" class="level2">
+<h2>rcamera</h2>
+<section id="getcameraforward" class="level3">
+<h3><code>GetCameraForward</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraForward</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Vector3 GetCameraForward<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Returns the cameras forward vector (normalized)</p>
+</section>
+<section id="getcameraup" class="level3">
+<h3><code>GetCameraUp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraUp</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Vector3 GetCameraUp<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Returns the normalized cameras up vector<br>Note: The up vector might
+not be perpendicular to the forward vector</p>
+</section>
+<section id="getcameraright" class="level3">
+<h3><code>GetCameraRight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraRight</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Vector3 GetCameraRight<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Returns the cameras right vector (normalized)</p>
+</section>
+<section id="cameramoveforward" class="level3">
+<h3><code>CameraMoveForward</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraMoveForward</span>(camera, distance, moveInWorldPlane)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraMoveForward<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> distance<span class="op">,</span> <span class="dt">bool</span> moveInWorldPlane<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Moves the camera in its forward direction</p>
+</section>
+<section id="cameramoveup" class="level3">
+<h3><code>CameraMoveUp</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraMoveUp</span>(camera, distance)</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraMoveUp<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> distance<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Moves the camera in its up direction</p>
+</section>
+<section id="cameramoveright" class="level3">
+<h3><code>CameraMoveRight</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraMoveRight</span>(camera, distance, moveInWorldPlane)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraMoveRight<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> distance<span class="op">,</span> <span class="dt">bool</span> moveInWorldPlane<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Moves the camera target in its current right direction</p>
+</section>
+<section id="cameramovetotarget" class="level3">
+<h3><code>CameraMoveToTarget</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraMoveToTarget</span>(camera, delta)</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraMoveToTarget<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> delta<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Moves the camera position closer/farther to/from the camera
+target</p>
+</section>
+<section id="camerayaw" class="level3">
+<h3><code>CameraYaw</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraYaw</span>(camera, angle, rotateAroundTarget)</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraYaw<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> angle<span class="op">,</span> <span class="dt">bool</span> rotateAroundTarget<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Rotates the camera around its up vector<br>Yaw is "looking left and
+right"<br>If rotateAroundTarget is false, the camera rotates around its
+position<br>Note: angle must be provided in radians</p>
+</section>
+<section id="camerapitch" class="level3">
+<h3><code>CameraPitch</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraPitch</span>(camera, angle, lockView, rotateAroundTarget, rotateUp)</span></code></pre></div>
+<div class="sourceCode" id="cb18"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraPitch<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> angle<span class="op">,</span> <span class="dt">bool</span> lockView<span class="op">,</span> <span class="dt">bool</span> rotateAroundTarget<span class="op">,</span> <span class="dt">bool</span> rotateUp<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Rotates the camera around its right vector, pitch is "looking up and
+down"<br> - lockView prevents camera overrotation (aka
+"somersaults")<br> - rotateAroundTarget defines if rotation is around
+target or around its position<br> - rotateUp rotates the up direction as
+well (typically only useful in CAMERA_FREE)<br>NOTE: [angle] must be
+provided in radians</p>
+</section>
+<section id="cameraroll" class="level3">
+<h3><code>CameraRoll</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">CameraRoll</span>(camera, angle)</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> CameraRoll<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> angle<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Rotates the camera around its forward vector<br>Roll is "turning your
+head sideways to the left or right"<br>Note: angle must be provided in
+radians</p>
+</section>
+<section id="getcameraviewmatrix" class="level3">
+<h3><code>GetCameraViewMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraViewMatrix</span>(camera)</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>Matrix GetCameraViewMatrix<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Returns the camera view matrix</p>
+</section>
+<section id="getcameraprojectionmatrix" class="level3">
+<h3><code>GetCameraProjectionMatrix</code></h3>
+<div class="lang_hdr">
+
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode ruby"><code class="sourceCode ruby"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dt">Raylib</span><span class="at">.</span><span class="dt">GetCameraProjectionMatrix</span>(camera, aspect)</span></code></pre></div>
+<div class="sourceCode" id="cb24"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>Matrix GetCameraProjectionMatrix<span class="op">(</span>Camera <span class="op">*</span> camera<span class="op">,</span> <span class="dt">float</span> aspect<span class="op">);</span></span></code></pre></div>
+</div>
+
+<p>Returns the camera projection matrix</p>
+</section>
+</section>
+</section>
+<footer>
+  <div id="bottom-return-to-index-container" class="return-to-index-container">
+    <a href="../../index.html">Index</a>
+  </div>
+  <div id="eof">
+    EOF
+  </div>
+</footer>
+</body>
+</html>
