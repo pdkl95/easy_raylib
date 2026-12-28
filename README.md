@@ -70,9 +70,9 @@ CloseWindow()
 [Notes on design, C/Ruby interop, unsupported features, and procedurally generated class documentation](https://pdkl95.github.io/easy_raylib/)
 
 Most of the raylib
-[examples](https://pdkl95.github.io/easy_raylib/examples)
+[examples](https://github.com/pdkl95/easy_raylib/tree/main/examples)
 have been ported to ruby, plus a few
-[new ruby examples](https://pdkl95.github.io/easy_raylib/examples/east_raylib/).
+[new ruby examples](https://github.com/pdkl95/easy_raylib/tree/main/examples/easy_raylib).
 
 ## Installation
 
