@@ -1,5 +1,0 @@
-                              user     system      total        real
-Rectangle.new             0.294000   0.000000   0.294000 (  0.295144)
-Rectangle.create_fast     0.246000   0.000000   0.246000 (  0.246684)
-Rectangle.new (kw)        0.729000   0.001000   0.730000 (  0.732457)
-Rectangle.new (getters)   0.832000   0.000000   0.832000 (  0.833193)
