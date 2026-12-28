@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="Windows-1252" ?>
+<raylibAPI>
+    <Defines count="34">
+        <Define name="RLGL_ENABLE_OPENGL_DEBUG_CONTEXT" type="BUILD_CONFIG" value="0" desc="" enable="--enable-opengl-debug-context" disable="--disable-opengl-debug-context" />
+        <Define name="RLGL_SHOW_GL_DETAILS_INFO" type="BUILD_CONFIG" value="0" desc="" enable="--enable-show-gl-details-info" disable="--disable-show-gl-details-info" />
+        <Define name="SUPPORT_GPU_SKINNING"    type="BUILD_CONFIG" value="0" desc="" enable="--enable-gpu-skinning" disable="--disable-gpu-skinning" />
+        <Define name="SUPPORT_QUADS_DRAW_MODE" type="BUILD_CONFIG" value="1" desc="" enable="--enable-quads-draw-mode" disable="--disable-quads-draw-mode" />
+        <Define name="SUPPORT_FILEFORMAT_PMG"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-png" disable="--disable-fileformat-png" />
+        <Define name="SUPPORT_FILEFORMAT_GIF"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-gif" disable="--disable-fileformat-gif" />
+        <Define name="SUPPORT_FILEFORMAT_BMP"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-bmp" disable="--disable-fileformat-bmp" />
+        <Define name="SUPPORT_FILEFORMAT_TGA"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-tga" disable="--disable-fileformat-tga" />
+        <Define name="SUPPORT_FILEFORMAT_QOI"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-qoi" disable="--disable-fileformat-qoi" />
+        <Define name="SUPPORT_FILEFORMAT_PSD"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-psd" disable="--disable-fileformat-psd" />
+        <Define name="SUPPORT_FILEFORMAT_JPG"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-jpg" disable="--disable-fileformat-jpg" />
+        <Define name="SUPPORT_FILEFORMAT_DDS"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-dds" disable="--disable-fileformat-dds" />
+        <Define name="SUPPORT_FILEFORMAT_HDR"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-hdr" disable="--disable-fileformat-hdr" />
+        <Define name="SUPPORT_FILEFORMAT_PIC"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-pic" disable="--disable-fileformat-pic" />
+        <Define name="SUPPORT_FILEFORMAT_PNM"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-pnm" disable="--disable-fileformat-pnm" />
+        <Define name="SUPPORT_FILEFORMAT_KTX"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-ktx" disable="--disable-fileformat-ktx" />
+        <Define name="SUPPORT_FILEFORMAT_ASTC" type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-astc" disable="--disable-fileformat-astc" />
+        <Define name="SUPPORT_FILEFORMAT_PKM"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-pkm" disable="--disable-fileformat-pkm" />
+        <Define name="SUPPORT_FILEFORMAT_PVR"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-pvr" disable="--disable-fileformat-pvr" />
+        <Define name="SUPPORT_FILEFORMAT_TTF"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-ttf" disable="--disable-fileformat-ttf" />
+        <Define name="SUPPORT_FILEFORMAT_FNT"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-fnt" disable="--disable-fileformat-fnt" />
+        <Define name="SUPPORT_FILEFORMAT_BDF"  type="BUILD_CONFIG" value="0" desc="" enable="--enable-fileformat-bdf" disable="--disable-fileformat-bdf" />
+        <Define name="SUPPORT_FILEFORMAT_OBJ"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-obj" disable="--disable-fileformat-obj" />
+        <Define name="SUPPORT_FILEFORMAT_MTL"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-mtl" disable="--disable-fileformat-mtl" />
+        <Define name="SUPPORT_FILEFORMAT_GLTF" type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-gltf" disable="--disable-fileformat-gltf" />
+        <Define name="SUPPORT_FILEFORMAT_VOX"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-vox" disable="--disable-fileformat-vox" />
+        <Define name="SUPPORT_FILEFORMAT_M3D"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-m3d" disable="--disable-fileformat-m3d" />
+        <Define name="SUPPORT_FILEFORMAT_WAV"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-wav" disable="--disable-fileformat-wav" />
+        <Define name="SUPPORT_FILEFORMAT_OGG"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-ogg" disable="--disable-fileformat-ogg" />
+        <Define name="SUPPORT_FILEFORMAT_MP3"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-mp3" disable="--disable-fileformat-mp3" />
+        <Define name="SUPPORT_FILEFORMAT_QOA"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-qoa" disable="--disable-fileformat-qoa" />
+        <Define name="SUPPORT_FILEFORMAT_FLAC" type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-flac" disable="--disable-fileformat-flac" />
+        <Define name="SUPPORT_FILEFORMAT_XM"   type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-xm" disable="--disable-fileformat-xm" />
+        <Define name="SUPPORT_FILEFORMAT_MOD"  type="BUILD_CONFIG" value="1" desc="" enable="--enable-fileformat-mod" disable="--disable-fileformat-mod" />
+    </Defines>
+    <Structs count="1">
+        <Struct name='ColorHSV' fieldCount='3' desc='Color in Hue-Saturation-Value formt'>
+            <Field name='h' type='float' desc='Hue (min: 0.0, max: 360.0)' />
+            <Field name='s' type='float' desc='Saturation (min: 0.0, max: 1.0)' />
+            <Field name='v' type='float' desc='Value (min: 0.0, max: 1.0)' />
+        </Struct>
+    </Structs>
+    <Functions>
+        <Function name="IsKeyPressedInt" retType="int" paramCount="1" desc="Check if key has been pressed once (returns an int instead of bool)">
+            <Param type="int" name="key" desc="" />
+        </Function>
+        <Function name="IsKeyDownInt" retType="int" paramCount="1" desc="Check if key is being pressed (returns an int instead of bool)">
+            <Param type="int" name="key" desc="" />
+        </Function>
+        <Function name="IsKeyReleasedInt" retType="int" paramCount="1" desc="Check if key has been released once (returns an int instead of bool)">
+            <Param type="int" name="key" desc="" />
+        </Function>
+        <Function name="IsKeyUpInt" retType="int" paramCount="1" desc="Check if key is NOT being pressed (returns an int instead of bool)">
+            <Param type="int" name="key" desc="" />
+        </Function>
+        <Function name="IsMouseButtonPressedInt" retType="int" paramCount="1" desc="Check if mouse button has been pressed once (returns an int instead of bool)">
+            <Param type="int" name="button" desc="" />
+        </Function>
+        <Function name="IsMouseButtonDownInt" retType="int" paramCount="1" desc="Check if mouse button is being pressed (returns an int instead of bool)">
+            <Param type="int" name="button" desc="" />
+        </Function>
+        <Function name="IsMouseButtonReleasedInt" retType="int" paramCount="1" desc="Check if mouse button has been released once (returns an int instead of bool)">
+            <Param type="int" name="button" desc="" />
+        </Function>
+        <Function name="IsMouseButtonUpInt" retType="int" paramCount="1" desc="Check if mouse button is NOT being pressed (returns an int instead of bool)">
+            <Param type="int" name="button" desc="" />
+        </Function>
+        <Function name="MatrixEquals" retType="bool" paramCount="2" desc="">
+            <Param type="Matrix" name="p" desc="" />
+            <Param type="Matrix" name="q" desc="" />
+        </Function>
+        <Function name="Vector2Project" retType="Vector2" paramCount="2" desc="Calculate the projection of the vector v1 on to v2">
+            <Param type="Vector2" name="v1" desc="" />
+            <Param type="Vector2" name="v2" desc="" />
+        </Function>
+    </Functions>
+</raylibAPI>
