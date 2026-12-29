@@ -2,7 +2,8 @@
 
 VALUE mRaylib_cRectangle;
 
-ID erl_Rectangle_keyword_ids[6];
+ID erl_Rectangle_keyword_ids[4];
+ID erl_Rectangle_extended_keyword_ids[6];
 
 static VALUE erl_Rectangle_set_x(VALUE self, VALUE newvalue);
 static VALUE erl_Rectangle_set_y(VALUE self, VALUE newvalue);
@@ -92,7 +93,7 @@ static VALUE erl_Rectangle_initialize(int argc, VALUE *argv, VALUE self)
     }
 
     if (!NIL_P(opt)) {
-        rb_get_kwargs(opt, erl_Rectangle_keyword_ids, 0, 6, kwargs);
+        rb_get_kwargs(opt, erl_Rectangle_extended_keyword_ids, 0, 6, kwargs);
         if (kwargs[0] != Qundef) { x        = kwargs[0]; }
         if (kwargs[1] != Qundef) { y        = kwargs[1]; }
         if (kwargs[2] != Qundef) { width    = kwargs[2]; }
@@ -271,8 +272,13 @@ void Init_easy_raylib_raylib_struct_rectangle(void)
     erl_Rectangle_keyword_ids[1] = erl_y_id;
     erl_Rectangle_keyword_ids[2] = erl_width_id;
     erl_Rectangle_keyword_ids[3] = erl_height_id;
-    erl_Rectangle_keyword_ids[4] = erl_position_id;
-    erl_Rectangle_keyword_ids[5] = erl_size_id;
+
+    erl_Rectangle_extended_keyword_ids[0] = erl_x_id;
+    erl_Rectangle_extended_keyword_ids[1] = erl_y_id;
+    erl_Rectangle_extended_keyword_ids[2] = erl_width_id;
+    erl_Rectangle_extended_keyword_ids[3] = erl_height_id;
+    erl_Rectangle_extended_keyword_ids[4] = erl_position_id;
+    erl_Rectangle_extended_keyword_ids[5] = erl_size_id;
 
     CLASS_TMPL_BASIC_DEFS(Rectangle);
 
