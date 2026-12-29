@@ -282,6 +282,58 @@ static VALUE erl_Color_lerp(VALUE self, VALUE color2, VALUE factor)
     return Color2VALUE(ColorLerp(*cself, *ccolor2, (float)NUM2DBL(factor)));
 }
 
+static VALUE erl_Color_tint_bang(VALUE self, VALUE tint)
+{
+    Color *cself = VALUE2Color(self);
+    Color *ctint = VALUE2Color(tint);
+    Color newcolor = ColorTint(*cself, *ctint);
+    *cself = newcolor;
+    return self;
+}
+
+static VALUE erl_Color_brightness_bang(VALUE self, VALUE factor)
+{
+    Color *cself = VALUE2Color(self);
+    Color newcolor = ColorBrightness(*cself, (float)NUM2DBL(factor));
+    *cself = newcolor;
+    return self;
+}
+
+static VALUE erl_Color_contrast_bang(VALUE self, VALUE contrast)
+{
+    Color *cself = VALUE2Color(self);
+    Color newcolor = ColorContrast(*cself, (float)NUM2DBL(contrast));
+    *cself = newcolor;
+    return self;
+}
+
+static VALUE erl_Color_alpha_bang(VALUE self, VALUE alpha)
+{
+    Color *cself = VALUE2Color(self);
+    Color newcolor = ColorAlpha(*cself, (float)NUM2DBL(alpha));
+    *cself = newcolor;
+    return self;
+}
+
+static VALUE erl_Color_alpha_blend_bang(VALUE self, VALUE src, VALUE tint)
+{
+    Color *cself = VALUE2Color(self);
+    Color *csrc  = VALUE2Color(src);
+    Color *ctint = VALUE2Color(tint);
+    Color newcolor = ColorAlphaBlend(*cself, *csrc, *ctint);
+    *cself = newcolor;
+    return self;
+}
+
+static VALUE erl_Color_lerp_bang(VALUE self, VALUE color2, VALUE factor)
+{
+    Color *cself   = VALUE2Color(self);
+    Color *ccolor2 = VALUE2Color(color2);
+    Color newcolor = ColorLerp(*cself, *ccolor2, (float)NUM2DBL(factor));
+    *cself = newcolor;
+    return self;
+}
+
 static VALUE erl_Color_randomRGB_bang(VALUE self)
 {
     erl_check_frozen(self);
@@ -415,6 +467,13 @@ void Init_easy_raylib_raylib_struct_color(void)
     rb_define_method(mRaylib_cColor, "alpha", erl_Color_alpha, 1);
     rb_define_method(mRaylib_cColor, "alpha_blend", erl_Color_alpha_blend, 2);
     rb_define_method(mRaylib_cColor, "lerp", erl_Color_lerp, 2);
+
+    rb_define_method(mRaylib_cColor, "tint!", erl_Color_tint_bang, 1);
+    rb_define_method(mRaylib_cColor, "brightness!", erl_Color_brightness_bang, 1);
+    rb_define_method(mRaylib_cColor, "contrast!", erl_Color_contrast_bang, 1);
+    rb_define_method(mRaylib_cColor, "alpha!", erl_Color_alpha_bang, 1);
+    rb_define_method(mRaylib_cColor, "alpha_blend!", erl_Color_alpha_blend_bang, 2);
+    rb_define_method(mRaylib_cColor, "lerp!", erl_Color_lerp_bang, 2);
 
     rb_define_method(mRaylib_cColor, "randomRGB!", erl_Color_randomRGB_bang, 0);
     rb_define_method(mRaylib_cColor, "randomRGBA!", erl_Color_randomRGBA_bang, 0);
