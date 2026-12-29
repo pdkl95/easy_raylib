@@ -27,7 +27,7 @@ Returns `[:x, :y, :width, :height]`
 Rectangle.new()
 Rectangle.new(x, y, width, height)
 Rectangle.new([x, y, width, height])
-Rectangle.new(x: Float, y: Float, width: Float, height: Float)
+Rectangle.new(x: Float, y: Float, width: Float, height: Float, position: Vector2, size: Vector2)
 ```
 
 

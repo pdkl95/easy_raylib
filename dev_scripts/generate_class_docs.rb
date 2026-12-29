@@ -92,6 +92,13 @@ KLASS_NEW_KWARGS_EXEMPT = [
   Raylib::MutableBool
 ]
 
+KLASS_NEW_EXTRA_KWARGS = {
+  Raylib::Rectangle => {
+    position: 'Vector2',
+    size: 'Vector2'
+  }
+}
+
 $missing_kwargs = []
 
 module CFuncNotes
@@ -580,7 +587,7 @@ def mktemplate(cat, klass_name, filename, path)
 
     if has_kwargs
       struct = RaylibAPI.find_struct(shortklass)
-      plists << params.map do |p|
+      plist = params.map do |p|
         type = if struct
                  field = struct[:fields].find do |f|
                    f[:name].to_s == p.to_s
@@ -594,8 +601,13 @@ def mktemplate(cat, klass_name, filename, path)
                  "..."
                end
         "#{p}: #{type}"
-      end.join(', ')
-
+      end
+      if KLASS_NEW_EXTRA_KWARGS.has_key?(klass)
+        KLASS_NEW_EXTRA_KWARGS[klass].each_pair do |p,type|
+          plist << "#{p}: #{type}"
+        end
+      end
+      plists << plist.join(', ')
     else
       #puts "\nsrcfilename=#{srcfilename.inspect}\nc_class_name=#{c_class_name.inspect}\ninit_func_name=#{init_func_name.inspect}"
       $missing_kwargs << klass unless KLASS_NEW_KWARGS_EXEMPT.include?(klass)

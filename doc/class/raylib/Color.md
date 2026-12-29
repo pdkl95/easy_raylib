@@ -6,7 +6,7 @@
 
 ### Instance Method List
 
-[`a`](#a), [`a=`](#a_equals), [`af`](#af), [`alpha`](#alpha), [`alpha_blend`](#alpha_blend), [`b`](#b), [`b=`](#b_equals), [`bf`](#bf), [`brightness`](#brightness), [`bytesize`](#bytesize), [`contrast`](#contrast), [`copy`](#copy), [`g`](#g), [`g=`](#g_equals), [`gf`](#gf), [`hex`](#hex), [`lerp`](#lerp), [`normalize`](#normalize), [`r`](#r), [`r=`](#r_equals), [`randomRGB!`](#randomrgb_bang), [`randomRGBA!`](#randomrgba_bang), [`rf`](#rf), [`rgb`](#rgb), [`rgba`](#rgba), [`set`](#set), [`tint`](#tint), [`to_hsv`](#to_hsv)
+[`a`](#a), [`a=`](#a_equals), [`af`](#af), [`alpha`](#alpha), [`alpha!`](#alpha_bang), [`alpha_blend`](#alpha_blend), [`alpha_blend!`](#alpha_blend_bang), [`b`](#b), [`b=`](#b_equals), [`bf`](#bf), [`brightness`](#brightness), [`brightness!`](#brightness_bang), [`bytesize`](#bytesize), [`contrast`](#contrast), [`contrast!`](#contrast_bang), [`copy`](#copy), [`g`](#g), [`g=`](#g_equals), [`gf`](#gf), [`hex`](#hex), [`lerp`](#lerp), [`lerp!`](#lerp_bang), [`normalize`](#normalize), [`r`](#r), [`r=`](#r_equals), [`randomRGB!`](#randomrgb_bang), [`randomRGBA!`](#randomrgba_bang), [`rf`](#rf), [`rgb`](#rgb), [`rgba`](#rgba), [`set`](#set), [`tint`](#tint), [`tint!`](#tint_bang), [`to_hsv`](#to_hsv)
 
 ## Class Methods
 
@@ -132,6 +132,19 @@ Alternative to [`ColorAlpha(color, alpha)`](/functions/raylib/rtextures.html#col
 Get color with alpha applied, alpha goes from 0.0f to 1.0f
 
 
+### `#alpha!` {#alpha_bang}
+
+```ruby
+color.alpha!(alpha)
+```
+
+- Modifies self
+
+Alternative to [`ColorAlpha(color, alpha)`](/functions/raylib/rtextures.html#coloralpha)
+
+Get color with alpha applied, alpha goes from 0.0f to 1.0f
+
+
 ### `#alpha_blend`
 
 ```ruby
@@ -139,6 +152,19 @@ color.alpha_blend(src, tint)
 ```
 
 
+
+Alternative to [`ColorAlphaBlend(dst, src, tint)`](/functions/raylib/rtextures.html#coloralphablend)
+
+Get src alpha-blended into dst color with tint
+
+
+### `#alpha_blend!` {#alpha_blend_bang}
+
+```ruby
+color.alpha_blend!(src, tint)
+```
+
+- Modifies self
 
 Alternative to [`ColorAlphaBlend(dst, src, tint)`](/functions/raylib/rtextures.html#coloralphablend)
 
@@ -195,6 +221,19 @@ Alternative to [`ColorBrightness(color, factor)`](/functions/raylib/rtextures.ht
 Get color with brightness correction, brightness factor goes from -1.0f to 1.0f
 
 
+### `#brightness!` {#brightness_bang}
+
+```ruby
+color.brightness!(factor)
+```
+
+- Modifies self
+
+Alternative to [`ColorBrightness(color, factor)`](/functions/raylib/rtextures.html#colorbrightness)
+
+Get color with brightness correction, brightness factor goes from -1.0f to 1.0f
+
+
 ### `#bytesize`
 
 ```ruby
@@ -213,6 +252,19 @@ color.contrast(contrast)
 ```
 
 
+
+Alternative to [`ColorContrast(color, contrast)`](/functions/raylib/rtextures.html#colorcontrast)
+
+Get color with contrast correction, contrast values between -1.0f and 1.0f
+
+
+### `#contrast!` {#contrast_bang}
+
+```ruby
+color.contrast!(contrast)
+```
+
+- Modifies self
 
 Alternative to [`ColorContrast(color, contrast)`](/functions/raylib/rtextures.html#colorcontrast)
 
@@ -285,6 +337,19 @@ color.lerp(color2, factor)
 ```
 
 
+
+Alternative to [`ColorLerp(color1, color2, factor)`](/functions/raylib/rtextures.html#colorlerp)
+
+Get color lerp interpolation between two colors, factor [0.0f..1.0f]
+
+
+### `#lerp!` {#lerp_bang}
+
+```ruby
+color.lerp!(color2, factor)
+```
+
+- Modifies self
 
 Alternative to [`ColorLerp(color1, color2, factor)`](/functions/raylib/rtextures.html#colorlerp)
 
@@ -403,6 +468,19 @@ color.tint(tint)
 ```
 
 
+
+Alternative to [`ColorTint(color, tint)`](/functions/raylib/rtextures.html#colortint)
+
+Get color multiplied with another color
+
+
+### `#tint!` {#tint_bang}
+
+```ruby
+color.tint!(tint)
+```
+
+- Modifies self
 
 Alternative to [`ColorTint(color, tint)`](/functions/raylib/rtextures.html#colortint)
 
