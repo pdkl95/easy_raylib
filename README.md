@@ -107,7 +107,7 @@ gem install pkg/easy_raylib-0.1.0-x86_64-linux.gem
 
 Alternatively, you can cunouke in==ubly and skip the
 `.gem` file. This is sufficent to run the
-[examples](https://pdkl95.github.io/easy_raylib/examples).
+[examples](https://github.com/pdkl95/easy_raylib/tree/main/examples).
 
 ```sh
 rake native
@@ -345,7 +345,7 @@ all the .c files in this gem.
 I did not know about `IO::Buffer` when I wrote most of the extension.
 
 In the future I will probably add support for accepting an `IO::Buffer` in any
-function that accepts a [Data Pointer](/data_pointers.md).
+function that accepts a [Data Pointer](https://pdkl95.github.io/easy_raylib/data_pointers.html).
 
 ## License
 
