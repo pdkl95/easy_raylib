@@ -105,6 +105,7 @@ extern ID erl_valid_array_qmark_id;
     X(sampleRate) \
     X(sampleSize) \
     X(shader) \
+    X(size) \
     X(skeleton) \
     X(source) \
     X(stream) \

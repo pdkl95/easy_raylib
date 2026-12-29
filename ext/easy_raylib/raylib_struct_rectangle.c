@@ -2,12 +2,14 @@
 
 VALUE mRaylib_cRectangle;
 
-ID erl_Rectangle_keyword_ids[4];
+ID erl_Rectangle_keyword_ids[6];
 
 static VALUE erl_Rectangle_set_x(VALUE self, VALUE newvalue);
 static VALUE erl_Rectangle_set_y(VALUE self, VALUE newvalue);
 static VALUE erl_Rectangle_set_width(VALUE self, VALUE newvalue);
 static VALUE erl_Rectangle_set_height(VALUE self, VALUE newvalue);
+static VALUE erl_Rectangle_set_position(VALUE self, VALUE newvalue);
+static VALUE erl_Rectangle_set_size(VALUE self, VALUE newvalue);
 
 class_writer_func erl_Rectangle_writer_func[] = {
     erl_Rectangle_set_x,
@@ -55,11 +57,13 @@ static VALUE erl_Rectangle_initialize(int argc, VALUE *argv, VALUE self)
 {
     Rectangle *vself = VALUE2Rectangle(self);
 
-    VALUE kwargs[4];
+    VALUE kwargs[6];
     VALUE x = Qnil;
     VALUE y = Qnil;
     VALUE width = Qnil;
     VALUE height = Qnil;
+    VALUE position = Qnil;
+    VALUE size = Qnil;
     VALUE opt;
 
     rb_scan_args(argc, argv, "04:", &x, &y, &width, &height, &opt);
@@ -88,11 +92,13 @@ static VALUE erl_Rectangle_initialize(int argc, VALUE *argv, VALUE self)
     }
 
     if (!NIL_P(opt)) {
-        rb_get_kwargs(opt, erl_Rectangle_keyword_ids, 0, 4, kwargs);
-        if (kwargs[0] != Qundef) { x      = kwargs[0]; }
-        if (kwargs[1] != Qundef) { y      = kwargs[1]; }
-        if (kwargs[2] != Qundef) { width  = kwargs[2]; }
-        if (kwargs[3] != Qundef) { height = kwargs[3]; }
+        rb_get_kwargs(opt, erl_Rectangle_keyword_ids, 0, 6, kwargs);
+        if (kwargs[0] != Qundef) { x        = kwargs[0]; }
+        if (kwargs[1] != Qundef) { y        = kwargs[1]; }
+        if (kwargs[2] != Qundef) { width    = kwargs[2]; }
+        if (kwargs[3] != Qundef) { height   = kwargs[3]; }
+        if (kwargs[4] != Qundef) { position = kwargs[4]; }
+        if (kwargs[5] != Qundef) { size     = kwargs[5]; }
     }
 
     if (x == Qnil) {
@@ -117,6 +123,14 @@ static VALUE erl_Rectangle_initialize(int argc, VALUE *argv, VALUE self)
         vself->height = 0.0f;
     } else {
         vself->height = (float)NUM2DBL(height);
+    }
+
+    if (position != Qnil) {
+        erl_Rectangle_set_position(self, position);
+    }
+
+    if (size != Qnil) {
+        erl_Rectangle_set_size(self, size);
     }
 
     return self;
@@ -257,6 +271,8 @@ void Init_easy_raylib_raylib_struct_rectangle(void)
     erl_Rectangle_keyword_ids[1] = erl_y_id;
     erl_Rectangle_keyword_ids[2] = erl_width_id;
     erl_Rectangle_keyword_ids[3] = erl_height_id;
+    erl_Rectangle_keyword_ids[4] = erl_position_id;
+    erl_Rectangle_keyword_ids[5] = erl_size_id;
 
     CLASS_TMPL_BASIC_DEFS(Rectangle);
 
